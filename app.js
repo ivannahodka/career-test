@@ -336,6 +336,18 @@ function buildHome() {
     },
     {
       group: 'grpGuide',
+      ru: { label:'👨‍👩‍👧 Чек-лист для родителей', href:'checklists/parents-checklist-ru.html' },
+      en: { label:'👨‍👩‍👧 Checklist for parents', href:'checklists/parents-checklist-en.html' },
+      de: { label:'👨‍👩‍👧 Checkliste für Eltern', href:'checklists/parents-checklist-en.html' },
+      fr: { label:'👨‍👩‍👧 Check-list pour les parents', href:'checklists/parents-checklist-en.html' },
+      es: { label:'👨‍👩‍👧 Lista para padres', href:'checklists/parents-checklist-en.html' },
+      pt: { label:'👨‍👩‍👧 Checklist para pais', href:'checklists/parents-checklist-en.html' },
+      zh: { label:'👨‍👩‍👧 家长清单', href:'checklists/parents-checklist-en.html' },
+      ar: { label:'👨‍👩‍👧 قائمة مرجعية للآباء', href:'checklists/parents-checklist-en.html' },
+      he: { label:'👨‍👩‍👧 רשימת בדיקה להורים', href:'checklists/parents-checklist-en.html' },
+    },
+    {
+      group: 'grpGuide',
       ru: { label:'🚀 Профессии будущего и ИИ', href:'articles/future-careers-ru.html' },
       en: { label:'🚀 Jobs of the future and AI', href:'articles/future-careers-en.html' },
       de: { label:'🚀 Berufe der Zukunft und KI', href:'articles/future-careers-en.html' },
