@@ -336,18 +336,6 @@ function buildHome() {
     },
     {
       group: 'grpGuide',
-      ru: { label:'👨‍👩‍👧 Чек-лист для родителей', href:'checklists/parents-checklist-ru.html' },
-      en: { label:'👨‍👩‍👧 Checklist for parents', href:'checklists/parents-checklist-en.html' },
-      de: { label:'👨‍👩‍👧 Checkliste für Eltern', href:'checklists/parents-checklist-en.html' },
-      fr: { label:'👨‍👩‍👧 Check-list pour les parents', href:'checklists/parents-checklist-en.html' },
-      es: { label:'👨‍👩‍👧 Lista para padres', href:'checklists/parents-checklist-en.html' },
-      pt: { label:'👨‍👩‍👧 Checklist para pais', href:'checklists/parents-checklist-en.html' },
-      zh: { label:'👨‍👩‍👧 家长清单', href:'checklists/parents-checklist-en.html' },
-      ar: { label:'👨‍👩‍👧 قائمة مرجعية للآباء', href:'checklists/parents-checklist-en.html' },
-      he: { label:'👨‍👩‍👧 רשימת בדיקה להורים', href:'checklists/parents-checklist-en.html' },
-    },
-    {
-      group: 'grpGuide',
       ru: { label:'🚀 Профессии будущего и ИИ', href:'articles/future-careers-ru.html' },
       en: { label:'🚀 Jobs of the future and AI', href:'articles/future-careers-en.html' },
       de: { label:'🚀 Berufe der Zukunft und KI', href:'articles/future-careers-en.html' },
@@ -752,6 +740,31 @@ function buildHome() {
   },
     // Добавляй новые статьи сюда по той же схеме
   ];
+  const CHECKLISTS = [
+    {
+      ru: { label:'👨‍👩‍👧 Чек-лист для родителей', href:'checklists/parents-checklist-ru.html' },
+      en: { label:'👨‍👩‍👧 Checklist for parents', href:'checklists/parents-checklist-en.html' },
+      de: { label:'👨‍👩‍👧 Checkliste für Eltern', href:'checklists/parents-checklist-en.html' },
+      fr: { label:'👨‍👩‍👧 Check-list pour les parents', href:'checklists/parents-checklist-en.html' },
+      es: { label:'👨‍👩‍👧 Lista para padres', href:'checklists/parents-checklist-en.html' },
+      pt: { label:'👨‍👩‍👧 Checklist para pais', href:'checklists/parents-checklist-en.html' },
+      zh: { label:'👨‍👩‍👧 家长清单', href:'checklists/parents-checklist-en.html' },
+      ar: { label:'👨‍👩‍👧 قائمة مرجعية للآباء', href:'checklists/parents-checklist-en.html' },
+      he: { label:'👨‍👩‍👧 רשימת בדיקה להורים', href:'checklists/parents-checklist-en.html' },
+    },
+    // Новые чек-листы добавляй сюда по той же схеме
+  ];
+  const checklistsBtnLabel = { ru:'Чек-листы', en:'Checklists', de:'Checklisten', fr:'Check-lists',
+    es:'Listas de control', pt:'Checklists', zh:'清单', ar:'قوائم مرجعية', he:'רשימות בדיקה' };
+  const clLabelEl = document.getElementById('checklists-btn-label');
+  if (clLabelEl) clLabelEl.textContent = checklistsBtnLabel[lang] || checklistsBtnLabel.en;
+  const clMenu = document.getElementById('checklists-menu');
+  if (clMenu) {
+    clMenu.innerHTML = CHECKLISTS.filter(c => c[lang] || c['en']).map(c => {
+      const item = c[lang] || c['en'];
+      return '<a href="' + item.href + '">' + item.label + '</a>';
+    }).join('');
+  }
   const articlesBtnLabel = { ru:'Статьи', en:'Articles', de:'Artikel', fr:'Articles',
     es:'Artículos', pt:'Artigos', zh:'文章', ar:'مقالات', he:'מאמרים' };
   const btnLabelEl = document.getElementById('articles-btn-label');

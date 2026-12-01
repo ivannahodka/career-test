@@ -141,7 +141,7 @@ a.chip:hover{background:var(--accent);color:white;transition:all .15s}
 .home-select{
   flex:1;background:var(--bg);border:1.5px solid var(--border);border-radius:var(--rs);
   color:var(--text);font-size:14px;padding:9px 12px;outline:none;cursor:pointer;
-  font-family:inherit;
+  font-family:inherit;min-width:0;max-width:100%;
 }
 .home-select:focus{border-color:var(--accent)}
 .home-go-btn{white-space:nowrap;padding:9px 18px;font-size:14px}
