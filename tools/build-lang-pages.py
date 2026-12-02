@@ -26,12 +26,18 @@ def links(l, guides):
                 ("holland-test.html", "Тест Холланда (RIASEC) — на английском"),
                 ("articles/after-9-11-grade-ru.html", "Какую профессию выбрать после 9 и 11 класса"),
                 ("articles/introvert-careers-ru.html", "Работа для интроверта: 20 профессий"),
-                ("articles/future-careers-ru.html", "Профессии будущего и ИИ")]
+                ("articles/future-careers-ru.html", "Профессии будущего и ИИ"),
+                ("checklists/teen-checklist-ru.html", "Чек-лист для подростка: как выбрать профессию"),
+                ("checklists/parents-checklist-ru.html", "Чек-лист для родителей: как помочь подростку выбрать профессию")]
     else:
         out += [("holland-test.html", guides[3]),
                 ("articles/career-after-school-en.html", "What career to choose after school (EN)"),
                 ("articles/introvert-careers-en.html", "Best jobs for introverts (EN)"),
-                ("articles/future-careers-en.html", "Future jobs in demand by 2030 (EN)")]
+                ("articles/future-careers-en.html", "Future jobs in demand by 2030 (EN)"),
+                ("checklists/teen-checklist-en.html", "Checklist for teens: how to choose a career (EN)"),
+                ("checklists/parents-checklist-en.html", "Checklist for parents: helping your teen choose a career (EN)")]
+    if l == "en":
+        out = [(h, t.replace(" (EN)", "")) for h, t in out]
     return out
 
 T = {

@@ -752,6 +752,17 @@ function buildHome() {
       ar: { label:'👨‍👩‍👧 قائمة مرجعية للآباء', href:'checklists/parents-checklist-en.html' },
       he: { label:'👨‍👩‍👧 רשימת בדיקה להורים', href:'checklists/parents-checklist-en.html' },
     },
+    {
+      ru: { label:'🧑‍🎓 Чек-лист для подростка', href:'checklists/teen-checklist-ru.html' },
+      en: { label:'🧑‍🎓 Checklist for teens', href:'checklists/teen-checklist-en.html' },
+      de: { label:'🧑‍🎓 Checkliste für Jugendliche', href:'checklists/teen-checklist-en.html' },
+      fr: { label:'🧑‍🎓 Check-list pour les ados', href:'checklists/teen-checklist-en.html' },
+      es: { label:'🧑‍🎓 Lista para adolescentes', href:'checklists/teen-checklist-en.html' },
+      pt: { label:'🧑‍🎓 Checklist para adolescentes', href:'checklists/teen-checklist-en.html' },
+      zh: { label:'🧑‍🎓 青少年清单', href:'checklists/teen-checklist-en.html' },
+      ar: { label:'🧑‍🎓 قائمة مرجعية للمراهقين', href:'checklists/teen-checklist-en.html' },
+      he: { label:'🧑‍🎓 רשימת בדיקה לבני נוער', href:'checklists/teen-checklist-en.html' },
+    },
     // Новые чек-листы добавляй сюда по той же схеме
   ];
   const checklistsBtnLabel = { ru:'Чек-листы', en:'Checklists', de:'Checklisten', fr:'Check-lists',
