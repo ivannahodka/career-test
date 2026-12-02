@@ -738,6 +738,18 @@ function buildHome() {
     ar: { label:'🤖 كيف تصبح مهندس روبوتات', href:'articles/robotics-engineer-en.html' },
     he: { label:'🤖 איך להפוך למהנדס רובוטיקה', href:'articles/robotics-engineer-en.html' },
   },
+  {
+    group: 'grpEng',
+    ru: { label:'🏗️ Как стать инженером-строителем', href:'articles/civil-engineer-ru.html' },
+    en: { label:'🏗️ How to become a Civil Engineer', href:'articles/civil-engineer-en.html' },
+    de: { label:'🏗️ Wie wird man Bauingenieur?', href:'articles/civil-engineer-en.html' },
+    fr: { label:'🏗️ Comment devenir ingénieur civil', href:'articles/civil-engineer-en.html' },
+    es: { label:'🏗️ Cómo convertirse en ingeniero civil', href:'articles/civil-engineer-en.html' },
+    pt: { label:'🏗️ Como se tornar engenheiro civil', href:'articles/civil-engineer-en.html' },
+    zh: { label:'🏗️ 如何成为土木工程师', href:'articles/civil-engineer-en.html' },
+    ar: { label:'🏗️ كيف تصبح مهندساً مدنياً', href:'articles/civil-engineer-en.html' },
+    he: { label:'🏗️ איך להפוך למהנדס אזרחי', href:'articles/civil-engineer-en.html' },
+  },
     // Добавляй новые статьи сюда по той же схеме
   ];
   const CHECKLISTS = [
