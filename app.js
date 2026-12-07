@@ -750,6 +750,18 @@ function buildHome() {
     ar: { label:'🏗️ كيف تصبح مهندساً مدنياً', href:'articles/civil-engineer-en.html' },
     he: { label:'🏗️ איך להפוך למהנדס אזרחי', href:'articles/civil-engineer-en.html' },
   },
+  {
+    group: 'grpEng',
+    ru: { label:'⚡ Как стать инженером-энергетиком', href:'articles/energy-engineer-ru.html' },
+    en: { label:'⚡ How to become an Energy Engineer', href:'articles/energy-engineer-en.html' },
+    de: { label:'⚡ Wie wird man Energietechniker?', href:'articles/energy-engineer-en.html' },
+    fr: { label:'⚡ Comment devenir ingénieur en énergie', href:'articles/energy-engineer-en.html' },
+    es: { label:'⚡ Cómo convertirse en ingeniero energético', href:'articles/energy-engineer-en.html' },
+    pt: { label:'⚡ Como se tornar engenheiro de energia', href:'articles/energy-engineer-en.html' },
+    zh: { label:'⚡ 如何成为能源工程师', href:'articles/energy-engineer-en.html' },
+    ar: { label:'⚡ كيف تصبح مهندس طاقة', href:'articles/energy-engineer-en.html' },
+    he: { label:'⚡ איך להפוך למהנדס אנרגיה', href:'articles/energy-engineer-en.html' },
+  },
     // Добавляй новые статьи сюда по той же схеме
   ];
   const CHECKLISTS = [
