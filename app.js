@@ -296,6 +296,22 @@ function buildHome() {
     careerEl.href = careerFile[lang] || 'how-to-choose-ru.html';
     careerEl.textContent = careerLabel[lang] || careerLabel.en;
   }
+  // QR code overlay on the home page
+  const qrLabel = { ru:'QR-код', en:'QR code', de:'QR-Code', fr:'QR code', es:'Código QR', pt:'Código QR',
+    zh:'二维码', ar:'رمز QR', he:'קוד QR' };
+  const qrCaption = { ru:'Наведи камеру телефона, чтобы открыть тест', en:'Point your phone camera here to open the test',
+    de:'Mit der Handykamera scannen, um den Test zu öffnen', fr:'Scannez avec l\'appareil photo du téléphone pour ouvrir le test',
+    es:'Escanea con la cámara del móvil para abrir el test', pt:'Aponte a câmera do celular para abrir o teste',
+    zh:'用手机相机扫描即可打开测试', ar:'وجّه كاميرا هاتفك لفتح الاختبار', he:'כוונו את מצלמת הטלפון כדי לפתוח את המבחן' };
+  const qrLang = qrLabel[lang] ? lang : 'en';
+  const qrLabelEl = document.getElementById('home-qr-label');
+  if (qrLabelEl) qrLabelEl.textContent = qrLabel[qrLang];
+  const qrImgEl = document.getElementById('home-qr-img');
+  if (qrImgEl) { qrImgEl.src = 'qr/qr-' + qrLang + '.svg'; qrImgEl.alt = qrLabel[qrLang]; }
+  const qrCapEl = document.getElementById('home-qr-caption');
+  if (qrCapEl) qrCapEl.textContent = qrCaption[qrLang];
+  const qrUrlEl = document.getElementById('home-qr-url');
+  if (qrUrlEl) qrUrlEl.textContent = 'ivannahodka.github.io/career-test' + (qrLang === 'ru' ? '' : '/' + qrLang);
   // Articles dropdown menu
   const ARTICLES = [
     {

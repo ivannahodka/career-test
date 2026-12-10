@@ -58,7 +58,20 @@
   .btn{background:#fff;border:2px solid #6C63FF;color:#6C63FF;border-radius:8px;padding:8px 16px;font-weight:700;cursor:pointer;font-size:.95rem}
   .btn:hover{background:#f0efff}
   .progress{color:#718096;font-size:.95rem}
+  .print-qr{display:none}
+  .qr-box{display:flex;flex-wrap:wrap;gap:16px;align-items:center;border:2px solid #6C63FF;border-radius:12px;padding:16px;margin:16px 0;background:#fff}
+  .qr-box img{width:160px;height:160px;flex-shrink:0}
+  .qr-box .qr-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .qr-full{display:none;position:fixed;inset:0;z-index:1000;background:#fff;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:16px;text-align:center}
+  .qr-full.open{display:flex}
+  .qr-full img{width:min(80vw,72vh);height:min(80vw,72vh)}
+  .qr-full .qr-url{font-size:clamp(16px,3vw,28px);font-weight:700;color:#1a202c;word-break:break-all}
+  .qr-full .qr-close{position:absolute;top:12px;right:16px;font-size:28px;background:none;border:none;cursor:pointer;color:#4a5568}
   @media print{
+    .print-qr{display:flex!important;gap:16px;align-items:center;border:1px solid #000;padding:12px;margin-top:24px;break-inside:avoid}
+    .print-qr img{width:110px;height:110px}
+    .qr-full,.qr-box .qr-actions{display:none!important}
+    .qr-box{border:1px solid #000}
     .back,.toolbar,.cta-block,.all-articles-acc,.no-print,footer{display:none!important}
     body{max-width:none;padding:0;font-size:12pt;line-height:1.5}
     h2{margin-top:20px;color:#000;border-color:#000}
@@ -87,10 +100,27 @@
   <li><label><input type="checkbox"><span>Take the <a href="../en/">career test</a> yourself so you know the questions, timing and what results look like.</span></label></li>
   <li><label><input type="checkbox"><span>Decide on the goal: introduce the world of work, help with subject choices or prepare for post-16 or post-18 decisions.</span></label></li>
   <li><label><input type="checkbox"><span>Check the tech: computer room, tablets or students' phones, and internet access.</span></label></li>
-  <li><label><input type="checkbox"><span>Prepare a short link or QR code to the test so students can open it quickly.</span></label></li>
+  <li><label><input type="checkbox"><span>Get the test's QR code ready — it's below. Show it on the projector or print it, and students open the test with their phone camera.</span></label></li>
   <li><label><input type="checkbox"><span>Check your school's policy on parental consent for assessments, especially if a counselor runs it as formal assessment.</span></label></li>
   <li><label><input type="checkbox"><span>Pick 3–4 career articles you can show as examples during the lesson.</span></label></li>
 </ul>
+
+<div class="qr-box">
+  <img src="../qr/qr-en.svg" alt="QR code for the career test">
+  <div>
+    <strong>📱 QR code for your class</strong><br>Students point their phone camera at the code and go straight to the test — no typing.<br><span style="color:#718096">ivannahodka.github.io/career-test/en</span>
+    <div class="qr-actions">
+      <button class="btn" type="button" onclick="document.getElementById('qr-full').classList.add('open')">📺 Show full screen</button>
+      <a class="btn" href="../qr/qr-en.svg" download="career-test-qr-en.svg" style="text-decoration:none">⬇️ Download QR</a>
+    </div>
+  </div>
+</div>
+<div class="qr-full" id="qr-full" onclick="if(event.target===this)this.classList.remove('open')">
+  <button class="qr-close" type="button" aria-label="Close" onclick="document.getElementById('qr-full').classList.remove('open')">✕</button>
+  <img src="../qr/qr-en.svg" alt="QR code for the career test">
+  <div class="qr-url">ivannahodka.github.io/career-test/en</div>
+</div>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape')document.getElementById('qr-full').classList.remove('open')});</script>
 
 <h2>2. Starting the lesson</h2>
 <ul class="checklist">

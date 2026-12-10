@@ -186,6 +186,7 @@
       </button>
       <div id="articles-menu" class="drop-menu" style="display:none;position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);background:white;border:1px solid #e2e8f0;border-radius:8px;box-shadow:0 4px 16px rgba(0,0,0,.1);min-width:260px;max-width:90vw;max-height:min(70vh,480px);overflow-y:auto;z-index:100"></div>
     </div>
+    <button type="button" id="home-qr-btn" onclick="document.getElementById('home-qr-full').classList.add('open')" style="background:none;border:none;cursor:pointer;color:var(--accent);font-size:14px;font-weight:500;padding:0;font-family:inherit">📱 <span id="home-qr-label">QR-код</span></button>
     <div style="position:relative;display:inline-block" id="checklists-dropdown-wrap">
       <button onclick="toggleChecklistsMenu()" style="background:none;border:none;cursor:pointer;color:var(--accent);font-size:14px;font-weight:500;padding:0;display:flex;align-items:center;gap:4px" id="checklists-btn">
         ✅ <span id="checklists-btn-label">Чек-листы</span> <span id="checklists-arrow" style="font-size:10px;transition:transform .2s">▾</span>
@@ -193,7 +194,19 @@
       <div id="checklists-menu" class="drop-menu" style="display:none;position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);background:white;border:1px solid #e2e8f0;border-radius:8px;box-shadow:0 4px 16px rgba(0,0,0,.1);min-width:240px;max-width:90vw;max-height:min(70vh,480px);overflow-y:auto;z-index:100"></div>
     </div>
   </div>
+  <div id="home-qr-full" class="home-qr-full" onclick="if(event.target===this)this.classList.remove('open')">
+    <button type="button" class="home-qr-close" aria-label="Close" onclick="document.getElementById('home-qr-full').classList.remove('open')">✕</button>
+    <img id="home-qr-img" src="qr/qr-ru.svg" alt="QR">
+    <div id="home-qr-caption" class="home-qr-caption">Наведи камеру телефона, чтобы открыть тест</div>
+    <div id="home-qr-url" class="home-qr-url">ivannahodka.github.io/career-test</div>
+  </div>
   <style>
+    .home-qr-full{display:none;position:fixed;inset:0;z-index:2000;background:#fff;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:16px;text-align:center}
+    .home-qr-full.open{display:flex}
+    .home-qr-full img{width:min(80vw,62vh);height:min(80vw,62vh)}
+    .home-qr-caption{font-size:16px;color:#4a5568}
+    .home-qr-url{font-size:clamp(15px,2.6vw,24px);font-weight:700;color:#1a202c;word-break:break-all}
+    .home-qr-close{position:absolute;top:12px;right:16px;font-size:28px;background:none;border:none;cursor:pointer;color:#4a5568}
     #articles-menu a,#checklists-menu a{display:block;padding:9px 16px 9px 28px;color:#2d3748;text-decoration:none;font-size:13px;border-bottom:1px solid #f0f0f0}
     #checklists-menu a{padding-left:16px}
     #articles-menu a:hover,#checklists-menu a:hover{background:#f7f8fc;color:var(--accent)}
@@ -220,6 +233,9 @@
       m.style.display=open?'none':'block';
       a.style.transform=open?'':'rotate(180deg)';
     }
+    document.addEventListener('keydown',function(e){
+      if(e.key==='Escape'){var q=document.getElementById('home-qr-full');if(q)q.classList.remove('open');}
+    });
     document.addEventListener('click',function(e){
       var cw=document.getElementById('checklists-dropdown-wrap');
       if(cw&&!cw.contains(e.target)){
