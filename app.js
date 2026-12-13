@@ -778,6 +778,18 @@ function buildHome() {
     ar: { label:'⚡ كيف تصبح مهندس طاقة', href:'articles/energy-engineer-en.html' },
     he: { label:'⚡ איך להפוך למהנדס אנרגיה', href:'articles/energy-engineer-en.html' },
   },
+  {
+    group: 'grpBiz',
+    ru: { label:'⚖️ Как стать юристом', href:'articles/lawyer-ru.html' },
+    en: { label:'⚖️ How to become a Lawyer', href:'articles/lawyer-en.html' },
+    de: { label:'⚖️ Wie wird man Anwalt?', href:'articles/lawyer-en.html' },
+    fr: { label:'⚖️ Comment devenir avocat', href:'articles/lawyer-en.html' },
+    es: { label:'⚖️ Cómo convertirse en abogado', href:'articles/lawyer-en.html' },
+    pt: { label:'⚖️ Como se tornar advogado', href:'articles/lawyer-en.html' },
+    zh: { label:'⚖️ 如何成为律师', href:'articles/lawyer-en.html' },
+    ar: { label:'⚖️ كيف تصبح محامياً', href:'articles/lawyer-en.html' },
+    he: { label:'⚖️ איך להפוך לעורך דין', href:'articles/lawyer-en.html' },
+  },
     // Добавляй новые статьи сюда по той же схеме
   ];
   const CHECKLISTS = [
