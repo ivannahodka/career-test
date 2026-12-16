@@ -23,11 +23,11 @@
   * { box-sizing: border-box; }
   body { font-family: system-ui, Arial, sans-serif; max-width: 900px; margin: 0 auto; padding: 24px 16px; color: #1a202c; line-height: 1.7; }
   h1 { font-size: 1.9rem; margin-bottom: 8px; line-height: 1.3; }
-  h2 { font-size: 1.3rem; margin: 48px 0 16px; color: #6C63FF; }
-  .subtitle { color: #718096; margin-bottom: 36px; font-size: 1.05rem; }
-  .back { display: inline-block; margin-bottom: 24px; color: #6C63FF; text-decoration: none; }
+  h2 { font-size: 1.3rem; margin: 48px 0 16px; color: #5b52f0; }
+  .subtitle { color: #5f6b7d; margin-bottom: 36px; font-size: 1.05rem; }
+  .back{ display: inline-block; margin-bottom: 24px; color: #5b52f0; text-decoration: none;padding:12px 0;margin-bottom:12px}
   .back:hover { text-decoration: underline; }
-  .cta { background: #6C63FF; color: white; display: inline-block; padding: 14px 32px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 1.05rem; }
+  .cta { background: #5b52f0; color: white; display: inline-block; padding: 14px 32px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 1.05rem; }
   .cta:hover { background: #5a52d5; }
   .cta-block { background: #f0efff; border-radius: 14px; padding: 28px; margin: 44px 0; text-align: center; }
   .cta-block p { margin: 0 0 16px; font-size: 1.05rem; color: #2d3748; }
@@ -41,8 +41,8 @@
     .step-block, .step-block.reverse { flex-direction: column; }
     .step-visual { flex: none; width: 100%; }
   }
-  .step-badge { display: inline-flex; align-items: center; gap: 10px; background: #6C63FF; color: white; border-radius: 100px; padding: 5px 16px 5px 5px; font-weight: 700; font-size: 0.85rem; margin-bottom: 12px; }
-  .step-badge-num { background: white; color: #6C63FF; border-radius: 50%; width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; font-size: 0.95rem; font-weight: 900; }
+  .step-badge { display: inline-flex; align-items: center; gap: 10px; background: #5b52f0; color: white; border-radius: 100px; padding: 5px 16px 5px 5px; font-weight: 700; font-size: 0.85rem; margin-bottom: 12px; }
+  .step-badge-num { background: white; color: #5b52f0; border-radius: 50%; width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; font-size: 0.95rem; font-weight: 900; }
   .step-text h3 { font-size: 1.2rem; margin: 0 0 12px; }
   .step-text p { margin: 0 0 10px; color: #4a5568; }
   .step-text ul { margin: 8px 0; padding-left: 20px; color: #4a5568; }
@@ -50,7 +50,7 @@
 
   /* MOCK UI */
   .mock { background: white; border-radius: 14px; box-shadow: 0 4px 24px rgba(0,0,0,0.12); overflow: hidden; border: 1px solid #e2e8f0; }
-  .mock-bar { background: #6C63FF; padding: 10px 16px; display: flex; align-items: center; gap: 8px; }
+  .mock-bar { background: #5b52f0; padding: 10px 16px; display: flex; align-items: center; gap: 8px; }
   .mock-bar span { color: rgba(255,255,255,0.7); font-size: 0.75rem; }
   .mock-dot { width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,0.4); }
   .mock-body { padding: 20px; }
@@ -58,24 +58,24 @@
   /* RESULT CARDS */
   .result-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 28px 0; }
   @media (max-width: 600px) { .result-grid { grid-template-columns: 1fr; } }
-  .result-card { background: #f7f8fc; border-radius: 12px; padding: 20px; border-top: 4px solid #6C63FF; }
+  .result-card { background: #f7f8fc; border-radius: 12px; padding: 20px; border-top: 4px solid #5b52f0; }
   .result-card .icon { font-size: 2rem; margin-bottom: 8px; }
   .result-card h4 { margin: 0 0 6px; font-size: 1rem; color: #2d3748; }
-  .result-card p { margin: 0; font-size: 0.88rem; color: #718096; }
+  .result-card p { margin: 0; font-size: 0.88rem; color: #5f6b7d; }
 
   /* FAQ */
   .faq { margin: 8px 0; }
   .faq summary { cursor: pointer; font-weight: 600; padding: 14px 0; border-bottom: 1px solid #e2e8f0; color: #2d3748; list-style: none; display: flex; justify-content: space-between; align-items: center; }
-  .faq summary::after { content: "＋"; color: #6C63FF; font-size: 1.2rem; }
+  .faq summary::after { content: "＋"; color: #5b52f0; font-size: 1.2rem; }
   .faq[open] summary::after { content: "－"; }
   .faq p { padding: 12px 0 8px; color: #4a5568; margin: 0; }
 
   .stat-row { display: flex; gap: 24px; margin: 24px 0; flex-wrap: wrap; }
   .stat { background: #f0efff; border-radius: 10px; padding: 16px 20px; text-align: center; flex: 1; min-width: 110px; }
-  .stat strong { display: block; font-size: 1.8rem; color: #6C63FF; }
-  .stat span { font-size: 0.85rem; color: #718096; }
+  .stat strong { display: block; font-size: 1.8rem; color: #5b52f0; }
+  .stat span { font-size: 0.85rem; color: #5f6b7d; }
 
-  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #a0aec0; font-size: 0.8rem; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #64748b; font-size: 0.8rem; }
 </style>
 <script type="application/ld+json">
 {
@@ -107,6 +107,7 @@
 </script>
 </head>
 <body>
+<main>
 
 <a class="back" href="https://ivannahodka.github.io/career-test/">← Пройти тест</a>
 
@@ -140,11 +141,11 @@
         <svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block">
           <rect width="300" height="200" fill="#f7f8fc"/>
           <text x="150" y="32" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#1a202c">🧭 Тест профориентации</text>
-          <text x="150" y="50" text-anchor="middle" font-family="Arial" font-size="9" fill="#718096">Найди свою профессию за 10 минут</text>
-          <rect x="50" y="64" width="200" height="36" rx="8" fill="#6C63FF"/>
+          <text x="150" y="50" text-anchor="middle" font-family="Arial" font-size="9" fill="#5f6b7d">Найди свою профессию за 10 минут</text>
+          <rect x="50" y="64" width="200" height="36" rx="8" fill="#5b52f0"/>
           <text x="150" y="87" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="white">▶ Начать тест профориентации</text>
           <rect x="60" y="112" width="180" height="24" rx="6" fill="white" stroke="#e2e8f0" stroke-width="1"/>
-          <text x="150" y="128" text-anchor="middle" font-family="Arial" font-size="9" fill="#718096">Знаешь профессию? Пропусти общий тест ▾</text>
+          <text x="150" y="128" text-anchor="middle" font-family="Arial" font-size="9" fill="#5f6b7d">Знаешь профессию? Пропусти общий тест ▾</text>
           <text x="150" y="158" text-anchor="middle" font-family="Arial" font-size="8" fill="#a0aec0">IT · Бизнес · Наука · Медицина · Инженерия · Творчество</text>
           <text x="150" y="174" text-anchor="middle" font-family="Arial" font-size="8" fill="#a0aec0">🇷🇺 🇺🇸 🇩🇪 🇫🇷 🇪🇸 🇵🇹 🇸🇦 🇮🇱 🇨🇳</text>
         </svg>
@@ -173,10 +174,10 @@
           <rect width="300" height="220" fill="#f7f8fc"/>
           <!-- progress bar -->
           <rect x="16" y="12" width="268" height="5" rx="3" fill="#e2e8f0"/>
-          <rect x="16" y="12" width="34" height="5" rx="3" fill="#6C63FF"/>
+          <rect x="16" y="12" width="34" height="5" rx="3" fill="#5b52f0"/>
           <text x="150" y="36" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold" fill="#1a202c">Что тебя привлекает больше всего?</text>
           <!-- answer options -->
-          <rect x="16" y="48" width="268" height="32" rx="7" fill="white" stroke="#6C63FF" stroke-width="1.5"/>
+          <rect x="16" y="48" width="268" height="32" rx="7" fill="white" stroke="#5b52f0" stroke-width="1.5"/>
           <text x="30" y="68" font-family="Arial" font-size="9" fill="#2d3748">💻 Разрабатывать программы и сервисы</text>
           <rect x="16" y="88" width="268" height="32" rx="7" fill="white" stroke="#e2e8f0" stroke-width="1"/>
           <text x="30" y="108" font-family="Arial" font-size="9" fill="#2d3748">🔬 Исследовать и ставить эксперименты</text>
@@ -185,7 +186,7 @@
           <rect x="16" y="168" width="268" height="32" rx="7" fill="white" stroke="#e2e8f0" stroke-width="1"/>
           <text x="30" y="188" font-family="Arial" font-size="9" fill="#2d3748">🏗️ Проектировать и создавать физические вещи</text>
           <!-- selected indicator -->
-          <circle cx="276" cy="64" r="7" fill="#6C63FF"/>
+          <circle cx="276" cy="64" r="7" fill="#5b52f0"/>
           <text x="276" y="68" text-anchor="middle" font-family="Arial" font-size="9" fill="white">✓</text>
         </svg>
       </div>
@@ -214,19 +215,19 @@
       <div class="mock-body">
         <svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block">
           <rect width="300" height="200" fill="#f7f8fc"/>
-          <text x="150" y="22" text-anchor="middle" font-family="Arial" font-size="9" fill="#6C63FF" font-weight="bold">ШАГ 1 · НАПРАВЛЕНИЕ</text>
+          <text x="150" y="22" text-anchor="middle" font-family="Arial" font-size="9" fill="#5b52f0" font-weight="bold">ШАГ 1 · НАПРАВЛЕНИЕ</text>
           <text x="150" y="50" text-anchor="middle" font-family="Arial" font-size="22">💻</text>
           <text x="150" y="72" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#1a202c">IT и технологии</text>
-          <text x="150" y="90" text-anchor="middle" font-family="Arial" font-size="8.5" fill="#718096">Ты мыслишь как инженер: логично, системно,</text>
-          <text x="150" y="103" text-anchor="middle" font-family="Arial" font-size="8.5" fill="#718096">с вниманием к деталям и процессам.</text>
+          <text x="150" y="90" text-anchor="middle" font-family="Arial" font-size="8.5" fill="#5f6b7d">Ты мыслишь как инженер: логично, системно,</text>
+          <text x="150" y="103" text-anchor="middle" font-family="Arial" font-size="8.5" fill="#5f6b7d">с вниманием к деталям и процессам.</text>
           <!-- bar chart -->
-          <text x="20" y="126" font-family="Arial" font-size="8" fill="#718096">IT</text>
-          <rect x="50" y="116" width="160" height="12" rx="3" fill="#6C63FF"/>
-          <text x="20" y="146" font-family="Arial" font-size="8" fill="#718096">Наука</text>
+          <text x="20" y="126" font-family="Arial" font-size="8" fill="#5f6b7d">IT</text>
+          <rect x="50" y="116" width="160" height="12" rx="3" fill="#5b52f0"/>
+          <text x="20" y="146" font-family="Arial" font-size="8" fill="#5f6b7d">Наука</text>
           <rect x="50" y="136" width="90" height="12" rx="3" fill="#a78bfa"/>
-          <text x="20" y="166" font-family="Arial" font-size="8" fill="#718096">Бизнес</text>
+          <text x="20" y="166" font-family="Arial" font-size="8" fill="#5f6b7d">Бизнес</text>
           <rect x="50" y="156" width="60" height="12" rx="3" fill="#c4b5fd"/>
-          <rect x="60" y="178" width="180" height="16" rx="5" fill="#6C63FF"/>
+          <rect x="60" y="178" width="180" height="16" rx="5" fill="#5b52f0"/>
           <text x="150" y="190" text-anchor="middle" font-family="Arial" font-size="9" fill="white" font-weight="bold">Следующий шаг →</text>
         </svg>
       </div>
@@ -251,9 +252,9 @@
         <svg viewBox="0 0 300 210" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block">
           <rect width="300" height="210" fill="#f7f8fc"/>
           <rect x="16" y="12" width="268" height="5" rx="3" fill="#e2e8f0"/>
-          <rect x="16" y="12" width="112" height="5" rx="3" fill="#6C63FF"/>
+          <rect x="16" y="12" width="112" height="5" rx="3" fill="#5b52f0"/>
           <text x="150" y="36" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold" fill="#1a202c">Что тебе интереснее в работе?</text>
-          <rect x="16" y="48" width="268" height="32" rx="7" fill="#6C63FF" opacity="0.08" stroke="#6C63FF" stroke-width="1.5"/>
+          <rect x="16" y="48" width="268" height="32" rx="7" fill="#5b52f0" opacity="0.08" stroke="#5b52f0" stroke-width="1.5"/>
           <text x="30" y="68" font-family="Arial" font-size="9" fill="#2d3748">🎨 Создавать красивые интерфейсы (Frontend)</text>
           <rect x="16" y="88" width="268" height="32" rx="7" fill="white" stroke="#e2e8f0"/>
           <text x="30" y="108" font-family="Arial" font-size="9" fill="#2d3748">⚙️ Писать серверную логику и API (Backend)</text>
@@ -288,27 +289,27 @@
       <div class="mock-body">
         <svg viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block">
           <rect width="300" height="220" fill="#f7f8fc"/>
-          <text x="150" y="20" text-anchor="middle" font-family="Arial" font-size="9" fill="#6C63FF" font-weight="bold">ШАГ 2 · ПРОФЕССИЯ</text>
+          <text x="150" y="20" text-anchor="middle" font-family="Arial" font-size="9" fill="#5b52f0" font-weight="bold">ШАГ 2 · ПРОФЕССИЯ</text>
           <text x="150" y="48" text-anchor="middle" font-family="Arial" font-size="20">🖥️</text>
           <text x="150" y="68" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#1a202c">Frontend-разработчик</text>
-          <text x="150" y="84" text-anchor="middle" font-family="Arial" font-size="8.5" fill="#718096">Создаёт всё что видит пользователь в браузере</text>
+          <text x="150" y="84" text-anchor="middle" font-family="Arial" font-size="8.5" fill="#5f6b7d">Создаёт всё что видит пользователь в браузере</text>
           <!-- sections -->
-          <text x="16" y="104" font-family="Arial" font-size="8" fill="#6C63FF" font-weight="bold">О ПРОФЕССИИ</text>
+          <text x="16" y="104" font-family="Arial" font-size="8" fill="#5b52f0" font-weight="bold">О ПРОФЕССИИ</text>
           <text x="16" y="116" font-family="Arial" font-size="7.5" fill="#4a5568">Frontend-разработчик превращает дизайн в живой</text>
           <text x="16" y="126" font-family="Arial" font-size="7.5" fill="#4a5568">интерфейс. HTML, CSS, JavaScript — основа работы.</text>
-          <text x="16" y="143" font-family="Arial" font-size="8" fill="#6C63FF" font-weight="bold">ИНСТРУМЕНТЫ</text>
+          <text x="16" y="143" font-family="Arial" font-size="8" fill="#5b52f0" font-weight="bold">ИНСТРУМЕНТЫ</text>
           <rect x="16" y="149" width="40" height="12" rx="4" fill="#e9d8fd"/>
-          <text x="36" y="159" text-anchor="middle" font-family="Arial" font-size="7" fill="#6C63FF">React</text>
+          <text x="36" y="159" text-anchor="middle" font-family="Arial" font-size="7" fill="#5b52f0">React</text>
           <rect x="62" y="149" width="40" height="12" rx="4" fill="#e9d8fd"/>
-          <text x="82" y="159" text-anchor="middle" font-family="Arial" font-size="7" fill="#6C63FF">TypeScript</text>
+          <text x="82" y="159" text-anchor="middle" font-family="Arial" font-size="7" fill="#5b52f0">TypeScript</text>
           <rect x="108" y="149" width="40" height="12" rx="4" fill="#e9d8fd"/>
-          <text x="128" y="159" text-anchor="middle" font-family="Arial" font-size="7" fill="#6C63FF">Figma</text>
-          <rect x="16" y="170" width="130" height="16" rx="5" fill="#6C63FF"/>
+          <text x="128" y="159" text-anchor="middle" font-family="Arial" font-size="7" fill="#5b52f0">Figma</text>
+          <rect x="16" y="170" width="130" height="16" rx="5" fill="#5b52f0"/>
           <text x="81" y="182" text-anchor="middle" font-family="Arial" font-size="8.5" fill="white" font-weight="bold">Моя специализация →</text>
-          <rect x="154" y="170" width="130" height="16" rx="5" fill="white" stroke="#6C63FF" stroke-width="1"/>
-          <text x="219" y="182" text-anchor="middle" font-family="Arial" font-size="8.5" fill="#6C63FF">Скачать PDF</text>
+          <rect x="154" y="170" width="130" height="16" rx="5" fill="white" stroke="#5b52f0" stroke-width="1"/>
+          <text x="219" y="182" text-anchor="middle" font-family="Arial" font-size="8.5" fill="#5b52f0">Скачать PDF</text>
           <!-- other professions -->
-          <text x="16" y="202" font-family="Arial" font-size="8" fill="#6C63FF" font-weight="bold">ДРУГИЕ ВАРИАНТЫ</text>
+          <text x="16" y="202" font-family="Arial" font-size="8" fill="#5b52f0" font-weight="bold">ДРУГИЕ ВАРИАНТЫ</text>
           <rect x="16" y="207" width="268" height="4" rx="2" fill="#e2e8f0"/>
           <rect x="16" y="207" width="190" height="4" rx="2" fill="#a78bfa"/>
         </svg>
@@ -334,15 +335,15 @@
         <svg viewBox="0 0 300 190" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block">
           <rect width="300" height="190" fill="#f7f8fc"/>
           <rect x="16" y="12" width="268" height="5" rx="3" fill="#e2e8f0"/>
-          <rect x="16" y="12" width="90" height="5" rx="3" fill="#6C63FF"/>
+          <rect x="16" y="12" width="90" height="5" rx="3" fill="#5b52f0"/>
           <text x="150" y="36" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold" fill="#1a202c">Какой фреймворк тебя привлекает?</text>
           <rect x="16" y="48" width="268" height="32" rx="7" fill="white" stroke="#e2e8f0"/>
           <text x="30" y="68" font-family="Arial" font-size="9" fill="#2d3748">⚛️ React — огромное сообщество, Meta ecosystem</text>
-          <rect x="16" y="88" width="268" height="32" rx="7" fill="#6C63FF" opacity="0.08" stroke="#6C63FF" stroke-width="1.5"/>
+          <rect x="16" y="88" width="268" height="32" rx="7" fill="#5b52f0" opacity="0.08" stroke="#5b52f0" stroke-width="1.5"/>
           <text x="30" y="108" font-family="Arial" font-size="9" fill="#2d3748">💚 Vue — плавный порог входа, понятный синтаксис</text>
           <rect x="16" y="128" width="268" height="32" rx="7" fill="white" stroke="#e2e8f0"/>
           <text x="30" y="148" font-family="Arial" font-size="9" fill="#2d3748">🔴 Angular — строгая структура, крупные проекты</text>
-          <rect x="16" y="168" width="268" height="16" rx="5" fill="#6C63FF" opacity="0.5"/>
+          <rect x="16" y="168" width="268" height="16" rx="5" fill="#5b52f0" opacity="0.5"/>
           <text x="150" y="180" text-anchor="middle" font-family="Arial" font-size="9" fill="white">Следующий вопрос →</text>
         </svg>
       </div>
@@ -369,23 +370,23 @@
       <div class="mock-body">
         <svg viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block">
           <rect width="300" height="220" fill="#f7f8fc"/>
-          <text x="150" y="20" text-anchor="middle" font-family="Arial" font-size="9" fill="#6C63FF" font-weight="bold">ШАГ 3 · СПЕЦИАЛИЗАЦИЯ</text>
+          <text x="150" y="20" text-anchor="middle" font-family="Arial" font-size="9" fill="#5b52f0" font-weight="bold">ШАГ 3 · СПЕЦИАЛИЗАЦИЯ</text>
           <text x="150" y="46" text-anchor="middle" font-family="Arial" font-size="18">💚</text>
           <text x="150" y="66" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#1a202c">Vue.js разработчик</text>
-          <text x="150" y="82" text-anchor="middle" font-family="Arial" font-size="8.5" fill="#718096">Строит интерфейсы на Vue — чисто, быстро, элегантно</text>
-          <text x="16" y="102" font-family="Arial" font-size="8" fill="#6C63FF" font-weight="bold">С ЧЕГО НАЧАТЬ</text>
+          <text x="150" y="82" text-anchor="middle" font-family="Arial" font-size="8.5" fill="#5f6b7d">Строит интерфейсы на Vue — чисто, быстро, элегантно</text>
+          <text x="16" y="102" font-family="Arial" font-size="8" fill="#5b52f0" font-weight="bold">С ЧЕГО НАЧАТЬ</text>
           <text x="24" y="116" font-family="Arial" font-size="7.5" fill="#4a5568">1. Официальный гайд Vue — vuejs.org/guide</text>
           <text x="24" y="128" font-family="Arial" font-size="7.5" fill="#4a5568">2. Курс Vue Mastery — vuemastery.com</text>
           <text x="24" y="140" font-family="Arial" font-size="7.5" fill="#4a5568">3. Сделай todo-app и положи на GitHub</text>
           <text x="24" y="152" font-family="Arial" font-size="7.5" fill="#4a5568">4. Изучи Vuex / Pinia для управления состоянием</text>
           <!-- buttons -->
-          <rect x="16" y="164" width="126" height="16" rx="5" fill="#6C63FF"/>
+          <rect x="16" y="164" width="126" height="16" rx="5" fill="#5b52f0"/>
           <text x="79" y="176" text-anchor="middle" font-family="Arial" font-size="8.5" fill="white" font-weight="bold">📄 Скачать PDF</text>
-          <rect x="152" y="164" width="130" height="16" rx="5" fill="white" stroke="#6C63FF" stroke-width="1"/>
-          <text x="217" y="176" text-anchor="middle" font-family="Arial" font-size="8.5" fill="#6C63FF">↗ Поделиться</text>
-          <text x="16" y="202" font-family="Arial" font-size="8" fill="#6C63FF" font-weight="bold">ДРУГИЕ СПЕЦИАЛИЗАЦИИ</text>
+          <rect x="152" y="164" width="130" height="16" rx="5" fill="white" stroke="#5b52f0" stroke-width="1"/>
+          <text x="217" y="176" text-anchor="middle" font-family="Arial" font-size="8.5" fill="#5b52f0">↗ Поделиться</text>
+          <text x="16" y="202" font-family="Arial" font-size="8" fill="#5b52f0" font-weight="bold">ДРУГИЕ СПЕЦИАЛИЗАЦИИ</text>
           <rect x="16" y="207" width="200" height="8" rx="4" fill="#e9d8fd"/>
-          <rect x="16" y="207" width="140" height="8" rx="4" fill="#6C63FF"/>
+          <rect x="16" y="207" width="140" height="8" rx="4" fill="#5b52f0"/>
         </svg>
       </div>
     </div>
@@ -470,6 +471,7 @@
   <p>Да. Если ты уже знаешь своё направление или профессию — можно перейти сразу к нужному этапу через выпадающий список «Знаешь профессию? Пропусти общий тест» на главной странице.</p>
 </details>
 
+</main>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/">Пройти тест</a> · <a href="how-to-choose-ru.html">Как выбрать профессию</a> · <a href="glossary-static.html">Глоссарий терминов</a> · <strong>RU</strong> · <a href="how-to-use-en.html">EN</a> · <a href="how-to-use-de.html">DE</a> · <a href="how-to-use-fr.html">FR</a> · <a href="how-to-use-es.html">ES</a> · <a href="how-to-use-pt.html">PT</a> · <a href="how-to-use-zh.html">ZH</a> · <a href="how-to-use-ar.html">AR</a> · <a href="how-to-use-he.html">HE</a></p>
 </footer>

@@ -26,40 +26,40 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #6C63FF;color:#6C63FF}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
-  .subtitle{color:#718096;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #6C63FF;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#6C63FF;text-decoration:none;font-size:.95rem}
+  .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
+  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#6C63FF;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
   .cta:hover{background:#5a52d5}
   .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#6C63FF;color:white;padding:10px 12px;text-align:left}
+  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#a0aec0;font-size:.8rem}
+  footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#6C63FF}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
   .checklist{list-style:none;padding-left:0}
   .checklist li{background:#f7f8fc;border-radius:8px;padding:10px 14px;margin:8px 0}
   .checklist label{display:flex;gap:12px;align-items:flex-start;cursor:pointer}
-  .checklist input{width:20px;height:20px;margin-top:4px;flex-shrink:0;accent-color:#6C63FF}
-  .checklist input:checked + span{color:#718096;text-decoration:line-through}
+  .checklist input{width:20px;height:20px;margin-top:4px;flex-shrink:0;accent-color:#5b52f0}
+  .checklist input:checked + span{color:#5f6b7d;text-decoration:line-through}
   .toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:16px 0}
-  .btn{background:#fff;border:2px solid #6C63FF;color:#6C63FF;border-radius:8px;padding:8px 16px;font-weight:700;cursor:pointer;font-size:.95rem}
+  .btn{background:#fff;border:2px solid #5b52f0;color:#5b52f0;border-radius:8px;padding:8px 16px;font-weight:700;cursor:pointer;font-size:.95rem;min-height:44px}
   .btn:hover{background:#f0efff}
-  .progress{color:#718096;font-size:.95rem}
+  .progress{color:#5f6b7d;font-size:.95rem}
   .print-qr{display:none}
-  .qr-box{display:flex;flex-wrap:wrap;gap:16px;align-items:center;border:2px solid #6C63FF;border-radius:12px;padding:16px;margin:16px 0;background:#fff}
+  .qr-box{display:flex;flex-wrap:wrap;gap:16px;align-items:center;border:2px solid #5b52f0;border-radius:12px;padding:16px;margin:16px 0;background:#fff}
   .qr-box img{width:160px;height:160px;flex-shrink:0}
   .qr-box .qr-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
   .qr-full{display:none;position:fixed;inset:0;z-index:1000;background:#fff;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:16px;text-align:center}
@@ -81,6 +81,7 @@
 </style>
 </head>
 <body>
+<main>
 <a class="back" href="https://ivannahodka.github.io/career-test/en/">← Free career test</a>
 
 <h1>How to Choose a University: A Checklist for Applicants</h1>
@@ -302,6 +303,7 @@
 </details>
 </div>
 
+</main>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/en/">Career test</a> · <a href="../glossary-static-en.html">Glossary</a> · <a href="university-checklist-ru.html">Русский</a></p>
 </footer>
