@@ -29,6 +29,7 @@ def links(l, guides):
                 ("articles/future-careers-ru.html", "Профессии будущего и ИИ"),
                 ("checklists/teen-checklist-ru.html", "Чек-лист для подростка: как выбрать профессию"),
                 ("checklists/teacher-checklist-ru.html", "Чек-лист для учителя: профориентационное занятие с тестом"),
+                ("checklists/university-checklist-ru.html", "Чек-лист: как выбрать вуз и поступить"),
                 ("checklists/parents-checklist-ru.html", "Чек-лист для родителей: как помочь подростку выбрать профессию")]
     else:
         out += [("holland-test.html", guides[3]),
@@ -37,6 +38,7 @@ def links(l, guides):
                 ("articles/future-careers-en.html", "Future jobs in demand by 2030 (EN)"),
                 ("checklists/teen-checklist-en.html", "Checklist for teens: how to choose a career (EN)"),
                 ("checklists/teacher-checklist-en.html", "Checklist for teachers: a career lesson with a test (EN)"),
+                ("checklists/university-checklist-en.html", "Checklist: how to choose a university (EN)"),
                 ("checklists/parents-checklist-en.html", "Checklist for parents: helping your teen choose a career (EN)")]
     if l == "en":
         out = [(h, t.replace(" (EN)", "")) for h, t in out]

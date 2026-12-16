@@ -826,6 +826,17 @@ function buildHome() {
       ar: { label:'👩‍🏫 قائمة مرجعية للمعلمين', href:'checklists/teacher-checklist-en.html' },
       he: { label:'👩‍🏫 רשימת בדיקה למורים', href:'checklists/teacher-checklist-en.html' },
     },
+    {
+      ru: { label:'🏛️ Как выбрать вуз', href:'checklists/university-checklist-ru.html' },
+      en: { label:'🏛️ Choosing a university', href:'checklists/university-checklist-en.html' },
+      de: { label:'🏛️ Die richtige Hochschule wählen', href:'checklists/university-checklist-en.html' },
+      fr: { label:'🏛️ Choisir son université', href:'checklists/university-checklist-en.html' },
+      es: { label:'🏛️ Cómo elegir universidad', href:'checklists/university-checklist-en.html' },
+      pt: { label:'🏛️ Como escolher a universidade', href:'checklists/university-checklist-en.html' },
+      zh: { label:'🏛️ 如何选择大学', href:'checklists/university-checklist-en.html' },
+      ar: { label:'🏛️ كيف تختار الجامعة', href:'checklists/university-checklist-en.html' },
+      he: { label:'🏛️ איך לבחור אוניברסיטה', href:'checklists/university-checklist-en.html' },
+    },
     // Новые чек-листы добавляй сюда по той же схеме
   ];
   const checklistsBtnLabel = { ru:'Чек-листы', en:'Checklists', de:'Checklisten', fr:'Check-lists',
