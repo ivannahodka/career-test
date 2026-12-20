@@ -105,6 +105,8 @@
 ## Creative career guides
 - [Graphic Designer](https://ivannahodka.github.io/career-test/articles/graphic-designer-en.html): What a graphic designer does, how it differs from UX/UI design and illustration, composition/typography/color, software (Figma, Illustrator, free alternatives), timeline, free resources, and building a portfolio.
 - [Графический дизайнер](https://ivannahodka.github.io/career-test/articles/graphic-designer-ru.html)
+- [Architect](https://ivannahodka.github.io/career-test/articles/architect-en.html): What architects do, specialties (building, urban planning, landscape, interior, conservation, BIM, visualization), degrees and licensing in the US (NAAB B.Arch/M.Arch, AXP, ARE), UK (Parts 1-3, ARB, RIBA) and India (NATA, JEE Paper 2, B.Arch, COA), portfolio, skills and software, pay, architect vs interior designer.
+- [Архитектор](https://ivannahodka.github.io/career-test/articles/architect-ru.html)
 
 ## Education career guides
 - [Teacher](https://ivannahodka.github.io/career-test/articles/teacher-en.html): What teachers do, where they work, how to qualify in the US and UK (licensing, QTS, alternative routes for career changers), skills, timeline, free resources and pay.

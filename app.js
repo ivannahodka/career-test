@@ -790,6 +790,18 @@ function buildHome() {
     ar: { label:'⚖️ كيف تصبح محامياً', href:'articles/lawyer-en.html' },
     he: { label:'⚖️ איך להפוך לעורך דין', href:'articles/lawyer-en.html' },
   },
+  {
+    group: 'grpCre',
+    ru: { label:'🏛️ Как стать архитектором', href:'articles/architect-ru.html' },
+    en: { label:'🏛️ How to become an Architect', href:'articles/architect-en.html' },
+    de: { label:'🏛️ Wie wird man Architekt?', href:'articles/architect-en.html' },
+    fr: { label:'🏛️ Comment devenir architecte', href:'articles/architect-en.html' },
+    es: { label:'🏛️ Cómo convertirse en arquitecto', href:'articles/architect-en.html' },
+    pt: { label:'🏛️ Como se tornar arquiteto', href:'articles/architect-en.html' },
+    zh: { label:'🏛️ 如何成为建筑师', href:'articles/architect-en.html' },
+    ar: { label:'🏛️ كيف تصبح مهندساً معمارياً', href:'articles/architect-en.html' },
+    he: { label:'🏛️ איך להפוך לאדריכל', href:'articles/architect-en.html' },
+  },
     // Добавляй новые статьи сюда по той же схеме
   ];
   const CHECKLISTS = [
