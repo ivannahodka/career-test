@@ -849,6 +849,17 @@ function buildHome() {
       ar: { label:'🏛️ كيف تختار الجامعة', href:'checklists/university-checklist-en.html' },
       he: { label:'🏛️ איך לבחור אוניברסיטה', href:'checklists/university-checklist-en.html' },
     },
+    {
+      ru: { label:'🔁 Смена профессии', href:'checklists/career-change-checklist-ru.html' },
+      en: { label:'🔁 Changing careers', href:'checklists/career-change-checklist-en.html' },
+      de: { label:'🔁 Berufswechsel', href:'checklists/career-change-checklist-en.html' },
+      fr: { label:'🔁 Changer de métier', href:'checklists/career-change-checklist-en.html' },
+      es: { label:'🔁 Cambiar de profesión', href:'checklists/career-change-checklist-en.html' },
+      pt: { label:'🔁 Mudar de profissão', href:'checklists/career-change-checklist-en.html' },
+      zh: { label:'🔁 转行', href:'checklists/career-change-checklist-en.html' },
+      ar: { label:'🔁 تغيير المهنة', href:'checklists/career-change-checklist-en.html' },
+      he: { label:'🔁 החלפת מקצוע', href:'checklists/career-change-checklist-en.html' },
+    },
     // Новые чек-листы добавляй сюда по той же схеме
   ];
   const checklistsBtnLabel = { ru:'Чек-листы', en:'Checklists', de:'Checklisten', fr:'Check-lists',
