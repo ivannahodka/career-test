@@ -3,24 +3,26 @@
 // To add a new domain: add its name/sub to each language entry below.
 const HOME_UI = {
   ru: {
-    homeTag:'Тесты профориентации', homeTitle:'Выбери категорию',
-    homeSub:'Пройди тест — узнай, какая профессия тебе подойдёт',
-    domainIT:'IT & Технологии', domainITSub:'9 профессий',
-    domainCreative:'Творческие профессии', domainCreativeSub:'7 профессий', domainBusiness:'Бизнес & Менеджмент', domainBusinessSub:'6 профессий', domainScience:'Наука & Медицина', domainScienceSub:'6 профессий', domainPedagogy:'Педагогика & Общество', domainPedagogySub:'6 профессий', domainEngineering:'Инженерия & Производство', domainEngineeringSub:'6 профессий',
+    brandSub:"тест профориентации", trust1:"Бесплатно, без регистрации", trust2:"Включая тесты Холланда и Климова", trust3:"40 профессий в 6 направлениях", secTitle:"Или выбери направление сразу", pvTop:"Пример результата", pvTitle:"Тебе больше всего подходит", pvFoot:"+ 3 профессии с описанием и статьями", menuLabel:"Меню",
+    homeTag:'Тесты профориентации', homeTitle:"Узнай, какая профессия тебе подходит",
+    homeSub:"Ответь на 10 вопросов о своих интересах — тест покажет подходящее направление и конкретные профессии.",
+    domainIT:"IT и технологии", domainITSub:'9 профессий',
+    domainCreative:'Творческие профессии', domainCreativeSub:'7 профессий', domainBusiness:"Бизнес и менеджмент", domainBusinessSub:'6 профессий', domainScience:"Наука и медицина", domainScienceSub:'6 профессий', domainPedagogy:"Педагогика и общество", domainPedagogySub:'6 профессий', domainEngineering:"Инженерия и производство", domainEngineeringSub:'6 профессий',
     domainSoon:'Скоро', backHome:'← Все тесты',
     grpGuide:'🧭 Выбор профессии', grpDev:'💻 Разработка', grpData:'📊 Данные & ИИ', grpInfra:'🚀 Инфраструктура',
     grpSec:'🔐 Безопасность', grpDes:'🎨 Дизайн', grpQa:'🔍 Тестирование',
     grpPm:'📋 Product Management', grpBiz:'💼 Бизнес & Менеджмент', grpSci:'🔬 Наука & Медицина', grpEng:'⚙️ Инженерия', grpCre:'🖌️ Творчество', grpEdu:'👩‍🏫 Педагогика',
     directLabel:'Знаешь профессию? Пропусти общий тест:',
     directPlaceholder:'— выбери профессию —', directGoBtn:'Начать →',
-    poCta:'Не знаешь с чего начать? Пройди тест профориентации',
-    footer:'© IT Career Test · Автор: Иван Тарасенко<br>Бесплатно · Без регистрации',
+    poCta:"Пройти тест — 10 минут",
+    footer:"© 2026 Career Test · Автор: Иван Тарасенко",
     disclaimer:'Результаты носят ознакомительный характер и не являются профессиональным заключением. Тест — инструмент для самоопределения, а не окончательный ответ.',
     glossaryLink:'📖 Глоссарий: IT, Дизайн, Бизнес…'
   },
   en: {
-    homeTag:'Career Tests', homeTitle:'Choose a category',
-    homeSub:'Take the test and find out which career suits you',
+    brandSub:"career orientation test", trust1:"Free, no sign-up", trust2:"Includes Holland and Klimov tests", trust3:"40 careers in 6 fields", secTitle:"Or pick a field right away", pvTop:"Sample result", pvTitle:"Your best match", pvFoot:"+ 3 careers with descriptions and articles", menuLabel:"Menu",
+    homeTag:'Career Tests', homeTitle:"Find out which career suits you",
+    homeSub:"Answer 10 questions about your interests — the test will show a matching field and specific careers.",
     domainIT:'IT & Technology', domainITSub:'9 careers',
     domainCreative:'Creative Careers', domainCreativeSub:'7 careers', domainBusiness:'Business & Management', domainBusinessSub:'6 careers', domainScience:'Science & Medicine', domainScienceSub:'6 careers', domainPedagogy:'Pedagogy & Society', domainPedagogySub:'6 careers', domainEngineering:'Engineering & Production', domainEngineeringSub:'6 careers',
     domainSoon:'Coming soon', backHome:'← All tests',
@@ -29,14 +31,15 @@ const HOME_UI = {
     grpPm:'📋 Product Management', grpBiz:'💼 Business & Management', grpSci:'🔬 Science & Medicine', grpEng:'⚙️ Engineering', grpCre:'🖌️ Creative', grpEdu:'👩‍🏫 Education',
     directLabel:'Know your field? Skip the general test:',
     directPlaceholder:'— choose a career —', directGoBtn:'Start →',
-    poCta:'Not sure where to start? Take the orientation test',
-    footer:'© IT Career Test · by Ivan Tarasenko<br>Free · No sign-up',
+    poCta:"Take the test — 10 minutes",
+    footer:"© 2026 Career Test · by Ivan Tarasenko",
     disclaimer:'Results are for informational purposes only and do not constitute professional career advice. This test is a self-discovery tool, not a definitive answer.',
     glossaryLink:'📖 Glossary: IT, Design, Business…'
   },
   de: {
-    homeTag:'Karrieretests', homeTitle:'Kategorie wählen',
-    homeSub:'Mach den Test und finde heraus, welcher Beruf zu dir passt',
+    brandSub:"Berufsorientierungstest", trust1:"Kostenlos, ohne Anmeldung", trust2:"Inklusive Holland- und Klimow-Test", trust3:"40 Berufe in 6 Bereichen", secTitle:"Oder wähle direkt einen Bereich", pvTop:"Beispielergebnis", pvTitle:"Am besten passt zu dir", pvFoot:"+ 3 Berufe mit Beschreibung und Artikeln", menuLabel:"Menü",
+    homeTag:'Karrieretests', homeTitle:"Finde heraus, welcher Beruf zu dir passt",
+    homeSub:"Beantworte 10 Fragen zu deinen Interessen – der Test zeigt dir eine passende Richtung und konkrete Berufe.",
     domainIT:'IT & Technologie', domainITSub:'9 Berufe',
     domainCreative:'Kreative Berufe', domainCreativeSub:'7 Berufe', domainBusiness:'Business & Management', domainBusinessSub:'6 Berufe', domainScience:'Wissenschaft & Medizin', domainScienceSub:'6 Berufe', domainPedagogy:'Pädagogik & Gesellschaft', domainPedagogySub:'6 Berufe', domainEngineering:'Ingenieurwesen & Produktion', domainEngineeringSub:'6 Berufe',
     domainSoon:'Bald verfügbar', backHome:'← Alle Tests',
@@ -45,14 +48,15 @@ const HOME_UI = {
     grpPm:'📋 Product Management', grpBiz:'💼 Business & Management', grpSci:'🔬 Wissenschaft & Medizin', grpEng:'⚙️ Ingenieurwesen', grpCre:'🖌️ Kreativberufe', grpEdu:'👩‍🏫 Bildung',
     directLabel:'Kennst du deinen Bereich? Überspringe den allgemeinen Test:',
     directPlaceholder:'— Beruf wählen —', directGoBtn:'Starten →',
-    poCta:'Unsicher, womit du anfangen sollst? Starte den Orientierungstest',
-    footer:'© IT Career Test · Ivan Tarasenko<br>Kostenlos · Ohne Anmeldung',
+    poCta:"Test starten – 10 Minuten",
+    footer:"© 2026 Career Test · Ivan Tarasenko",
     disclaimer:'Die Ergebnisse dienen nur zur Orientierung und stellen keine professionelle Beratung dar. Dieser Test ist ein Hilfsmittel zur Selbstfindung, keine endgültige Antwort.',
     glossaryLink:'📖 Glossar: IT, Design, Business…'
   },
   fr: {
-    homeTag:'Tests de carrière', homeTitle:'Choisir une catégorie',
-    homeSub:'Passe le test et découvre quelle carrière te correspond',
+    brandSub:"test d'orientation", trust1:"Gratuit, sans inscription", trust2:"Tests de Holland et de Klimov inclus", trust3:"40 métiers dans 6 domaines", secTitle:"Ou choisis directement un domaine", pvTop:"Exemple de résultat", pvTitle:"Ce qui te correspond le mieux", pvFoot:"+ 3 métiers avec descriptions et articles", menuLabel:"Menu",
+    homeTag:'Tests de carrière', homeTitle:"Découvre le métier qui te correspond",
+    homeSub:"Réponds à 10 questions sur tes centres d'intérêt : le test t'indique un domaine adapté et des métiers concrets.",
     domainIT:'IT & Technologie', domainITSub:'9 métiers',
     domainCreative:'Métiers créatifs', domainCreativeSub:'7 métiers', domainBusiness:'Business & Management', domainBusinessSub:'6 métiers', domainScience:'Sciences & Médecine', domainScienceSub:'6 métiers', domainPedagogy:'Pédagogie & Société', domainPedagogySub:'6 métiers', domainEngineering:'Ingénierie & Production', domainEngineeringSub:'6 métiers',
     domainSoon:'Bientôt', backHome:'← Tous les tests',
@@ -61,14 +65,15 @@ const HOME_UI = {
     grpPm:'📋 Product Management', grpBiz:'💼 Business & Management', grpSci:'🔬 Science & Médecine', grpEng:'⚙️ Ingénierie', grpCre:'🖌️ Métiers créatifs', grpEdu:'👩‍🏫 Éducation',
     directLabel:'Tu connais ton domaine? Saute le test général:',
     directPlaceholder:'— choisir un métier —', directGoBtn:'Démarrer →',
-    poCta:'Pas sûr par où commencer? Passe le test d\'orientation',
-    footer:'© IT Career Test · Ivan Tarasenko<br>Gratuit · Sans inscription',
+    poCta:"Faire le test — 10 minutes",
+    footer:"© 2026 Career Test · Ivan Tarasenko",
     disclaimer:'Les résultats sont fournis à titre informatif uniquement et ne constituent pas un avis professionnel. Ce test est un outil d\'aide à la découverte de soi, pas une réponse définitive.',
     glossaryLink:'📖 Glossaire : IT, Design, Business…'
   },
   es: {
-    homeTag:'Tests de orientación', homeTitle:'Elige una categoría',
-    homeSub:'Haz el test y descubre qué carrera te conviene',
+    brandSub:"test de orientación vocacional", trust1:"Gratis, sin registro", trust2:"Incluye los tests de Holland y Klímov", trust3:"40 profesiones en 6 áreas", secTitle:"O elige un área directamente", pvTop:"Ejemplo de resultado", pvTitle:"Lo que más te encaja", pvFoot:"+ 3 profesiones con descripción y artículos", menuLabel:"Menú",
+    homeTag:'Tests de orientación', homeTitle:"Descubre qué profesión te encaja",
+    homeSub:"Responde 10 preguntas sobre tus intereses: el test te mostrará un área adecuada y profesiones concretas.",
     domainIT:'IT & Tecnología', domainITSub:'9 profesiones',
     domainCreative:'Profesiones creativas', domainCreativeSub:'7 profesiones', domainBusiness:'Negocios & Gestión', domainBusinessSub:'6 profesiones', domainScience:'Ciencia & Medicina', domainScienceSub:'6 profesiones', domainPedagogy:'Pedagogía & Sociedad', domainPedagogySub:'6 profesiones', domainEngineering:'Ingeniería & Producción', domainEngineeringSub:'6 profesiones',
     domainSoon:'Próximamente', backHome:'← Todos los tests',
@@ -77,14 +82,15 @@ const HOME_UI = {
     grpPm:'📋 Product Management', grpBiz:'💼 Negocios & Gestión', grpSci:'🔬 Ciencia & Medicina', grpEng:'⚙️ Ingeniería', grpCre:'🖌️ Creatividad', grpEdu:'👩‍🏫 Educación',
     directLabel:'¿Sabes tu área? Salta el test general:',
     directPlaceholder:'— elige una profesión —', directGoBtn:'Iniciar →',
-    poCta:'¿No sabes por dónde empezar? Haz el test de orientación',
-    footer:'© IT Career Test · Ivan Tarasenko<br>Gratis · Sin registro',
+    poCta:"Hacer el test — 10 minutos",
+    footer:"© 2026 Career Test · Ivan Tarasenko",
     disclaimer:'Los resultados son solo orientativos y no constituyen asesoramiento profesional. Este test es una herramienta de autodescubrimiento, no una respuesta definitiva.',
     glossaryLink:'📖 Glosario: IT, Diseño, Negocios…'
   },
   pt: {
-    homeTag:'Testes de carreira', homeTitle:'Escolha uma categoria',
-    homeSub:'Faça o teste e descubra qual carreira é ideal para você',
+    brandSub:"teste vocacional", trust1:"Grátis, sem cadastro", trust2:"Inclui os testes de Holland e Klimov", trust3:"40 profissões em 6 áreas", secTitle:"Ou escolha uma área agora", pvTop:"Exemplo de resultado", pvTitle:"O que mais combina com você", pvFoot:"+ 3 profissões com descrição e artigos", menuLabel:"Menu",
+    homeTag:'Testes de carreira', homeTitle:"Descubra qual profissão combina com você",
+    homeSub:"Responda a 10 perguntas sobre seus interesses — o teste mostra uma área adequada e profissões concretas.",
     domainIT:'IT & Tecnologia', domainITSub:'9 profissões',
     domainCreative:'Profissões criativas', domainCreativeSub:'7 profissões', domainBusiness:'Negócios & Gestão', domainBusinessSub:'6 profissões', domainScience:'Ciência & Medicina', domainScienceSub:'6 profissões', domainPedagogy:'Pedagogia & Sociedade', domainPedagogySub:'6 carreiras', domainEngineering:'Engenharia & Produção', domainEngineeringSub:'6 carreiras',
     domainSoon:'Em breve', backHome:'← Todos os testes',
@@ -93,14 +99,15 @@ const HOME_UI = {
     grpPm:'📋 Product Management', grpBiz:'💼 Negócios & Gestão', grpSci:'🔬 Ciência & Medicina', grpEng:'⚙️ Engenharia', grpCre:'🖌️ Criatividade', grpEdu:'👩‍🏫 Educação',
     directLabel:'Conhece sua área? Pule o teste geral:',
     directPlaceholder:'— escolha uma profissão —', directGoBtn:'Iniciar →',
-    poCta:'Não sabes por onde começar? Faz o teste de orientação',
-    footer:'© IT Career Test · Ivan Tarasenko<br>Gratuito · Sem cadastro',
+    poCta:"Fazer o teste — 10 minutos",
+    footer:"© 2026 Career Test · Ivan Tarasenko",
     disclaimer:'Os resultados são apenas informativos e não constituem aconselhamento profissional. Este teste é uma ferramenta de autodescoberta, não uma resposta definitiva.',
     glossaryLink:'📖 Glossário: IT, Design, Negócios…'
   },
   ar: {
-    homeTag:'اختبارات التوجيه المهني', homeTitle:'اختر فئة',
-    homeSub:'أجرِ الاختبار واكتشف المهنة التي تناسبك',
+    brandSub:"اختبار التوجيه المهني", trust1:"مجاني وبدون تسجيل", trust2:"يتضمن اختباري هولاند وكليموف", trust3:"40 مهنة في 6 مجالات", secTitle:"أو اختر مجالًا مباشرة", pvTop:"مثال على النتيجة", pvTitle:"الأنسب لك", pvFoot:"+ 3 مهن مع وصف ومقالات", menuLabel:"القائمة",
+    homeTag:'اختبارات التوجيه المهني', homeTitle:"اكتشف المهنة التي تناسبك",
+    homeSub:"أجب عن 10 أسئلة حول اهتماماتك، وسيُظهر لك الاختبار المجال المناسب ومهنًا محددة.",
     domainIT:'تكنولوجيا المعلومات', domainITSub:'9 مهن',
     domainCreative:'المهن الإبداعية', domainCreativeSub:'7 مهن', domainBusiness:'الأعمال والإدارة', domainBusinessSub:'6 مهن', domainScience:'العلوم والطب', domainScienceSub:'6 مهن', domainPedagogy:'التربية والمجتمع', domainPedagogySub:'٦ مهن', domainEngineering:'الهندسة والإنتاج', domainEngineeringSub:'٦ مهن',
     domainSoon:'قريباً', backHome:'← جميع الاختبارات',
@@ -109,14 +116,15 @@ const HOME_UI = {
     grpQa:'🔍 الاختبار', grpPm:'📋 إدارة المنتج', grpBiz:'💼 الأعمال والإدارة', grpSci:'🔬 العلوم والطب', grpEng:'⚙️ الهندسة', grpCre:'🖌️ الإبداع', grpEdu:'👩‍🏫 التعليم',
     directLabel:'هل تعرف مجالك؟ تخطَّ الاختبار العام:',
     directPlaceholder:'— اختر مهنة —', directGoBtn:'ابدأ →',
-    poCta:'لست متأكداً من أين تبدأ؟ أجرِ اختبار التوجيه المهني',
-    footer:'© IT Career Test · Ivan Tarasenko<br>مجاني · بدون تسجيل',
+    poCta:"ابدأ الاختبار — 10 دقائق",
+    footer:"© 2026 Career Test · إيفان تاراسينكو",
     disclaimer:'النتائج لأغراض إعلامية فقط ولا تمثل استشارة مهنية. هذا الاختبار أداة مساعدة على التعرف بالذات، وليس إجابة نهائية.',
     glossaryLink:'📖 المعجم: IT، التصميم، الأعمال…'
   },
   he: {
-    homeTag:'מבחני כיוון מקצועי', homeTitle:'בחר קטגוריה',
-    homeSub:'עשה את המבחן וגלה איזו קריירה מתאימה לך',
+    brandSub:"מבחן התאמה מקצועית", trust1:"חינם, ללא הרשמה", trust2:"כולל מבחני הולנד וקלימוב", trust3:"40 מקצועות ב-6 תחומים", secTitle:"או בחר תחום ישירות", pvTop:"דוגמה לתוצאה", pvTitle:"הכי מתאים לך", pvFoot:"+ 3 מקצועות עם תיאור ומאמרים", menuLabel:"תפריט",
+    homeTag:'מבחני כיוון מקצועי', homeTitle:"גלה איזה מקצוע מתאים לך",
+    homeSub:"ענה על 10 שאלות על תחומי העניין שלך — המבחן יראה לך תחום מתאים ומקצועות ספציפיים.",
     domainIT:'IT וטכנולוגיה', domainITSub:'9 מקצועות',
     domainCreative:'מקצועות יצירתיים', domainCreativeSub:'7 מקצועות', domainBusiness:'עסקים וניהול', domainBusinessSub:'6 מקצועות', domainScience:'מדע ורפואה', domainScienceSub:'6 מקצועות', domainPedagogy:'פדגוגיה וחברה', domainPedagogySub:'6 מקצועות', domainEngineering:'הנדסה וייצור', domainEngineeringSub:'6 מקצועות',
     domainSoon:'בקרוב', backHome:'← כל המבחנים',
@@ -125,14 +133,15 @@ const HOME_UI = {
     grpQa:'🔍 בדיקות', grpPm:'📋 ניהול מוצר', grpBiz:'💼 עסקים וניהול', grpSci:'🔬 מדע ורפואה', grpEng:'⚙️ הנדסה', grpCre:'🖌️ יצירה', grpEdu:'👩‍🏫 חינוך',
     directLabel:'מכיר את התחום שלך? דלג על המבחן הכללי:',
     directPlaceholder:'— בחר מקצוע —', directGoBtn:'התחל →',
-    poCta:'לא בטוח מאיפה להתחיל? עשה את מבחן האוריינטציה',
-    footer:'© IT Career Test · Ivan Tarasenko<br>חינמי · ללא הרשמה',
+    poCta:"להתחיל את המבחן — 10 דקות",
+    footer:"© 2026 Career Test · איוואן טרסנקו",
     disclaimer:'התוצאות הן למטרות מידע בלבד ואינן מהוות ייעוץ מקצועי. מבחן זה הוא כלי לגילוי עצמי, לא תשובה סופית.',
     glossaryLink:'📖 מילון: IT, עיצוב, עסקים…'
   },
   zh: {
-    homeTag:'青少年职业测试', homeTitle:'选择你的方向',
-    homeSub:'做测试，发现最适合你的职业',
+    brandSub:"职业倾向测试", trust1:"免费，无需注册", trust2:"包含霍兰德和克里莫夫测试", trust3:"6 个方向，40 种职业", secTitle:"或直接选择方向", pvTop:"结果示例", pvTitle:"最适合你的方向", pvFoot:"+ 3 个职业的介绍和文章", menuLabel:"菜单",
+    homeTag:'青少年职业测试', homeTitle:"看看哪种职业适合你",
+    homeSub:"回答 10 个关于兴趣的问题——测试会告诉你适合的方向和具体职业。",
     domainIT:'IT与科技', domainITSub:'9个职业',
     domainCreative:'创意职业', domainCreativeSub:'7个职业', domainBusiness:'商业与管理', domainBusinessSub:'6个职业', domainScience:'科学与医学', domainScienceSub:'6个职业', domainPedagogy:'教育与社会', domainPedagogySub:'6个职业', domainEngineering:'工程与制造', domainEngineeringSub:'6个职业',
     domainSoon:'即将推出', backHome:'← 所有测试',
@@ -141,8 +150,8 @@ const HOME_UI = {
     grpQa:'🔍 测试', grpPm:'📋 产品管理', grpBiz:'💼 商业与管理', grpSci:'🔬 科学与医学', grpEng:'⚙️ 工程', grpCre:'🖌️ 创意', grpEdu:'👩‍🏫 教育',
     directLabel:'已知道自己的方向？直接开始：',
     directPlaceholder:'— 选择职业 —', directGoBtn:'开始 →',
-    poCta:'不确定从哪里开始？做一下职业定向测试',
-    footer:'© IT Career Test · Ivan Tarasenko<br>免费 · 无需注册',
+    poCta:"开始测试 — 10 分钟",
+    footer:"© 2026 Career Test · Ivan Tarasenko",
     disclaimer:'测试结果仅供参考，不构成专业建议。本测试是自我探索工具，不是最终答案。',
     glossaryLink:'📖 词汇表：IT、设计、商业…'
   }
@@ -244,6 +253,14 @@ function buildHome() {
 
   // Texts
   _setT(document.getElementById('home-tag'), hu('homeTag'));
+  ['brandSub','trust1','trust2','trust3','secTitle','pvTop','pvTitle','pvFoot'].forEach(function(k){
+    _setT(document.getElementById(k.replace(/[A-Z0-9]/g, function(c){ return '-' + c.toLowerCase(); })), hu(k));
+  });
+  _setT(document.getElementById('pv-main'), hu('domainIT'));
+  _setT(document.getElementById('pv-r1'), hu('domainIT'));
+  _setT(document.getElementById('pv-r2'), hu('domainEngineering'));
+  _setT(document.getElementById('pv-r3'), hu('domainScience'));
+  var mt = document.getElementById('menu-toggle'); if (mt) mt.setAttribute('aria-label', hu('menuLabel'));
   _setT(document.getElementById('home-title'), hu('homeTitle'));
   _setT(document.getElementById('home-sub'), hu('homeSub'));
   _setT(document.getElementById('dc-it-name'), hu('domainIT'));
@@ -255,15 +272,15 @@ function buildHome() {
   const dcBizSub = document.getElementById('dc-business-sub');
   if (dcBizSub) _setT(dcBizSub, hu('domainBusinessSub') || '6 профессий');
   const dcSciEl = document.getElementById('dc-science-name');
-  if (dcSciEl) _setT(dcSciEl, hu('domainScience') || 'Наука & Медицина');
+  if (dcSciEl) _setT(dcSciEl, hu('domainScience') || 'Наука и медицина');
   const dcSciSub = document.getElementById('dc-science-sub');
   if (dcSciSub) _setT(dcSciSub, hu('domainScienceSub') || '6 профессий');
   const dcPedEl = document.getElementById('dc-pedagogy-name');
-  if (dcPedEl) _setT(dcPedEl, hu('domainPedagogy') || 'Педагогика & Общество');
+  if (dcPedEl) _setT(dcPedEl, hu('domainPedagogy') || 'Педагогика и общество');
   const dcPedSub = document.getElementById('dc-pedagogy-sub');
   if (dcPedSub) _setT(dcPedSub, hu('domainPedagogySub') || '6 профессий');
   const dcEngEl = document.getElementById('dc-engineering-name');
-  if (dcEngEl) _setT(dcEngEl, hu('domainEngineering') || 'Инженерия & Производство');
+  if (dcEngEl) _setT(dcEngEl, hu('domainEngineering') || 'Инженерия и производство');
   const dcEngSub = document.getElementById('dc-engineering-sub');
   if (dcEngSub) _setT(dcEngSub, hu('domainEngineeringSub') || '6 профессий');
   _setT(document.getElementById('home-direct-label'), hu('directLabel'));
@@ -1095,6 +1112,8 @@ function buildLangBar() {
     frag.appendChild(b);
   });
   c.replaceChildren(frag);
+  const cur = document.getElementById('lang-cur');
+  if (cur && I18N[lang]) _setT(cur, I18N[lang].name);
 }
 
 function visibleId() {

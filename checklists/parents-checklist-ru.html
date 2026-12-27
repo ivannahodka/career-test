@@ -26,40 +26,40 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
   .checklist{list-style:none;padding-left:0}
   .checklist li{background:#f7f8fc;border-radius:8px;padding:10px 14px;margin:8px 0}
   .checklist label{display:flex;gap:12px;align-items:flex-start;cursor:pointer}
-  .checklist input{width:20px;height:20px;margin-top:4px;flex-shrink:0;accent-color:#5b52f0}
+  .checklist input{width:20px;height:20px;margin-top:4px;flex-shrink:0;accent-color:#2570BE}
   .checklist input:checked + span{color:#5f6b7d;text-decoration:line-through}
   .toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:16px 0}
-  .btn{background:#fff;border:2px solid #5b52f0;color:#5b52f0;border-radius:8px;padding:8px 16px;font-weight:700;cursor:pointer;font-size:.95rem;min-height:44px}
-  .btn:hover{background:#f0efff}
+  .btn{background:#fff;border:2px solid #2570BE;color:#2570BE;border-radius:8px;padding:8px 16px;font-weight:700;cursor:pointer;font-size:.95rem;min-height:44px}
+  .btn:hover{background:#EAF1F9}
   .progress{color:#5f6b7d;font-size:.95rem}
   .print-qr{display:none}
-  .qr-box{display:flex;flex-wrap:wrap;gap:16px;align-items:center;border:2px solid #5b52f0;border-radius:12px;padding:16px;margin:16px 0;background:#fff}
+  .qr-box{display:flex;flex-wrap:wrap;gap:16px;align-items:center;border:2px solid #2570BE;border-radius:12px;padding:16px;margin:16px 0;background:#fff}
   .qr-box img{width:160px;height:160px;flex-shrink:0}
   .qr-box .qr-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
   .qr-full{display:none;position:fixed;inset:0;z-index:1000;background:#fff;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:16px;text-align:center}
@@ -79,13 +79,22 @@
     .checklist input:checked + span{text-decoration:none;color:#000}
   }
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-checklist">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>тест профориентации</small></span></a>
+  <nav class="site-nav" aria-label="Меню сайта"><a href="../how-to-use.html">Как работает тест</a><a href="../how-to-choose-ru.html">Как выбрать профессию</a><a href="#all-articles">Статьи</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/" hreflang="en" title="EN"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>RU</span></a>
+  <a class="hdr-cta" href="../">Пройти тест</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/">← Бесплатный тест на профессию</a>
+<nav class="crumbs" aria-label="Навигация"><a href="../">Главная</a><span aria-hidden="true">›</span><a href="#all-articles">Чек-листы</a><span aria-hidden="true">›</span><span>Как помочь подростку выбрать профессию</span></nav>
 
 <h1>Как помочь подростку выбрать профессию: чек-лист для родителей</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-11-29">Обновлено: 29 ноября 2026</time></p>
+<p class="meta"><time datetime="2026-11-29">Обновлено: 29 ноября 2026</time><span aria-hidden="true">·</span>7 мин чтения</p>
 <p class="subtitle">Ваш ребёнок прошёл тест на профессию — или только собирается. Что делать с результатом, как поговорить, чтобы не поссориться, и как помочь проверить профессию на практике.</p>
 
 <div class="tldr"><strong>Коротко:</strong> тест показывает склонности, а не приговор. Задача родителя — не выбрать профессию за ребёнка, а помочь ему узнать себя: расспросить, выслушать, дать попробовать 2–3 направления на практике и спокойно отнестись к тому, что интересы меняются. Ниже — чек-лист из 5 этапов, пункты можно отмечать прямо на странице и распечатать.</div>
@@ -96,7 +105,7 @@
   <span class="progress" id="progress"></span>
 </div>
 
-<h2>1. Перед разговором</h2>
+<h2 id="s1">1. Перед разговором</h2>
 <ul class="checklist">
   <li><label><input type="checkbox"><span>Посмотрите результат теста <strong>вместе</strong> с ребёнком, а не вместо него.</span></label></li>
   <li><label><input type="checkbox"><span>Напомните себе: тест показывает интересы и склонности на сегодня. Это ориентир, а не окончательный выбор.</span></label></li>
@@ -104,7 +113,7 @@
   <li><label><input type="checkbox"><span>Выберите спокойное время для разговора: не перед контрольной, не в машине на бегу, не во время ссоры.</span></label></li>
 </ul>
 
-<h2>2. Во время разговора</h2>
+<h2 id="s2">2. Во время разговора</h2>
 <ul class="checklist">
   <li><label><input type="checkbox"><span>Начните с вопроса: «Что ты думаешь о результате? Что совпало, а что нет?»</span></label></li>
   <li><label><input type="checkbox"><span>Больше слушайте, меньше советуйте. Хороший ориентир — ребёнок говорит больше, чем вы.</span></label></li>
@@ -115,16 +124,16 @@
 </ul>
 
 <h3>Какие фразы помогают, а какие мешают</h3>
-<table>
+<div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Вместо этого</th><th>Лучше так</th></tr>
   <tr><td>«Это не профессия, а баловство»</td><td>«Расскажи, что тебя в этом привлекает?»</td></tr>
   <tr><td>«Будешь как папа — инженером»</td><td>«Хочешь, узнаем, чем занимаются разные инженеры, и сравним с другими вариантами?»</td></tr>
   <tr><td>«В этой сфере не заработаешь»</td><td>«Давай посмотрим вместе, сколько зарабатывают новички и опытные специалисты»</td></tr>
   <tr><td>«Ты же всё равно бросишь»</td><td>«Попробуй месяц — потом решим, продолжать или нет»</td></tr>
   <tr><td>«Тебе уже 15, пора определиться!»</td><td>«Давай за этот год попробуем 2–3 направления и посмотрим, что откликнется»</td></tr>
-</table>
+</table></div>
 
-<h2>3. Попробовать на практике (1–2 месяца)</h2>
+<h2 id="s3">3. Попробовать на практике (1–2 месяца)</h2>
 <ul class="checklist">
   <li><label><input type="checkbox"><span>Найдите вместе видео «один день из жизни» специалиста этой профессии.</span></label></li>
   <li><label><input type="checkbox"><span>Прочитайте статью о профессии: что делает специалист, что нужно знать, где учиться.</span></label></li>
@@ -135,7 +144,7 @@
 </ul>
 <div class="tip"><strong>Совет:</strong> лучше попробовать 2–3 разных направления понемногу, чем одно — «всерьёз и надолго». Сравнение помогает понять, что действительно интересно.</div>
 
-<h2>4. Чего лучше избегать</h2>
+<h2 id="s4">4. Чего лучше избегать</h2>
 <ul class="checklist">
   <li><label><input type="checkbox"><span>Не покупать дорогой курс «сразу на год». Сначала — бесплатная проба.</span></label></li>
   <li><label><input type="checkbox"><span>Не превращать интерес в обязанность с контролем и отчётами.</span></label></li>
@@ -144,7 +153,7 @@
   <li><label><input type="checkbox"><span>Не выбирать профессию только по зарплате или престижу — без интереса трудно выдержать годы учёбы.</span></label></li>
 </ul>
 
-<h2>5. Через месяц</h2>
+<h2 id="s5">5. Через месяц</h2>
 <ul class="checklist">
   <li><label><input type="checkbox"><span>Спросите: «Тебе всё ещё интересно? Что понравилось, а что нет?»</span></label></li>
   <li><label><input type="checkbox"><span>Если интерес пропал — это тоже результат. Пройдите тест ещё раз или попробуйте другое направление.</span></label></li>
@@ -152,13 +161,13 @@
   <li><label><input type="checkbox"><span>Похвалите не за «правильный выбор», а за то, что ребёнок пробовал и думал.</span></label></li>
 </ul>
 
-<h2>Что учитывать в разном возрасте</h2>
-<table>
+<h2 id="s6">Что учитывать в разном возрасте</h2>
+<div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Возраст</th><th>На чём сосредоточиться</th></tr>
   <tr><td>12–14 лет</td><td>Пробовать разное без давления: кружки, хобби, игры, экскурсии. Главное — узнать, что нравится.</td></tr>
   <tr><td>14–15 лет (8–9 класс)</td><td>Сузить круг до 2–3 направлений: от этого зависит выбор между колледжем и 10–11 классом. Подробнее — в статье <a href="../articles/after-9-11-grade-ru.html">какую профессию выбрать после 9 и 11 класса</a>.</td></tr>
   <tr><td>16–17 лет (10–11 класс)</td><td>Проверить выбранное направление на практике, узнать требования вузов и колледжей, предметы для экзаменов. Оставить запасной вариант.</td></tr>
-</table>
+</table></div>
 
 <div class="warn"><strong>Важно:</strong> тест профориентации носит ориентировочный характер и не заменяет консультацию специалиста. Если подросток долго подавлен, ничем не интересуется или разговор о будущем вызывает у него сильную тревогу, стоит обратиться к школьному психологу или психологу-консультанту.</div>
 
@@ -167,7 +176,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти тест на профессию →</a>
 </div>
 
-<h2>Частые вопросы</h2>
+<h2 id="s7">Частые вопросы</h2>
 
 <h3>Что делать, если ребёнку не нравится ни одна профессия?</h3>
 <p>Это частая ситуация в 13–16 лет, а не повод для тревоги. Начните не с профессий, а с интересов: что ребёнок любит делать, когда его никто не заставляет, какие школьные задания даются легко. Тест профориентации покажет, какие направления ему ближе, а пробы на практике помогут понять, что откликается.</p>
@@ -188,7 +197,7 @@
 
 <div class="print-qr"><img src="../qr/qr-ru.svg" alt="QR-код теста на профессию"><div><strong>Пройди бесплатный тест на профессию</strong><br>Наведи камеру телефона на QR-код или открой ссылку:<br>ivannahodka.github.io/career-test</div></div>
 
-<h2>Все статьи</h2>
+<h2 id="all-articles">Все статьи</h2>
 <div class="all-articles-acc">
 <details open>
 <summary>🧭 Выбор профессии</summary>
@@ -306,6 +315,8 @@
 </div>
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Разделы"><div class="toc-t">Разделы</div><a href="#s1">1. Перед разговором</a><a href="#s2">2. Во время разговора</a><a href="#s3">3. Попробовать на практике (1–2 месяца)</a><a href="#s4">4. Чего лучше избегать</a><a href="#s5">5. Через месяц</a><a href="#s6">Что учитывать в разном возрасте</a></nav><div class="side-cta"><b>Сначала пройди тест</b><span>Он подскажет направление — с ним чек-лист проходится быстрее.</span><a href="../">Пройти тест →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/">Тест на профессию</a> · <a href="../glossary-static.html">Глоссарий</a> · <a href="parents-checklist-en.html">English</a></p>
 </footer>

@@ -155,45 +155,83 @@
 </script>
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/layout.css">
 </head>
 <body>
 
 
 
 <!-- ── LANGUAGE BAR (always visible) ─────────────────────────────────────── -->
-<div class="lang-bar">
-  <div class="lang-inner" id="lang-btns"><button class="lang-btn">🇷🇺 RU</button><button class="lang-btn">🇬🇧 EN</button><button class="lang-btn active">🇩🇪 DE</button><button class="lang-btn">🇫🇷 FR</button><button class="lang-btn">🇪🇸 ES</button><button class="lang-btn">🇧🇷 PT</button><button class="lang-btn">🇸🇦 AR</button><button class="lang-btn">🇮🇱 HE</button><button class="lang-btn">🇨🇳 中文</button></div>
-</div>
+<header class="site-header">
+  <div class="site-header-in">
+    <a class="brand" href="/career-test/"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small id="brand-sub">Berufsorientierungstest</small></span></a>
+      
+  <nav class="site-nav" id="site-nav">
+    <a href="how-to-use.html" id="home-howto-link">Wie der Test funktioniert</a>
+    <a href="how-to-choose-ru.html" id="home-career-link">Wie man einen Beruf wählt</a>
+    <div style="position:relative;display:inline-block" id="articles-dropdown-wrap">
+      <button type="button" onclick="toggleArticlesMenu()" class="nav-drop" id="articles-btn">
+        <span id="articles-btn-label">Artikel</span> <span id="articles-arrow" style="font-size:10px;transition:transform .2s">▾</span>
+      </button>
+      <div id="articles-menu" class="drop-menu" style="display:none;position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);background:white;border:1px solid #e2e8f0;border-radius:8px;box-shadow:0 4px 16px rgba(0,0,0,.1);min-width:260px;max-width:90vw;max-height:min(70vh,480px);overflow-y:auto;z-index:100"></div>
+    </div>
+    <button type="button" id="home-qr-btn" onclick="document.getElementById('home-qr-full').classList.add('open')"><span id="home-qr-label">QR-Code</span></button>
+    <div style="position:relative;display:inline-block" id="checklists-dropdown-wrap">
+      <button type="button" onclick="toggleChecklistsMenu()" class="nav-drop" id="checklists-btn">
+        <span id="checklists-btn-label">Checklisten</span> <span id="checklists-arrow" style="font-size:10px;transition:transform .2s">▾</span>
+      </button>
+      <div id="checklists-menu" class="drop-menu" style="display:none;position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);background:white;border:1px solid #e2e8f0;border-radius:8px;box-shadow:0 4px 16px rgba(0,0,0,.1);min-width:240px;max-width:90vw;max-height:min(70vh,480px);overflow-y:auto;z-index:100"></div>
+    </div>
+  </nav>
+    <div class="lang-drop" id="lang-drop">
+      <button type="button" class="lang-toggle" aria-haspopup="true" onclick="this.parentNode.classList.toggle('open')"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span id="lang-cur">DE</span><span class="caret" aria-hidden="true">▾</span></button>
+      <div class="lang-inner" id="lang-btns"><button class="lang-btn">🇷🇺 RU</button><button class="lang-btn">🇬🇧 EN</button><button class="lang-btn active">🇩🇪 DE</button><button class="lang-btn">🇫🇷 FR</button><button class="lang-btn">🇪🇸 ES</button><button class="lang-btn">🇧🇷 PT</button><button class="lang-btn">🇸🇦 AR</button><button class="lang-btn">🇮🇱 HE</button><button class="lang-btn">🇨🇳 中文</button></div>
+    </div>
+    <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
 
 <!-- ══════════════════════════════════════════════════════════════════════════
      HOME SCREEN — domain selection
      ══════════════════════════════════════════════════════════════════════════ -->
 <main id="main-content">
 <div id="home" class="container">
+  <section class="hero">
+    <div class="hero-text">
   <div class="header">
     <div class="tag" id="home-tag">Karrieretests</div>
-    <h1 id="home-title">Kategorie wählen</h1>
-    <p id="home-sub">Mach den Test und finde heraus, welcher Beruf zu dir passt</p>
+    <h1 id="home-title">Finde heraus, welcher Beruf zu dir passt</h1>
+    <p id="home-sub">Beantworte 10 Fragen zu deinen Interessen – der Test zeigt dir eine passende Richtung und konkrete Berufe.</p>
+  </div>
+  <!-- Orientation CTA -->
+  <div class="po-cta-wrap">
+    <button class="po-cta-btn" id="po-cta-btn" onclick="showProfOr()">
+      
+      <span id="po-cta-text">Test starten – 10 Minuten</span>
+      <span class="po-cta-arrow">→</span>
+    </button>
   </div>
 
-  <!-- Quick nav links -->
-  <div style="text-align:center;margin:0 0 20px;display:flex;gap:24px;justify-content:center;flex-wrap:wrap;align-items:center">
-    <a href="how-to-use.html" style="color:var(--accent);font-size:14px;text-decoration:none;font-weight:500;display:inline-block;padding:6px 0" id="home-howto-link">Wie der Test funktioniert</a>
-    <a href="how-to-choose-ru.html" style="color:var(--accent);font-size:14px;text-decoration:none;font-weight:500;display:inline-block;padding:6px 0" id="home-career-link">Wie man einen Beruf wählt</a>
-    <div style="position:relative;display:inline-block" id="articles-dropdown-wrap">
-      <button onclick="toggleArticlesMenu()" style="background:none;border:none;cursor:pointer;color:var(--accent);font-size:14px;font-weight:500;padding:0;display:flex;align-items:center;gap:4px" id="articles-btn">
-        📝 <span id="articles-btn-label">Artikel</span> <span id="articles-arrow" style="font-size:10px;transition:transform .2s">▾</span>
-      </button>
-      <div id="articles-menu" class="drop-menu" style="display:none;position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);background:white;border:1px solid #e2e8f0;border-radius:8px;box-shadow:0 4px 16px rgba(0,0,0,.1);min-width:260px;max-width:90vw;max-height:min(70vh,480px);overflow-y:auto;z-index:100"></div>
+      <ul class="trust">
+        <li><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#E3EEF9"/><path d="M6 10.2l2.6 2.6L14 7.6" fill="none" stroke="#2570BE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="trust-1">Kostenlos, ohne Anmeldung</span></li>
+        <li><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#E3EEF9"/><path d="M6 10.2l2.6 2.6L14 7.6" fill="none" stroke="#2570BE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="trust-2">Inklusive Holland- und Klimow-Test</span></li>
+        <li><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#E3EEF9"/><path d="M6 10.2l2.6 2.6L14 7.6" fill="none" stroke="#2570BE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="trust-3">40 Berufe in 6 Bereichen</span></li>
+      </ul>
     </div>
-    <button type="button" id="home-qr-btn" onclick="document.getElementById('home-qr-full').classList.add('open')" style="background:none;border:none;cursor:pointer;color:var(--accent);font-size:14px;font-weight:500;padding:0;font-family:inherit">📱 <span id="home-qr-label">QR-Code</span></button>
-    <div style="position:relative;display:inline-block" id="checklists-dropdown-wrap">
-      <button onclick="toggleChecklistsMenu()" style="background:none;border:none;cursor:pointer;color:var(--accent);font-size:14px;font-weight:500;padding:0;display:flex;align-items:center;gap:4px" id="checklists-btn">
-        ✅ <span id="checklists-btn-label">Checklisten</span> <span id="checklists-arrow" style="font-size:10px;transition:transform .2s">▾</span>
-      </button>
-      <div id="checklists-menu" class="drop-menu" style="display:none;position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);background:white;border:1px solid #e2e8f0;border-radius:8px;box-shadow:0 4px 16px rgba(0,0,0,.1);min-width:240px;max-width:90vw;max-height:min(70vh,480px);overflow-y:auto;z-index:100"></div>
+    <div class="hero-preview" aria-hidden="true">
+      <div class="pv-top"><span class="pv-dot"></span><span id="pv-top">Beispielergebnis</span></div>
+      <div class="pv-title" id="pv-title">Am besten passt zu dir</div>
+      <div class="pv-main" id="pv-main">IT &amp; Technologie</div>
+      <div class="pv-row"><span id="pv-r1">IT &amp; Technologie</span><b>82%</b></div><div class="pv-bar"><i style="width:82%"></i></div>
+      <div class="pv-row"><span id="pv-r2">Ingenieurwesen &amp; Produktion</span><b>64%</b></div><div class="pv-bar"><i style="width:64%;background:#7FB2E5"></i></div>
+      <div class="pv-row"><span id="pv-r3">Wissenschaft &amp; Medizin</span><b>41%</b></div><div class="pv-bar"><i style="width:41%;background:#B9D4EE"></i></div>
+      <div class="pv-foot" id="pv-foot">+ 3 Berufe mit Beschreibung und Artikeln</div>
     </div>
-  </div>
+  </section>
+
+  <h2 class="sec-title" id="sec-title">Oder wähle direkt einen Bereich</h2>
+
+
   <div id="home-qr-full" class="home-qr-full" onclick="if(event.target===this)this.classList.remove('open')">
     <button type="button" class="home-qr-close" aria-label="Close" onclick="document.getElementById('home-qr-full').classList.remove('open')">✕</button>
     <img id="home-qr-img" src="qr/qr-ru.svg" alt="QR">
@@ -233,8 +271,9 @@
       m.style.display=open?'none':'block';
       a.style.transform=open?'':'rotate(180deg)';
     }
+    document.addEventListener('click',function(e){var d=document.getElementById('lang-drop');if(d&&!d.contains(e.target))d.classList.remove('open');});
     document.addEventListener('keydown',function(e){
-      if(e.key==='Escape'){var q=document.getElementById('home-qr-full');if(q)q.classList.remove('open');}
+      if(e.key==='Escape'){var q=document.getElementById('home-qr-full');if(q)q.classList.remove('open');var d=document.getElementById('lang-drop');if(d)d.classList.remove('open');document.body.classList.remove('nav-open');}
     });
     document.addEventListener('click',function(e){
       var cw=document.getElementById('checklists-dropdown-wrap');
@@ -252,22 +291,13 @@
     });
   </script>
 
-  <!-- Orientation CTA -->
-  <div class="po-cta-wrap">
-    <button class="po-cta-btn" id="po-cta-btn" onclick="showProfOr()">
-      <span class="po-cta-icon">🧭</span>
-      <span id="po-cta-text"></span>
-      <span class="po-cta-arrow">→</span>
-    </button>
-  </div>
-
   <!-- Domain cards -->
   <div class="domain-grid">
 
     <!-- IT & Tech — active -->
     <div class="domain-card" onclick="startDomain('it')" role="button" tabindex="0"
          onkeydown="if(event.key==='Enter')startDomain('it')">
-      <div class="domain-card-icon">💻</div>
+      <div class="domain-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M2 19.5h20M9.5 9l-2 2 2 2M14.5 9l2 2-2 2"/></svg></div>
       <div class="domain-card-name" id="dc-it-name">IT &amp; Technologie</div>
       <div class="domain-card-meta" id="dc-it-sub">9 Berufe</div>
       <div class="domain-card-arrow">→</div>
@@ -276,7 +306,7 @@
     <!-- Creative — active -->
     <div class="domain-card" onclick="startDomain('creative')" role="button" tabindex="0"
          onkeydown="if(event.key==='Enter')startDomain('creative')">
-      <div class="domain-card-icon">🎨</div>
+      <div class="domain-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.8-.8 1.8-1.8 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-1 .8-1.8 1.8-1.8H17a4 4 0 0 0 4-4C21 6.6 17 3 12 3z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10" cy="7" r="1.2"/><circle cx="15" cy="7.5" r="1.2"/></svg></div>
       <div class="domain-card-name" id="dc-creative-name">Kreative Berufe</div>
       <div class="domain-card-meta" id="dc-creative-sub">7 Berufe</div>
       <div class="domain-card-arrow">→</div>
@@ -285,7 +315,7 @@
     <!-- Business — active -->
     <div class="domain-card" onclick="startDomain('business')" role="button" tabindex="0"
          onkeydown="if(event.key==='Enter')startDomain('business')">
-      <div class="domain-card-icon">💼</div>
+      <div class="domain-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8.5 7V5.5A1.5 1.5 0 0 1 10 4h4a1.5 1.5 0 0 1 1.5 1.5V7M3 12.5h18M12 11.5v2"/></svg></div>
       <div class="domain-card-name" id="dc-business-name">Business &amp; Management</div>
       <div class="domain-card-meta" id="dc-business-sub">6 Berufe</div>
       <div class="domain-card-arrow">→</div>
@@ -293,7 +323,7 @@
 
     <div class="domain-card" onclick="startDomain('science')" role="button" tabindex="0"
          onkeydown="if(event.key='Enter')startDomain('science')">
-      <div class="domain-card-icon">🔬</div>
+      <div class="domain-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10.5 3v6L5 18.5A1.7 1.7 0 0 0 6.5 21h11a1.7 1.7 0 0 0 1.5-2.5L13.5 9V3M7.5 15h9"/></svg></div>
       <div class="domain-card-name" id="dc-science-name">Wissenschaft &amp; Medizin</div>
       <div class="domain-card-meta" id="dc-science-sub">6 Berufe</div>
       <div class="domain-card-arrow">→</div>
@@ -301,14 +331,14 @@
 
     <div class="domain-card" onclick="startDomain('pedagogy')" role="button" tabindex="0"
          onkeydown="if(event.key=\'Enter\')startDomain(\'pedagogy\')">
-      <div class="domain-card-icon">🏫</div>
+      <div class="domain-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 9L12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v4.5c1.5 1.5 3.5 2.2 5.5 2.2s4-.7 5.5-2.2V11M21.5 9v5"/></svg></div>
       <div class="domain-card-name" id="dc-pedagogy-name">Pädagogik &amp; Gesellschaft</div>
       <div class="domain-card-meta" id="dc-pedagogy-sub">6 Berufe</div>
       <div class="domain-card-arrow">→</div>
     </div>
     <div class="domain-card" onclick="startDomain('engineering')" role="button" tabindex="0"
          onkeydown="if(event.key=\'Enter\')startDomain(\'engineering\')">
-      <div class="domain-card-icon">🔧</div>
+      <div class="domain-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg></div>
       <div class="domain-card-name" id="dc-engineering-name">Ingenieurwesen &amp; Produktion</div>
       <div class="domain-card-meta" id="dc-engineering-sub">6 Berufe</div>
       <div class="domain-card-arrow">→</div>
@@ -325,12 +355,14 @@
     </div>
   </div>
 
-  <div class="footer" id="home-footer">© IT Career Test · Ivan Tarasenko<br>Kostenlos · Ohne Anmeldung</div>
+  <footer class="site-footer">
+  <div class="footer" id="home-footer">© 2026 Career Test · Ivan Tarasenko</div>
   <p class="disclaimer" id="home-disclaimer">Die Ergebnisse dienen nur zur Orientierung und stellen keine professionelle Beratung dar. Dieser Test ist ein Hilfsmittel zur Selbstfindung, keine endgültige Antwort.</p>
   <div style="text-align:center;padding-bottom:28px">
     <a href="glossary.html" id="home-glossary-link" style="color:var(--accent);font-size:13px;text-decoration:none">📖 Glossar: IT, Design, Business…</a>
   </div>
 
+  </footer>
 </div><!-- /#home -->
 
 <!-- ══════════════════════════════════════════════════════════════════════════

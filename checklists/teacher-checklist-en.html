@@ -26,40 +26,40 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
   .checklist{list-style:none;padding-left:0}
   .checklist li{background:#f7f8fc;border-radius:8px;padding:10px 14px;margin:8px 0}
   .checklist label{display:flex;gap:12px;align-items:flex-start;cursor:pointer}
-  .checklist input{width:20px;height:20px;margin-top:4px;flex-shrink:0;accent-color:#5b52f0}
+  .checklist input{width:20px;height:20px;margin-top:4px;flex-shrink:0;accent-color:#2570BE}
   .checklist input:checked + span{color:#5f6b7d;text-decoration:line-through}
   .toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:16px 0}
-  .btn{background:#fff;border:2px solid #5b52f0;color:#5b52f0;border-radius:8px;padding:8px 16px;font-weight:700;cursor:pointer;font-size:.95rem;min-height:44px}
-  .btn:hover{background:#f0efff}
+  .btn{background:#fff;border:2px solid #2570BE;color:#2570BE;border-radius:8px;padding:8px 16px;font-weight:700;cursor:pointer;font-size:.95rem;min-height:44px}
+  .btn:hover{background:#EAF1F9}
   .progress{color:#5f6b7d;font-size:.95rem}
   .print-qr{display:none}
-  .qr-box{display:flex;flex-wrap:wrap;gap:16px;align-items:center;border:2px solid #5b52f0;border-radius:12px;padding:16px;margin:16px 0;background:#fff}
+  .qr-box{display:flex;flex-wrap:wrap;gap:16px;align-items:center;border:2px solid #2570BE;border-radius:12px;padding:16px;margin:16px 0;background:#fff}
   .qr-box img{width:160px;height:160px;flex-shrink:0}
   .qr-box .qr-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
   .qr-full{display:none;position:fixed;inset:0;z-index:1000;background:#fff;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:16px;text-align:center}
@@ -79,13 +79,22 @@
     .checklist input:checked + span{text-decoration:none;color:#000}
   }
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-checklist">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../en/"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>career orientation test</small></span></a>
+  <nav class="site-nav" aria-label="Site menu"><a href="../how-to-use-en.html">How the test works</a><a href="../how-to-choose-en.html">How to choose a career</a><a href="#all-articles">Articles</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/en/" hreflang="ru" title="RU"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>EN</span></a>
+  <a class="hdr-cta" href="../en/">Take the test</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/en/">← Free career test</a>
+<nav class="crumbs" aria-label="Breadcrumbs"><a href="../en/">Home</a><span aria-hidden="true">›</span><a href="#all-articles">Checklists</a><span aria-hidden="true">›</span><span>Career Lesson With a Test</span></nav>
 
 <h1>Career Lesson With a Test: A Checklist for Teachers and School Counselors</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-12-09">Updated: December 9, 2026</time></p>
+<p class="meta"><time datetime="2026-12-09">Updated: December 9, 2026</time><span aria-hidden="true">·</span>7 min read</p>
 <p class="subtitle">A ready-made plan for running a careers lesson or advisory session with an online career test: what to prepare, how to run the test, how to discuss results with the class without pressure and what to do afterwards. Tick items as you prepare — your progress is saved in your browser, and you can print the checklist.</p>
 
 <div class="tldr"><strong>In short:</strong> the test is a conversation starter, not the main event. Set up the tech and ground rules in advance, let students take the test on their own (about 10 minutes) and spend most of the time discussing: what matched, what surprised them and what small next step each student will take. Results belong to the student — don't read them out loud.</div>
@@ -96,7 +105,7 @@
   <span class="progress" id="progress"></span>
 </div>
 
-<h2>1. A week before the lesson</h2>
+<h2 id="s1">1. A week before the lesson</h2>
 <ul class="checklist">
   <li><label><input type="checkbox"><span>Take the <a href="../en/">career test</a> yourself so you know the questions, timing and what results look like.</span></label></li>
   <li><label><input type="checkbox"><span>Decide on the goal: introduce the world of work, help with subject choices or prepare for post-16 or post-18 decisions.</span></label></li>
@@ -123,7 +132,7 @@
 </div>
 <script>document.addEventListener('keydown',function(e){if(e.key==='Escape')document.getElementById('qr-full').classList.remove('open')});</script>
 
-<h2>2. Starting the lesson</h2>
+<h2 id="s2">2. Starting the lesson</h2>
 <ul class="checklist">
   <li><label><input type="checkbox"><span>Explain the purpose: the test shows current interests — it doesn't choose a career for anyone.</span></label></li>
   <li><label><input type="checkbox"><span>Say there are no right or wrong answers — students should answer honestly, not "correctly".</span></label></li>
@@ -131,7 +140,7 @@
   <li><label><input type="checkbox"><span>Warm up with a question: "What did you want to be when you were little, and why?"</span></label></li>
 </ul>
 
-<h2>3. Taking the test</h2>
+<h2 id="s3">3. Taking the test</h2>
 <ul class="checklist">
   <li><label><input type="checkbox"><span>Let students take the test independently, without discussing answers with neighbors.</span></label></li>
   <li><label><input type="checkbox"><span>Ask them to note or screenshot their result: the main field and 2–3 matching careers.</span></label></li>
@@ -140,7 +149,7 @@
 </ul>
 <div class="tip"><strong>Tip:</strong> with older students you can also run the <a href="../holland-test.html">Holland Code (RIASEC) test</a> for comparison. Discussing whether both results agree — and why — makes a great activity.</div>
 
-<h2>4. Discussing the results</h2>
+<h2 id="s4">4. Discussing the results</h2>
 <ul class="checklist">
   <li><label><input type="checkbox"><span>Ask: "What matched your expectations, and what surprised you?"</span></label></li>
   <li><label><input type="checkbox"><span>Put all 6 fields on the board and ask for a show of hands for each — no names or scores, and only if students are comfortable.</span></label></li>
@@ -150,23 +159,23 @@
 </ul>
 
 <h3>A 45–50 minute lesson plan</h3>
-<table>
+<div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Time</th><th>Activity</th></tr>
   <tr><td>0–5 min</td><td>Introduction: purpose, ground rules, warm-up</td></tr>
   <tr><td>5–17 min</td><td>Taking the test</td></tr>
   <tr><td>17–35 min</td><td>Discussing results and exploring 2–3 careers</td></tr>
   <tr><td>35–42 min</td><td>Activity: "my next step"</td></tr>
   <tr><td>42–45 min</td><td>Wrap-up, follow-up task, share the checklists</td></tr>
-</table>
+</table></div>
 
-<h2>5. Practical activity</h2>
+<h2 id="s5">5. Practical activity</h2>
 <ul class="checklist">
   <li><label><input type="checkbox"><span>Ask each student to write down 2–3 directions they'd like to try.</span></label></li>
   <li><label><input type="checkbox"><span>Have everyone set one small step for the next month: watch a career video, join a club, talk to someone in the field.</span></label></li>
   <li><label><input type="checkbox"><span>Share the <a href="teen-checklist-en.html">checklist for teens</a> so they can continue on their own.</span></label></li>
 </ul>
 
-<h2>6. After the lesson</h2>
+<h2 id="s6">6. After the lesson</h2>
 <ul class="checklist">
   <li><label><input type="checkbox"><span>Send parents the <a href="parents-checklist-en.html">checklist for parents</a> with tips on supporting their teen without pressure.</span></label></li>
   <li><label><input type="checkbox"><span>Offer one-to-one conversations to students who were upset by their result or have no idea what they want.</span></label></li>
@@ -174,7 +183,7 @@
   <li><label><input type="checkbox"><span>Link the lesson to real decisions: subject choices, college, apprenticeships or university.</span></label></li>
 </ul>
 
-<h2>7. Ethics and wellbeing</h2>
+<h2 id="s7">7. Ethics and wellbeing</h2>
 <ul class="checklist">
   <li><label><input type="checkbox"><span>Don't publish or discuss individual students' results in front of the class.</span></label></li>
   <li><label><input type="checkbox"><span>Don't draw conclusions about a student's abilities from a test result alone.</span></label></li>
@@ -189,7 +198,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Open the career test →</a>
 </div>
 
-<h2>FAQ</h2>
+<h2 id="s8">FAQ</h2>
 
 <h3>What age is this lesson suitable for?</h3>
 <p>Light lessons about the world of work suit ages 12–13 and up. A test with a results discussion works best for ages 13–18, especially before subject choices or post-16 decisions.</p>
@@ -205,7 +214,7 @@
 
 <p class="no-print"><strong>Read also:</strong> <a href="teen-checklist-en.html">checklist for teens</a>, <a href="parents-checklist-en.html">checklist for parents</a>, <a href="../holland-test.html">Holland Code test</a>, <a href="../articles/future-careers-en.html">jobs of the future and AI</a>.</p>
 
-<h2>All articles</h2>
+<h2 id="all-articles">All articles</h2>
 <div class="all-articles-acc">
 <details open>
 <summary>🧭 Choosing a career</summary>
@@ -322,6 +331,8 @@
 </div>
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Sections"><div class="toc-t">Sections</div><a href="#s1">1. A week before the lesson</a><a href="#s2">2. Starting the lesson</a><a href="#s3">3. Taking the test</a><a href="#s4">4. Discussing the results</a><a href="#s5">5. Practical activity</a><a href="#s6">6. After the lesson</a><a href="#s7">7. Ethics and wellbeing</a></nav><div class="side-cta"><b>Take the test first</b><span>It suggests a direction — the checklist goes faster with it.</span><a href="../en/">Take the test →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/en/">Career test</a> · <a href="../glossary-static-en.html">Glossary</a> · <a href="teacher-checklist-ru.html">Русский</a></p>
 </footer>
