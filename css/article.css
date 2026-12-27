@@ -106,3 +106,5 @@ table{background:#fff}
 th{background:#F1F5F9}
 .lang-toggle{background:#fff}
 @media print{body{background:#fff}}
+@media(max-width:960px){.site-nav{display:none}.lang-toggle{margin-inline-start:auto}}
+@media(max-width:400px){.brand-name small{display:none}.site-header-in{padding:0 12px;gap:8px}}
