@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>тест профориентации</small></span></a>
+  <nav class="site-nav" aria-label="Меню сайта"><a href="../how-to-use.html">Как работает тест</a><a href="../how-to-choose-ru.html">Как выбрать профессию</a><a href="#all-articles" class="on">Статьи</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/" hreflang="en" title="EN"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>RU</span></a>
+  <a class="hdr-cta" href="../">Пройти тест</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/">← Бесплатный тест на профессию</a>
+<nav class="crumbs" aria-label="Навигация"><a href="../">Главная</a><span aria-hidden="true">›</span><a href="#all-articles">Статьи</a><span aria-hidden="true">›</span><span>Как стать робототехником</span></nav>
 
 <h1>Как стать робототехником: учёба, навыки и первые шаги</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-11-28">Обновлено: 28 ноября 2026</time></p>
+<p class="meta"><time datetime="2026-11-28">Обновлено: 28 ноября 2026</time><span aria-hidden="true">·</span>8 мин чтения</p>
 <p class="subtitle">Робототехник — инженер, который создаёт роботов и автоматические системы: от промышленных манипуляторов на заводах до роботов-курьеров, дронов и роботов-хирургов. Это профессия на стыке трёх областей: механики, электроники и программирования. Разберём, чем занимается робототехник, где учиться, какие экзамены сдавать, сколько это займёт и как начать уже в школе.</p>
 <div class="tldr"><strong>Коротко:</strong> чтобы стать робототехником, обычно нужно высшее образование по направлению «мехатроника и робототехника», «автоматизация» или близкому инженерному — чаще всего 4 года бакалавриата. Для поступления нужны математика и физика или информатика. Начать можно уже в школе: Arduino, кружки робототехники и соревнования дают реальный опыт ещё до университета.</div>
 
@@ -70,7 +79,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти тест →</a>
 </div>
 
-<h2>Чем занимается робототехник</h2>
+<h2 id="s1">Чем занимается робототехник</h2>
 <ul>
   <li><strong>Проектирует конструкцию</strong> — корпус, приводы, суставы, колёса или манипулятор робота.</li>
   <li><strong>Подбирает электронику</strong> — двигатели, датчики, камеры, контроллеры, питание.</li>
@@ -80,7 +89,7 @@
   <li><strong>Работает в команде</strong> — с механиками, электронщиками, программистами и заказчиками.</li>
 </ul>
 
-<h2>Направления в робототехнике</h2>
+<h2 id="s2">Направления в робототехнике</h2>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Направление</th><th>Чем занимается</th><th>Подойдёт, если тебе нравится</th></tr>
   <tr><td>Промышленная робототехника</td><td>Роботы-манипуляторы на заводах: сварка, сборка, покраска, упаковка</td><td>Производство, точность, крупные системы</td></tr>
@@ -92,7 +101,7 @@
 </table></div>
 <p>Робототехника — часть большой инженерной сферы. Обзор всех инженерных направлений — в статье <a href="engineer-ru.html">как стать инженером</a>.</p>
 
-<h2>Где учиться и сколько</h2>
+<h2 id="s3">Где учиться и сколько</h2>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Этап</th><th>Сколько длится</th><th>Что происходит</th></tr>
   <tr><td>Школа: математика, физика, информатика</td><td>8–11 класс</td><td>Подготовка к экзаменам, кружок робототехники, соревнования, свои проекты</td></tr>
@@ -106,10 +115,10 @@
   <strong>Портфолио важнее, чем кажется.</strong> Работодатели в робототехнике любят видеть реальные проекты: собранного робота, видео его работы, код на GitHub, участие в соревнованиях. Начать собирать такое портфолио можно ещё в школе.
 </div>
 
-<h2>Какие экзамены сдавать</h2>
+<h2 id="s4">Какие экзамены сдавать</h2>
 <p>Почти всегда нужна <strong>математика</strong>, а также <strong>физика</strong> или <strong>информатика</strong> (в некоторых вузах можно выбрать) и родной язык. Точный список смотри на сайте университета: он отличается от вуза к вузу и от страны к стране.</p>
 
-<h2>Что нужно знать и уметь</h2>
+<h2 id="s5">Что нужно знать и уметь</h2>
 <ul>
   <li><strong>Математика и физика.</strong> Без них не рассчитать движение, силы и управление роботом.</li>
   <li><strong>Программирование.</strong> Чаще всего C/C++ и Python, а также система ROS (Robot Operating System).</li>
@@ -119,7 +128,7 @@
   <li><strong>Терпение.</strong> Роботы редко работают с первого раза: отладка — большая часть работы.</li>
 </ul>
 
-<h2>Плюсы и минусы профессии</h2>
+<h2 id="s6">Плюсы и минусы профессии</h2>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Плюсы</th><th>Минусы</th></tr>
   <tr><td>Растущий спрос: автоматизация заводов, складов, логистики</td><td>Нужно разбираться сразу в трёх областях</td></tr>
@@ -128,7 +137,7 @@
   <tr><td>Профессия будущего, связанная с ИИ</td><td>Сильные компании и вакансии сосредоточены в крупных городах</td></tr>
 </table></div>
 
-<h2>С чего начать прямо сейчас</h2>
+<h2 id="s7">С чего начать прямо сейчас</h2>
 <div class="roadmap">
   <div class="step"><strong>Собери первый проект на Arduino.</strong> Начни с мигающего светодиода, потом машинка, которая объезжает препятствия. Если платы пока нет, попробуй симулятор в <a href="https://www.tinkercad.com/" target="_blank">Tinkercad Circuits</a> — прямо в браузере.</div>
   <div class="step"><strong>Изучи Python или C++.</strong> Это основные языки в робототехнике. Хватит базового уровня, чтобы управлять своими проектами.</div>
@@ -137,7 +146,7 @@
   <div class="step"><strong>Пройди <a href="https://ivannahodka.github.io/career-test/">тест профориентации</a>.</strong> Он покажет, насколько тебе подходит направление «Инженерия» и какие ещё профессии стоит рассмотреть.</div>
 </div>
 
-<h2>Бесплатные ресурсы</h2>
+<h2 id="s8">Бесплатные ресурсы</h2>
 <ul>
   <li><a href="https://docs.arduino.cc/" target="_blank">Документация Arduino</a> — уроки и примеры для начинающих (на английском)</li>
   <li><a href="https://www.tinkercad.com/" target="_blank">Tinkercad</a> — бесплатный симулятор электронных схем и 3D-моделирование в браузере</li>
@@ -145,7 +154,7 @@
   <li><a href="https://ocw.mit.edu/" target="_blank">MIT OpenCourseWare</a> — бесплатные курсы MIT, в том числе по робототехнике и управлению (на английском)</li>
 </ul>
 
-<h2>Сколько зарабатывают робототехники</h2>
+<h2 id="s9">Сколько зарабатывают робототехники</h2>
 <p>Доход зависит от страны, отрасли, опыта и навыков:</p>
 <ul>
   <li><strong>Начинающие специалисты</strong> часто стартуют техниками или наладчиками оборудования с умеренной зарплатой.</li>
@@ -155,7 +164,7 @@
 </ul>
 <p>Реальные цифры для своего города смотри в вакансиях на сайтах по поиску работы.</p>
 
-<h2>Робототехника подходит тебе, если...</h2>
+<h2 id="s10">Робототехника подходит тебе, если...</h2>
 <ul>
   <li>Тебе нравится собирать, разбирать и придумывать устройства</li>
   <li>Математика и физика даются тебе нормально</li>
@@ -170,7 +179,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти бесплатный тест →</a>
 </div>
 
-<h2>Частые вопросы</h2>
+<h2 id="s11">Частые вопросы</h2>
 <h3>Сколько лет учиться на робототехника?</h3>
 <p>Обычно 4 года бакалавриата по мехатронике, робототехнике или автоматизации, иногда плюс 2 года магистратуры. Можно также начать с колледжа после 9 класса, а потом продолжить учёбу в вузе.</p>
 
@@ -183,7 +192,7 @@
 <h3>Заменит ли ИИ робототехников?</h3>
 <p>Нет, скорее наоборот: развитие ИИ увеличивает спрос на людей, которые умеют встраивать его в реальные машины. ИИ помогает писать код и анализировать данные, но собирать, настраивать и отвечать за роботов в реальном мире по-прежнему должны инженеры.</p>
 
-<h2>Все статьи</h2>
+<h2 id="all-articles">Все статьи</h2>
 <div class="all-articles-acc">
 <details>
 <summary>🧭 Выбор профессии</summary>
@@ -303,6 +312,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Содержание"><div class="toc-t">Содержание</div><a href="#s1">Чем занимается робототехник</a><a href="#s2">Направления в робототехнике</a><a href="#s3">Где учиться и сколько</a><a href="#s4">Какие экзамены сдавать</a><a href="#s5">Что нужно знать и уметь</a><a href="#s6">Плюсы и минусы профессии</a><a href="#s7">С чего начать прямо сейчас</a><a href="#s8">Бесплатные ресурсы</a><a href="#s9">Сколько зарабатывают робототехники</a><a href="#s10">Робототехника подходит тебе, если...</a></nav><div class="side-cta"><b>Не знаешь, какая профессия тебе подходит?</b><span>Бесплатный тест покажет твоё направление за 10 минут.</span><a href="../">Пройти тест →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/">Тест на профессию</a> · <a href="../glossary-static.html">Глоссарий</a> · <a href="robotics-engineer-en.html">English</a></p>
 </footer>

@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>тест профориентации</small></span></a>
+  <nav class="site-nav" aria-label="Меню сайта"><a href="../how-to-use.html">Как работает тест</a><a href="../how-to-choose-ru.html">Как выбрать профессию</a><a href="#all-articles" class="on">Статьи</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/" hreflang="en" title="EN"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>RU</span></a>
+  <a class="hdr-cta" href="../">Пройти тест</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/">← Бесплатный тест на профессию</a>
+<nav class="crumbs" aria-label="Навигация"><a href="../">Главная</a><span aria-hidden="true">›</span><a href="#all-articles">Статьи</a><span aria-hidden="true">›</span><span>Как стать психиатром</span></nav>
 
 <h1>Как стать психиатром: учёба, работа и отличие от психолога</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-11-17">Обновлено: 17 ноября 2026</time></p>
+<p class="meta"><time datetime="2026-11-17">Обновлено: 17 ноября 2026</time><span aria-hidden="true">·</span>8 мин чтения</p>
 <p class="subtitle">Психиатр — врач, который диагностирует и лечит психические расстройства: депрессию, тревожные расстройства, биполярное расстройство, шизофрению, зависимости и многое другое. Это профессия на стыке медицины и психологии: нужно разбираться и в работе мозга, и в переживаниях человека. Разберём, как стать психиатром, сколько учиться, чем психиатр отличается от психолога и психотерапевта и как понять в школе, подходит ли тебе эта работа.</p>
 <div class="tldr"><strong>Коротко:</strong> психиатр — это врач. Чтобы им стать, нужно окончить медицинский университет по специальности «лечебное дело» или «педиатрия» (обычно 6 лет), а затем пройти подготовку по психиатрии — например, в России это ординатура, обычно 2 года. Для поступления нужны химия и биология. Психологический факультет к психиатрии не ведёт: это другая профессия.</div>
 
@@ -70,7 +79,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти тест →</a>
 </div>
 
-<h2>Психиатр, психолог и психотерапевт — в чём разница</h2>
+<h2 id="s1">Психиатр, психолог и психотерапевт — в чём разница</h2>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th></th><th>Психиатр</th><th>Психолог</th><th>Психотерапевт</th></tr>
   <tr><td>Образование</td><td>Медицинское + подготовка по психиатрии</td><td>Психологическое</td><td>Зависит от страны: медицинское или психологическое плюс обучение методу терапии</td></tr>
@@ -80,7 +89,7 @@
 </table></div>
 <p>В России «психотерапевт» официально — врачебная специальность: ею становятся психиатры после дополнительной подготовки. В других странах психотерапией часто занимаются и психологи. Подробно о профессии психолога — в статье <a href="psychologist-ru.html">как стать психологом</a>.</p>
 
-<h2>Чем занимается психиатр</h2>
+<h2 id="s2">Чем занимается психиатр</h2>
 <ul>
   <li><strong>Беседует с пациентом</strong> — подробно расспрашивает о симптомах, жизни, сне, настроении. Главный инструмент психиатра — разговор.</li>
   <li><strong>Ставит диагноз</strong> — опираясь на беседу, наблюдение, тесты и, если нужно, анализы и обследования.</li>
@@ -90,7 +99,7 @@
   <li><strong>Помогает в кризисе</strong> — в острых состояниях решает, нужна ли госпитализация.</li>
 </ul>
 
-<h2>Какие бывают психиатры</h2>
+<h2 id="s3">Какие бывают психиатры</h2>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Направление</th><th>Чем занимается</th></tr>
   <tr><td>Психиатр общей практики</td><td>Работает со взрослыми пациентами с самыми разными расстройствами</td></tr>
@@ -101,7 +110,7 @@
   <tr><td>Геронтопсихиатр</td><td>Работает с пожилыми людьми: деменция, депрессия в старшем возрасте</td></tr>
 </table></div>
 
-<h2>Как стать психиатром: путь по шагам</h2>
+<h2 id="s4">Как стать психиатром: путь по шагам</h2>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Этап</th><th>Сколько длится</th><th>Что происходит</th></tr>
   <tr><td>Школа: химия и биология</td><td>8–11 класс</td><td>Подготовка к экзаменам по профильным предметам</td></tr>
@@ -115,7 +124,7 @@
   <strong>Психиатрия — не «запасной вариант» для тех, кто не любит медицину.</strong> Сначала придётся полноценно выучиться на врача: анатомия, биохимия, хирургия, терапия. Зато потом психиатр понимает, как болезни тела влияют на психику, и может отличить, например, депрессию от проблем с щитовидной железой.
 </div>
 
-<h2>Один день психиатра</h2>
+<h2 id="s5">Один день психиатра</h2>
 <ul>
   <li><strong>Утро</strong> — планёрка, обход пациентов в отделении или первые приёмы в поликлинике.</li>
   <li><strong>День</strong> — консультации: каждая длится от 30 минут до часа и больше, потому что нужно внимательно выслушать человека.</li>
@@ -123,7 +132,7 @@
   <li><strong>Дежурства</strong> — в стационаре психиатры дежурят и принимают пациентов в остром состоянии. В частной практике график обычно спокойнее.</li>
 </ul>
 
-<h2>Что нужно уметь</h2>
+<h2 id="s6">Что нужно уметь</h2>
 <ul>
   <li><strong>Слушать.</strong> Половина диагноза — в том, что и как рассказывает пациент.</li>
   <li><strong>Сопереживать, но не растворяться.</strong> Нужно понимать чувства человека и при этом сохранять ясную голову.</li>
@@ -133,7 +142,7 @@
   <li><strong>Терпение.</strong> Лечение часто занимает месяцы, а результат появляется не сразу.</li>
 </ul>
 
-<h2>Плюсы и минусы профессии</h2>
+<h2 id="s7">Плюсы и минусы профессии</h2>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Плюсы</th><th>Минусы</th></tr>
   <tr><td>Интересная работа на стыке медицины и психологии</td><td>Долгая учёба: сначала на врача, потом на психиатра</td></tr>
@@ -142,7 +151,7 @@
   <tr><td>Можно работать в частной практике и онлайн, без ночных операций</td><td>Иногда приходится работать с пациентами, которые не хотят лечиться</td></tr>
 </table></div>
 
-<h2>С чего начать прямо сейчас</h2>
+<h2 id="s8">С чего начать прямо сейчас</h2>
 <div class="roadmap">
   <div class="step"><strong>Подтяни химию и биологию.</strong> Это главное для поступления в медицинский университет.</div>
   <div class="step"><strong>Читай о мозге и психике.</strong> Хороший старт — научно-популярные книги о том, как работает мозг, и раздел о нервной системе в учебнике <a href="https://openstax.org/details/books/anatomy-and-physiology-2e" target="_blank">OpenStax: Anatomy and Physiology 2e</a> (на английском).</div>
@@ -151,14 +160,14 @@
   <div class="step"><strong>Пройди <a href="https://ivannahodka.github.io/career-test/">тест профориентации</a>.</strong> Он покажет, насколько тебе подходит направление «Наука & Медицина» и какие профессии ещё стоит рассмотреть.</div>
 </div>
 
-<h2>Бесплатные ресурсы</h2>
+<h2 id="s9">Бесплатные ресурсы</h2>
 <ul>
   <li><a href="https://openstax.org/details/books/psychology-2e" target="_blank">OpenStax: Psychology 2e</a> — бесплатный учебник по психологии</li>
   <li><a href="https://openstax.org/details/books/anatomy-and-physiology-2e" target="_blank">OpenStax: Anatomy and Physiology 2e</a> — бесплатный учебник по анатомии и физиологии, включая нервную систему</li>
   <li><a href="https://www.khanacademy.org/science/health-and-medicine" target="_blank">Khan Academy: Health and Medicine</a> — бесплатные видеоуроки, в том числе о психическом здоровье</li>
 </ul>
 
-<h2>Сколько зарабатывают психиатры</h2>
+<h2 id="s10">Сколько зарабатывают психиатры</h2>
 <p>Доход психиатра зависит от страны, места работы и опыта:</p>
 <ul>
   <li><strong>В ординатуре или интернатуре</strong> зарплата обычно скромная.</li>
@@ -167,7 +176,7 @@
 </ul>
 <p>Реальные цифры для своего города смотри в вакансиях на сайтах по поиску работы.</p>
 
-<h2>Психиатрия подходит тебе, если...</h2>
+<h2 id="s11">Психиатрия подходит тебе, если...</h2>
 <ul>
   <li>Тебе интересно, как работают мозг и психика и почему люди ведут себя так, а не иначе</li>
   <li>Химия и биология даются тебе нормально</li>
@@ -182,7 +191,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти бесплатный тест →</a>
 </div>
 
-<h2>Частые вопросы</h2>
+<h2 id="s12">Частые вопросы</h2>
 <h3>Сколько лет учиться на психиатра?</h3>
 <p>Обычно 6 лет в медицинском университете и ещё 1–2 года ординатуры или интернатуры по психиатрии. Для дополнительных специальностей — психотерапии, наркологии, детской психиатрии — нужна ещё подготовка.</p>
 
@@ -195,7 +204,7 @@
 <h3>Тяжело ли психологически работать психиатром?</h3>
 <p>Бывает тяжело: психиатр постоянно сталкивается с чужими страданиями. Поэтому важны поддержка коллег, супервизия, отдых и хобби вне работы. Многие психиатры говорят, что видеть, как пациенту становится лучше, — одна из главных наград в профессии.</p>
 
-<h2>Все статьи</h2>
+<h2 id="all-articles">Все статьи</h2>
 <div class="all-articles-acc">
 <details>
 <summary>🧭 Выбор профессии</summary>
@@ -315,6 +324,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Содержание"><div class="toc-t">Содержание</div><a href="#s1">Психиатр, психолог и психотерапевт — в чём разница</a><a href="#s2">Чем занимается психиатр</a><a href="#s3">Какие бывают психиатры</a><a href="#s4">Как стать психиатром: путь по шагам</a><a href="#s5">Один день психиатра</a><a href="#s6">Что нужно уметь</a><a href="#s7">Плюсы и минусы профессии</a><a href="#s8">С чего начать прямо сейчас</a><a href="#s9">Бесплатные ресурсы</a><a href="#s10">Сколько зарабатывают психиатры</a><a href="#s11">Психиатрия подходит тебе, если...</a></nav><div class="side-cta"><b>Не знаешь, какая профессия тебе подходит?</b><span>Бесплатный тест покажет твоё направление за 10 минут.</span><a href="../">Пройти тест →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/">Тест на профессию</a> · <a href="../glossary-static.html">Глоссарий</a> · <a href="psychiatrist-en.html">English</a></p>
 </footer>

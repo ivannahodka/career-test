@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../en/"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>career orientation test</small></span></a>
+  <nav class="site-nav" aria-label="Site menu"><a href="../how-to-use-en.html">How the test works</a><a href="../how-to-choose-en.html">How to choose a career</a><a href="#all-articles" class="on">Articles</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/en/" hreflang="ru" title="RU"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>EN</span></a>
+  <a class="hdr-cta" href="../en/">Take the test</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/en/">← Free career test</a>
+<nav class="crumbs" aria-label="Breadcrumbs"><a href="../en/">Home</a><span aria-hidden="true">›</span><a href="#all-articles">Articles</a><span aria-hidden="true">›</span><span>How to Become a Graphic Designer</span></nav>
 
 <h1>How to Become a Graphic Designer: A Guide for Teens and Adults</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-10-13">Updated: October 13, 2026</time></p>
+<p class="meta"><time datetime="2026-10-13">Updated: October 13, 2026</time><span aria-hidden="true">·</span>9 min read</p>
 <p class="subtitle">Graphic designers create what we see every day: logos, packaging, ads, book covers, social media posts. It's one of the few creative careers you can enter without a design degree — clients and employers look at your portfolio first. Here's what you need to know, which software to learn and how to build your first projects.</p>
 <div class="tldr"><strong>In short:</strong> a graphic designer solves problems with images and text. The foundations are composition, typography and color; the main tools are Figma, Adobe Illustrator and Photoshop, or their free alternatives. You don't have to be great at drawing. What you need to get started is a portfolio of 5–10 strong projects.</div>
 
@@ -70,7 +79,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the test →</a>
 </div>
 
-<h2>Graphic designer, UX/UI designer or illustrator — what's the difference</h2>
+<h2 id="s1">Graphic designer, UX/UI designer or illustrator — what's the difference</h2>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th></th><th>Graphic designer</th><th>UX/UI designer</th><th>Illustrator</th></tr>
   <tr><td>Creates</td><td>Logos, brand identity, packaging, ads, layouts</td><td>Website and app interfaces</td><td>Drawings for books, games and ads</td></tr>
@@ -79,7 +88,7 @@
 </table></div>
 <p>The lines are blurry: many graphic designers also illustrate, and many move into interface design. Read more about that path in <a href="ux-ui-designer-en.html">how to become a UX/UI designer</a>.</p>
 
-<h2>What a graphic designer does</h2>
+<h2 id="s2">What a graphic designer does</h2>
 <ul>
   <li><strong>Brand identity</strong> — a logo, colors, fonts and the rules that make a brand recognizable.</li>
   <li><strong>Ads and social media</strong> — banners, posts, video thumbnails, ad layouts.</li>
@@ -89,7 +98,7 @@
 </ul>
 <p>You can work at a design studio, in a company's marketing team, at an ad agency, or freelance with your own clients.</p>
 
-<h2>What you need to learn</h2>
+<h2 id="s3">What you need to learn</h2>
 
 <h3>1. Composition</h3>
 <p>How to arrange elements so the eye moves in the right order: grids, balance, contrast, white space. This is what separates a clean layout from a mess.</p>
@@ -106,7 +115,7 @@
 <h3>5. Working with clients</h3>
 <p>Understanding the brief, asking the right questions, explaining your decisions and handling feedback calmly. Without this, even a very talented designer struggles to find work.</p>
 
-<h2>How long it takes</h2>
+<h2 id="s4">How long it takes</h2>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Stage</th><th>Time</th><th>Result</th></tr>
   <tr><td>Basics of composition, color and typography</td><td>2–3 months</td><td>You understand why one layout works and another doesn't</td></tr>
@@ -115,7 +124,7 @@
   <tr><td>First clients or an internship</td><td>From 9–12 months after you start</td><td>Real experience and references</td></tr>
 </table></div>
 
-<h2>How to start right now</h2>
+<h2 id="s5">How to start right now</h2>
 <div class="roadmap">
   <div class="step"><strong>Take an intro course.</strong> <a href="https://www.coursera.org/specializations/graphic-design" target="_blank">Coursera: Graphic Design (CalArts)</a> — courses from the California Institute of the Arts, free to audit.</div>
   <div class="step"><strong>Install free tools.</strong> <a href="https://www.figma.com/" target="_blank">Figma</a> for layouts and <a href="https://inkscape.org/" target="_blank">Inkscape</a> for vector graphics are enough for your first projects.</div>
@@ -123,7 +132,7 @@
   <div class="step"><strong>Do practice projects.</strong> Design a logo for an imaginary café, redesign a poster for a school event, create posts for your favorite band. Each one is a portfolio candidate.</div>
 </div>
 
-<h2>Free resources</h2>
+<h2 id="s6">Free resources</h2>
 <ul>
   <li><a href="https://www.coursera.org/specializations/graphic-design" target="_blank">Coursera: Graphic Design (CalArts)</a> — graphic design fundamentals, free to audit</li>
   <li><a href="https://www.canva.com/designschool/" target="_blank">Canva Design School</a> — short free lessons on composition, color and fonts</li>
@@ -136,7 +145,7 @@
   <strong>A portfolio matters more than certificates.</strong> Clients don't care how many courses you've finished — they want to see what you can already do. Six thoughtful projects that explain the brief and your solution beat thirty random images.
 </div>
 
-<h2>How much graphic designers earn</h2>
+<h2 id="s7">How much graphic designers earn</h2>
 <p>Income depends heavily on experience, portfolio and how you work:</p>
 <ul>
   <li><strong>Junior at a studio or company</strong> — makes simpler layouts within an existing style under senior guidance. Starting pay is modest but grows quickly with your portfolio.</li>
@@ -145,7 +154,7 @@
 </ul>
 <p>For real figures, check official sources such as the US Bureau of Labor Statistics and look at job postings in your area.</p>
 
-<h2>Graphic design may be for you if...</h2>
+<h2 id="s8">Graphic design may be for you if...</h2>
 <ul>
   <li>You notice when a poster, package or website is ugly or confusing</li>
   <li>You enjoy choosing colors and fonts and designing notebooks, slides or posts</li>
@@ -160,7 +169,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the free test →</a>
 </div>
 
-<h2>FAQ</h2>
+<h2 id="s9">FAQ</h2>
 <h3>Do I need to know how to draw to become a graphic designer?</h3>
 <p>Not necessarily. Many graphic designers work with photos, fonts and shapes rather than drawing by hand. Drawing helps — for sketching ideas and making illustrations — but a sense of composition and color and an understanding of the task matter more.</p>
 
@@ -173,7 +182,7 @@
 <h3>What computer do I need?</h3>
 <p>A regular laptop is enough to start: Figma runs in the browser, and Inkscape and Photopea don't need powerful hardware. Later a bigger screen with good color accuracy and, if you like drawing, a graphics tablet will help.</p>
 
-<h2>All articles</h2>
+<h2 id="all-articles">All articles</h2>
 <div class="all-articles-acc">
 <details>
 <summary>🧭 Choosing a career</summary>
@@ -292,6 +301,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Contents"><div class="toc-t">Contents</div><a href="#s1">Graphic designer, UX/UI designer or illustrator — what's the difference</a><a href="#s2">What a graphic designer does</a><a href="#s3">What you need to learn</a><a href="#s4">How long it takes</a><a href="#s5">How to start right now</a><a href="#s6">Free resources</a><a href="#s7">How much graphic designers earn</a><a href="#s8">Graphic design may be for you if...</a></nav><div class="side-cta"><b>Not sure which career fits you?</b><span>The free test shows your direction in 10 minutes.</span><a href="../en/">Take the test →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/en/">Career test</a> · <a href="../glossary-static-en.html">Glossary</a> · <a href="graphic-designer-ru.html">Русский</a></p>
 </footer>

@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../en/"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>career orientation test</small></span></a>
+  <nav class="site-nav" aria-label="Site menu"><a href="../how-to-use-en.html">How the test works</a><a href="../how-to-choose-en.html">How to choose a career</a><a href="#all-articles" class="on">Articles</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/en/" hreflang="ru" title="RU"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>EN</span></a>
+  <a class="hdr-cta" href="../en/">Take the test</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/en/">← Free career aptitude test</a>
+<nav class="crumbs" aria-label="Breadcrumbs"><a href="../en/">Home</a><span aria-hidden="true">›</span><a href="#all-articles">Articles</a><span aria-hidden="true">›</span><span>How to become a frontend developer</span></nav>
 
 <h1>How to become a frontend developer: a guide for teenagers</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-07-19">Updated: July 19, 2026</time></p>
+<p class="meta"><time datetime="2026-07-19">Updated: July 19, 2026</time><span aria-hidden="true">·</span>8 min read</p>
 <p class="subtitle">If you're 13–16 and want to build websites — you're in the right place. No jargon, just what actually matters.</p>
 <div class="tldr"><strong>In short:</strong> A frontend developer builds what a user sees and interacts with in the browser — buttons, menus, animations. To get started, learn HTML, CSS, and JavaScript in that order — reaching a Junior level typically takes 6-12 months of self-study.</div>
 
@@ -73,7 +82,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the test →</a>
 </div>
 
-<h2>What does a frontend developer actually do?</h2>
+<h2 id="s1">What does a frontend developer actually do?</h2>
 <p>Think of a website like a house. Then:</p>
 <ul>
   <li><strong>Frontend</strong> — everything you can see: walls, windows, doors, the nice facade</li>
@@ -82,7 +91,7 @@
 </ul>
 <p>A frontend developer takes the designer's mockup and turns it into a real, working website. They make sure the button doesn't just look good — it actually works when you click it.</p>
 
-<h2>What you need to learn</h2>
+<h2 id="s2">What you need to learn</h2>
 <p>Three technologies — and that's enough to get started:</p>
 
 <h3>1. HTML — the skeleton</h3>
@@ -99,17 +108,17 @@
   <strong>Tip:</strong> learn in this order — HTML → CSS → JavaScript. Don't try to jump straight to JS without the basics, it'll be much harder.
 </div>
 
-<h2>How long does it take?</h2>
-<table>
+<h2 id="s3">How long does it take?</h2>
+<div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Stage</th><th>Time</th><th>Result</th></tr>
   <tr><td>HTML + CSS basics</td><td>1–2 months</td><td>Your first page on the internet</td></tr>
   <tr><td>JavaScript basics</td><td>2–4 months</td><td>Interactive elements</td></tr>
   <tr><td>First portfolio project</td><td>1–2 more months</td><td>Something to show employers</td></tr>
   <tr><td>Junior level</td><td>6–12 months total</td><td>First job or freelance work</td></tr>
-</table>
+</table></div>
 <p>That's studying 1–2 hours a day. Study more — get there faster.</p>
 
-<h2>What to do right now</h2>
+<h2 id="s4">What to do right now</h2>
 <div class="roadmap">
   <div class="step"><strong>Open a free course</strong> — <a href="https://www.freecodecamp.org" target="_blank">freeCodeCamp.org</a> or <a href="https://www.theodinproject.com" target="_blank">The Odin Project</a>. Sign up and do the first lesson today. Literally today, not tomorrow.</div>
   <div class="step"><strong>Build your first page</strong> — open Notepad, write 10 lines of HTML, save as <code>index.html</code>, open in your browser. That's a website. That's you — a developer.</div>
@@ -118,7 +127,7 @@
   <div class="step"><strong>Put it on GitHub</strong> — free hosting, your first portfolio that you can actually show people.</div>
 </div>
 
-<h2>Free resources</h2>
+<h2 id="s5">Free resources</h2>
 <ul>
   <li><a href="https://www.freecodecamp.org" target="_blank">freeCodeCamp</a> — free curriculum with certificates, very beginner-friendly</li>
   <li><a href="https://www.theodinproject.com" target="_blank">The Odin Project</a> — project-based learning, highly recommended</li>
@@ -131,7 +140,7 @@
   <strong>Don't buy paid courses yet.</strong> Try free ones first. If after a month you're still enjoying it — then think about paying. If not — you only spent time.
 </div>
 
-<h2>How much do frontend developers earn?</h2>
+<h2 id="s6">How much do frontend developers earn?</h2>
 <p>Frontend development is one of the few careers where income is directly tied to your skill level — not your degree or years of experience. The growth path looks the same everywhere:</p>
 <ul>
   <li><strong>Intern / Junior</strong> — first paid work often comes while you're still learning. Many people land their first freelance project before finishing any course.</li>
@@ -140,7 +149,7 @@
 </ul>
 <p>The biggest advantage: frontend developers can work remotely for companies anywhere in the world. You don't need to relocate to access the global job market — and that makes a significant difference to your earning potential.</p>
 
-<h2>Myths about frontend development</h2>
+<h2 id="s7">Myths about frontend development</h2>
 <ul>
   <li><strong>"You need to be good at maths"</strong> — not really. HTML and CSS aren't maths at all. JavaScript needs logical thinking, but not algebra.</li>
   <li><strong>"You should start at 18"</strong> — no. Starting at 13–14 is actually easier: more time, more flexible thinking.</li>
@@ -148,7 +157,7 @@
   <li><strong>"You need to finish a course first"</strong> — no. Build projects alongside. Practice beats theory every time.</li>
 </ul>
 
-<h2>Is frontend right for you?</h2>
+<h2 id="s8">Is frontend right for you?</h2>
 <p>Frontend is probably a good fit if you enjoy:</p>
 <ul>
   <li>When things look clean and well-designed</li>
@@ -163,7 +172,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the free test →</a>
 </div>
 
-<h2>Frequently asked questions</h2>
+<h2 id="s9">Frequently asked questions</h2>
 <h3>What age can you start learning frontend?</h3>
 <p>Any age. Kids start at 10–11. Age 13–16 is a great time: you can already read logic, understand basic English, and you still have time before exams pile up.</p>
 
@@ -176,7 +185,7 @@
 <h3>How do I know I'm ready for my first job?</h3>
 <p>When you have 2–3 projects on GitHub, you can build a page from a design mockup, and you can explain what your code does — start applying for internships.</p>
 
-<h2>All articles</h2>
+<h2 id="all-articles">All articles</h2>
 <div class="all-articles-acc">
 <details>
 <summary>🧭 Choosing a career</summary>
@@ -294,6 +303,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Contents"><div class="toc-t">Contents</div><a href="#s1">What does a frontend developer actually do?</a><a href="#s2">What you need to learn</a><a href="#s3">How long does it take?</a><a href="#s4">What to do right now</a><a href="#s5">Free resources</a><a href="#s6">How much do frontend developers earn?</a><a href="#s7">Myths about frontend development</a><a href="#s8">Is frontend right for you?</a><a href="#s9">Frequently asked questions</a></nav><div class="side-cta"><b>Not sure which career fits you?</b><span>The free test shows your direction in 10 minutes.</span><a href="../en/">Take the test →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/en/">Career test</a> · <a href="../glossary-static-en.html">Glossary</a> · <a href="frontend-developer-ru.html">Русский</a></p>
 </footer>

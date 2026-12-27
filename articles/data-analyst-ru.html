@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>тест профориентации</small></span></a>
+  <nav class="site-nav" aria-label="Меню сайта"><a href="../how-to-use.html">Как работает тест</a><a href="../how-to-choose-ru.html">Как выбрать профессию</a><a href="#all-articles" class="on">Статьи</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/" hreflang="en" title="EN"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>RU</span></a>
+  <a class="hdr-cta" href="../">Пройти тест</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/">← Бесплатный тест на профессию</a>
+<nav class="crumbs" aria-label="Навигация"><a href="../">Главная</a><span aria-hidden="true">›</span><a href="#all-articles">Статьи</a><span aria-hidden="true">›</span><span>Как стать аналитиком данных (Data Analyst)</span></nav>
 
 <h1>Как стать аналитиком данных (Data Analyst): гайд для подростков</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-07-23">Обновлено: 23 июля 2026</time></p>
+<p class="meta"><time datetime="2026-07-23">Обновлено: 23 июля 2026</time><span aria-hidden="true">·</span>7 мин чтения</p>
 <p class="subtitle">Аналитик данных превращает сухие цифры в понятные выводы, на основе которых компании принимают решения. Если тебе нравится искать закономерности и отвечать на вопрос "а почему так вышло?" — читай дальше.</p>
 <div class="tldr"><strong>Коротко:</strong> Data Analyst собирает данные, приводит их в порядок и ищет в них закономерности, чтобы компания принимала решения на основе цифр, а не догадок. Стартовая точка — Excel и SQL, а путь до Junior-уровня обычно занимает 6–12 месяцев.</div>
 
@@ -73,7 +82,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти тест →</a>
 </div>
 
-<h2>Чем занимается аналитик данных</h2>
+<h2 id="s1">Чем занимается аналитик данных</h2>
 <p>Если backend — это кухня ресторана, а DevOps — логистика сети, то Data Analyst — это тот, кто изучает чеки, отзывы и продажи по всем точкам сети и говорит руководству, что происходит:</p>
 <ul>
   <li><strong>Собирает данные</strong> — из баз данных, таблиц, форм, аналитики сайта.</li>
@@ -83,20 +92,20 @@
 </ul>
 <p>Аналитик данных редко пишет код продукта — его инструменты это запросы к базам данных, таблицы и инструменты визуализации, а не разработка приложений.</p>
 
-<h2>Что нужно выучить</h2>
+<h2 id="s2">Что нужно выучить</h2>
 
 <h3>1. Excel / Google Таблицы</h3>
 <p>Это стартовая точка почти для всех аналитиков: формулы, сводные таблицы, простые графики. Многие первые задачи в реальной работе решаются именно в таблицах, без единой строки кода.</p>
 
 <h3>2. Направления в работе с данными</h3>
 <p>Дальше специализация обычно идёт в нескольких направлениях:</p>
-<table>
+<div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Направление</th><th>Чем занимаешься</th><th>Инструменты</th></tr>
   <tr><td><strong>SQL</strong></td><td>Запросы к базам данных, выгрузка нужных цифр</td><td>PostgreSQL, MySQL</td></tr>
   <tr><td><strong>Python / R</strong></td><td>Анализ данных и автоматизация отчётов</td><td>Pandas, NumPy, Jupyter</td></tr>
   <tr><td><strong>Визуализация / BI</strong></td><td>Дашборды и отчёты для руководства</td><td>Power BI, Tableau, Looker</td></tr>
   <tr><td><strong>Статистика и ML (Data Scientist)</strong></td><td>Предсказательные модели и прогнозы</td><td>scikit-learn, TensorFlow</td></tr>
-</table>
+</table></div>
 <div class="tip"><strong>Рекомендация:</strong> начни с Excel и SQL, затем добавляй Python. Этого достаточно, чтобы устроиться на первую позицию Junior Data Analyst.</div>
 
 <h3>3. SQL</h3>
@@ -105,17 +114,17 @@
 <h3>4. Статистика</h3>
 <p>Базовая статистика нужна, чтобы не делать неверных выводов из данных: понимать среднее и медиану, видеть разницу между корреляцией и причинно-следственной связью, оценивать, насколько результату можно доверять.</p>
 
-<h2>Сколько времени нужно</h2>
-<table>
+<h2 id="s3">Сколько времени нужно</h2>
+<div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Этап</th><th>Время</th><th>Результат</th></tr>
   <tr><td>Excel/Таблицы + основы SQL</td><td>1–2 месяца</td><td>Считаешь и выгружаешь данные для простых отчётов</td></tr>
   <tr><td>Python + Pandas</td><td>2–3 месяца</td><td>Автоматизируешь анализ и строишь графики</td></tr>
   <tr><td>Статистика + визуализация</td><td>1–2 месяца</td><td>Делаешь выводы, которым можно доверять</td></tr>
   <tr><td>Junior-уровень</td><td>6–12 месяцев суммарно</td><td>Готов к первой работе или стажировке</td></tr>
-</table>
+</table></div>
 <p>Data Analyst часто называют одной из самых доступных точек входа в IT — можно начать без глубокого программирования, постепенно углубляясь в код и статистику.</p>
 
-<h2>С чего начать прямо сейчас</h2>
+<h2 id="s4">С чего начать прямо сейчас</h2>
 <div class="roadmap">
   <div class="step"><strong>Освой SQL</strong> — <a href="https://www.codecademy.com/learn/learn-sql" target="_blank">Codecademy: Learn SQL</a> — бесплатный курс с практикой прямо в браузере.</div>
   <div class="step"><strong>Изучи Python для данных</strong> — <a href="https://www.kaggle.com/learn" target="_blank">Kaggle Learn</a> — бесплатные мини-курсы по Python, Pandas и визуализации данных.</div>
@@ -124,7 +133,7 @@
   <div class="step"><strong>Посмотри полную карту</strong> — <a href="https://roadmap.sh/data-analyst" target="_blank">roadmap.sh/data-analyst</a> — что учить дальше и в каком порядке.</div>
 </div>
 
-<h2>Бесплатные ресурсы</h2>
+<h2 id="s5">Бесплатные ресурсы</h2>
 <ul>
   <li><a href="https://roadmap.sh/data-analyst" target="_blank">roadmap.sh/data-analyst</a> — полная карта навыков аналитика данных</li>
   <li><a href="https://www.codecademy.com/learn/learn-sql" target="_blank">Codecademy: Learn SQL</a> — бесплатный курс по языку запросов к базам данных</li>
@@ -137,7 +146,7 @@
   <strong>Не пытайся выучить SQL, Python, статистику и BI-инструменты одновременно.</strong> Начни с Excel и SQL — этого достаточно для первых задач, а Python и статистику добавляй постепенно.
 </div>
 
-<h2>Сколько зарабатывают</h2>
+<h2 id="s6">Сколько зарабатывают</h2>
 <p>Спрос на аналитиков данных растёт вместе с тем, как компании всё больше полагаются на цифры при принятии решений:</p>
 <ul>
   <li><strong>Junior Data Analyst</strong> — начальный уровень, обычно достаточно уверенного Excel, SQL и базовой визуализации.</li>
@@ -146,7 +155,7 @@
 </ul>
 <p>Аналитики данных востребованы не только в IT-компаниях, но и в банках, ритейле, медицине и почти любом бизнесе, где есть цифры для анализа.</p>
 
-<h2>Data Analyst подходит тебе, если...</h2>
+<h2 id="s7">Data Analyst подходит тебе, если...</h2>
 <ul>
   <li>Тебе нравится работать с числами и находить в них закономерности</li>
   <li>Тебе интереснее понять "почему так вышло", а не только "как это сделать"</li>
@@ -160,7 +169,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти бесплатный тест →</a>
 </div>
 
-<h2>Частые вопросы</h2>
+<h2 id="s8">Частые вопросы</h2>
 <h3>Нужно ли знать математику на уровне вуза?</h3>
 <p>Для старта в Data Analyst достаточно школьной алгебры и базовой статистики. Более глубокая математика — линейная алгебра, теория вероятностей — нужна дальше, если пойдёшь в сторону Data Science и машинного обучения.</p>
 
@@ -173,7 +182,7 @@
 <h3>Можно ли начать в 13–14 лет?</h3>
 <p>Да. Начать можно с Excel или Google Таблиц и простых задач на поиск закономерностей в данных, а SQL и Python добавить чуть позже, когда станет интересно копать глубже.</p>
 
-<h2>Все статьи</h2>
+<h2 id="all-articles">Все статьи</h2>
 <div class="all-articles-acc">
 <details>
 <summary>🧭 Выбор профессии</summary>
@@ -292,6 +301,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Содержание"><div class="toc-t">Содержание</div><a href="#s1">Чем занимается аналитик данных</a><a href="#s2">Что нужно выучить</a><a href="#s3">Сколько времени нужно</a><a href="#s4">С чего начать прямо сейчас</a><a href="#s5">Бесплатные ресурсы</a><a href="#s6">Сколько зарабатывают</a><a href="#s7">Data Analyst подходит тебе, если...</a></nav><div class="side-cta"><b>Не знаешь, какая профессия тебе подходит?</b><span>Бесплатный тест покажет твоё направление за 10 минут.</span><a href="../">Пройти тест →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/">Тест на профессию</a> · <a href="../glossary-static.html">Глоссарий</a> · <a href="data-analyst-en.html">English</a></p>
 </footer>

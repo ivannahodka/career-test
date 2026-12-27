@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../en/"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>career orientation test</small></span></a>
+  <nav class="site-nav" aria-label="Site menu"><a href="../how-to-use-en.html">How the test works</a><a href="../how-to-choose-en.html">How to choose a career</a><a href="#all-articles" class="on">Articles</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/en/" hreflang="ru" title="RU"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>EN</span></a>
+  <a class="hdr-cta" href="../en/">Take the test</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/en/">← Free Career Aptitude Test</a>
+<nav class="crumbs" aria-label="Breadcrumbs"><a href="../en/">Home</a><span aria-hidden="true">›</span><a href="#all-articles">Articles</a><span aria-hidden="true">›</span><span>How to Become a Technical Writer</span></nav>
 
 <h1>How to Become a Technical Writer: A Guide for Teens</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-08-18">Updated: August 18, 2026</time></p>
+<p class="meta"><time datetime="2026-08-18">Updated: August 18, 2026</time><span aria-hidden="true">·</span>8 min read</p>
 <p class="subtitle">A technical writer explains complicated things in plain words — clearly enough that someone seeing the product for the first time can follow along. If you like writing but design and code don't pull you in, keep reading.</p>
 
 <div class="tldr"><strong>In short:</strong> A technical writer creates documentation, instructions, and guides that help people figure out a product without calling support. Coding isn't required, but it helps to understand basic technical concepts — writing clear, precise text can be learned for free through Google's courses in 1-3 months.</div>
@@ -71,7 +80,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the test →</a>
 </div>
 
-<h2>What a Technical Writer does</h2>
+<h2 id="s1">What a Technical Writer does</h2>
 <p>If backend and frontend build the restaurant, and a Product Manager decides what goes on the menu, a technical writer is the person who writes a clear description for every dish and an instruction sheet for a new waiter on how to serve it:</p>
 <ul>
   <li><strong>Writes user documentation</strong> — how to get started with a product, what to do when something goes wrong, how to configure a feature.</li>
@@ -81,7 +90,7 @@
 </ul>
 <p>A good technical writer saves a company an enormous amount of support time: the clearer the documentation, the fewer people file the same support ticket over and over.</p>
 
-<h2>What you need to learn</h2>
+<h2 id="s2">What you need to learn</h2>
 
 <h3>1. Clear, precise language</h3>
 <p>This is the core skill of the profession — not literary style, but the ability to cut everything that doesn't help the reader and keep only what does. Short sentences, concrete steps, zero ambiguity.</p>
@@ -92,16 +101,16 @@
 <h3>3. A basic understanding of the technical subject</h3>
 <p>You don't need to be a development expert, but you shouldn't be intimidated by terminology, code, or developer tools — otherwise it's hard to explain something you don't fully understand yourself.</p>
 
-<h2>How much time it takes</h2>
-<table>
+<h2 id="s3">How much time it takes</h2>
+<div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Stage</th><th>Time</th><th>Result</th></tr>
   <tr><td>Technical writing basics</td><td>1-2 months</td><td>You understand the principles of clear, precise writing</td></tr>
   <tr><td>Markdown and documentation tools</td><td>2-4 weeks</td><td>You can format and publish a document</td></tr>
   <tr><td>Practice on your own projects</td><td>2-3 months</td><td>You have 2-3 documentation samples for a portfolio</td></tr>
   <tr><td>Junior level</td><td>4-6 months total</td><td>Ready for an internship or first job</td></tr>
-</table>
+</table></div>
 
-<h2>Where to start right now</h2>
+<h2 id="s4">Where to start right now</h2>
 <div class="roadmap">
   <div class="step"><strong>Take Google's free courses</strong> — <a href="https://developers.google.com/tech-writing" target="_blank">Technical Writing courses</a> — the same courses Google's own engineers take.</div>
   <div class="step"><strong>Go through the skills roadmap</strong> — <a href="https://roadmap.sh/technical-writer" target="_blank">roadmap.sh/technical-writer</a> — what to learn, and in what order.</div>
@@ -109,7 +118,7 @@
   <div class="step"><strong>Practice with ready-made templates</strong> — <a href="https://www.thegooddocsproject.dev/" target="_blank">The Good Docs Project</a> — free documentation templates so you're not starting from a blank page.</div>
 </div>
 
-<h2>Free resources</h2>
+<h2 id="s5">Free resources</h2>
 <ul>
   <li><a href="https://developers.google.com/tech-writing" target="_blank">Google: Technical Writing courses</a> — free official courses on technical writing</li>
   <li><a href="https://roadmap.sh/technical-writer" target="_blank">roadmap.sh/technical-writer</a> — a technical writer skills roadmap</li>
@@ -121,7 +130,7 @@
   <strong>Don't try to sound smart.</strong> Beginner technical writers often make their text more complex to seem more competent. The opposite is actually valued: the simpler and clearer the explanation, the better the work.
 </div>
 
-<h2>How much they earn</h2>
+<h2 id="s6">How much they earn</h2>
 <p>Technical writers are needed by almost any tech company with a product that has users or an API:</p>
 <ul>
   <li><strong>Junior</strong> — entry level, usually a portfolio of a couple of documentation samples is enough.</li>
@@ -130,7 +139,7 @@
 </ul>
 <p>Technical writers who also understand APIs and work directly with developers are valued more highly and in demand at international companies.</p>
 
-<h2>Technical writing is for you if...</h2>
+<h2 id="s7">Technical writing is for you if...</h2>
 <ul>
   <li>You enjoy writing, but neither fiction nor marketing really pulls you in</li>
   <li>You can explain complicated things so that even people outside the field understand them</li>
@@ -144,7 +153,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the free test →</a>
 </div>
 
-<h2>Frequently asked questions</h2>
+<h2 id="s8">Frequently asked questions</h2>
 <h3>What's the difference between a technical writer and a copywriter?</h3>
 <p>A copywriter usually sells — their text needs to persuade someone to buy or get interested. A technical writer explains — their text needs to help someone understand how something works, with no extra emotion or flourish. These are different skills: a copywriter needs persuasiveness, a technical writer needs precision and simplicity.</p>
 
@@ -157,7 +166,7 @@
 <h3>Can I start at 13-14 years old?</h3>
 <p>Yes. You can start by writing instructions for your own school projects, READMEs for small programs, or guides for friends — the same skill as the profession, just at a smaller scale. Google's free technical writing courses are open to anyone.</p>
 
-<h2>All articles</h2>
+<h2 id="all-articles">All articles</h2>
 <div class="all-articles-acc">
 <details>
 <summary>🧭 Choosing a career</summary>
@@ -275,6 +284,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Contents"><div class="toc-t">Contents</div><a href="#s1">What a Technical Writer does</a><a href="#s2">What you need to learn</a><a href="#s3">How much time it takes</a><a href="#s4">Where to start right now</a><a href="#s5">Free resources</a><a href="#s6">How much they earn</a><a href="#s7">Technical writing is for you if...</a><a href="#s8">Frequently asked questions</a></nav><div class="side-cta"><b>Not sure which career fits you?</b><span>The free test shows your direction in 10 minutes.</span><a href="../en/">Take the test →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/en/">Career Test</a> · <a href="../glossary-static-en.html">Glossary</a> · <a href="technical-writer-ru.html">Русский</a></p>
 </footer>

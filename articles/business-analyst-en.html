@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../en/"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>career orientation test</small></span></a>
+  <nav class="site-nav" aria-label="Site menu"><a href="../how-to-use-en.html">How the test works</a><a href="../how-to-choose-en.html">How to choose a career</a><a href="#all-articles" class="on">Articles</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/en/" hreflang="ru" title="RU"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>EN</span></a>
+  <a class="hdr-cta" href="../en/">Take the test</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/en/">← Free Career Test</a>
+<nav class="crumbs" aria-label="Breadcrumbs"><a href="../en/">Home</a><span aria-hidden="true">›</span><a href="#all-articles">Articles</a><span aria-hidden="true">›</span><span>How to Become a Business Analyst</span></nav>
 
 <h1>How to Become a Business Analyst: A Guide for Teens</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-09-24">Updated: September 24, 2026</time></p>
+<p class="meta"><time datetime="2026-09-24">Updated: September 24, 2026</time><span aria-hidden="true">·</span>8 min read</p>
 <p class="subtitle">A business analyst is the translator between a business and the team that does the work: figuring out what problem the company actually has, and turning it into something the rest of the team can understand and act on. If you like figuring out "how things really work" and bringing order to chaos, keep reading.</p>
 <div class="tldr"><strong>TL;DR:</strong> Business analysts gather requirements from stakeholders, break down business processes, and turn vague requests into clear tasks for a team. You start with confident Excel skills and the ability to ask the right questions — coding isn't required.</div>
 
@@ -70,7 +79,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the test →</a>
 </div>
 
-<h2>What a business analyst actually does</h2>
+<h2 id="s1">What a business analyst actually does</h2>
 <p>A business analyst's work is built around constant dialogue between different sides and turning that dialogue into a clear plan:</p>
 <ul>
   <li><strong>Gathers requirements</strong> — talks to stakeholders and employees to understand exactly what problem needs solving.</li>
@@ -80,7 +89,7 @@
 </ul>
 <p>A good business analyst listens more than they talk — often the most valuable part of the job happens before a single line of a technical spec is written.</p>
 
-<h2>What to learn</h2>
+<h2 id="s2">What to learn</h2>
 
 <h3>1. Requirements gathering and stakeholder work</h3>
 <p>How to ask questions that surface the real problem, not just what a stakeholder happened to say the first time — the actual need is often different from how it was first described.</p>
@@ -91,16 +100,16 @@
 <h3>3. Writing documentation</h3>
 <p>Requirements need to be written so that both the stakeholder and the person building the solution understand them the same way — an ambiguous requirement at this stage almost always leads to rework later.</p>
 
-<h2>How much time it takes</h2>
-<table>
+<h2 id="s3">How much time it takes</h2>
+<div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Stage</th><th>Time</th><th>Outcome</th></tr>
   <tr><td>Business analysis basics</td><td>1–2 months</td><td>Understand how to gather requirements and start a conversation with a stakeholder</td></tr>
   <tr><td>Working with processes</td><td>2–3 months</td><td>Can build simple process maps and spot issues in them</td></tr>
   <tr><td>Practice on real tasks</td><td>3–4 months</td><td>Write documentation that's clear to both the stakeholder and the delivery team</td></tr>
   <tr><td>First junior role</td><td>6–12 months</td><td>Ready to work with real projects and teams</td></tr>
-</table>
+</table></div>
 
-<h2>Where to start right now</h2>
+<h2 id="s4">Where to start right now</h2>
 <div class="roadmap">
   <div class="step"><strong>Take an intro course on business analysis</strong> — <a href="https://www.coursera.org/learn/introduction-to-business-analysis" target="_blank">Coursera: Introduction to Business Analysis (IBM)</a> — free in audit mode, covers requirements gathering and process work directly.</div>
   <div class="step"><strong>Build confident Excel skills</strong> — <a href="https://www.coursera.org/learn/excel-data-analysis" target="_blank">Coursera: Excel Skills for Data Analysis</a> — free in audit mode, useful for reporting and quick calculations.</div>
@@ -108,7 +117,7 @@
   <div class="step"><strong>Practice on a real example</strong> — pick any process around you (club sign-ups, a cafeteria line) and break it down step by step: what's slow, what could be simplified.</div>
 </div>
 
-<h2>Free resources</h2>
+<h2 id="s5">Free resources</h2>
 <ul>
   <li><a href="https://www.coursera.org/learn/introduction-to-business-analysis" target="_blank">Coursera: Introduction to Business Analysis (IBM)</a> — a free course on requirements gathering and process analysis, audit mode</li>
   <li><a href="https://www.coursera.org/learn/excel-data-analysis" target="_blank">Coursera: Excel Skills for Data Analysis</a> — a free Excel course for reporting, audit mode</li>
@@ -119,7 +128,7 @@
   <strong>Start by observing.</strong> Pick any process you use often — a school schedule, how a club runs, a line at a café — and write out step by step what happens. It's the same skill a business analyst uses, just applied to something familiar.
 </div>
 
-<h2>How much business analysts earn</h2>
+<h2 id="s6">How much business analysts earn</h2>
 <p>A business analyst's salary grows with experience and the scale of the projects they work on:</p>
 <ul>
   <li><strong>Junior business analyst</strong> — <strong>$800 to $1,500/month</strong>: gathering simple requirements and helping with documentation under a mentor's guidance.</li>
@@ -128,7 +137,7 @@
 </ul>
 <p>Business analysts are needed not just at tech companies, but in banking, consulting, and retail — anywhere there are complex processes that need to be simplified and explained.</p>
 
-<h2>Business analysis might be for you if...</h2>
+<h2 id="s7">Business analysis might be for you if...</h2>
 <ul>
   <li>You enjoy figuring out "how things actually work" rather than just following ready-made instructions</li>
   <li>You listen carefully and notice when someone says one thing but means another</li>
@@ -142,7 +151,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the free test →</a>
 </div>
 
-<h2>Frequently asked questions</h2>
+<h2 id="s8">Frequently asked questions</h2>
 <h3>How is a business analyst different from a Data Analyst?</h3>
 <p>A Data Analyst digs deep into the data itself — writing SQL queries, processing tables in Python, finding statistical patterns. A business analyst works a level above that: talking to stakeholders and the team, figuring out what business problem is really behind a task, and translating it into clear requirements — often for a data analyst or developers to act on.</p>
 
@@ -155,7 +164,7 @@
 <h3>Can you start without a relevant degree?</h3>
 <p>Yes, many business analysts move into the role from adjacent jobs — support, sales, project coordination — bringing an understanding of how the business actually works. A formal degree matters less than the ability to listen to people and frame problems clearly.</p>
 
-<h2>All articles</h2>
+<h2 id="all-articles">All articles</h2>
 <div class="all-articles-acc">
 <details>
 <summary>🧭 Choosing a career</summary>
@@ -273,6 +282,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Contents"><div class="toc-t">Contents</div><a href="#s1">What a business analyst actually does</a><a href="#s2">What to learn</a><a href="#s3">How much time it takes</a><a href="#s4">Where to start right now</a><a href="#s5">Free resources</a><a href="#s6">How much business analysts earn</a><a href="#s7">Business analysis might be for you if...</a><a href="#s8">Frequently asked questions</a></nav><div class="side-cta"><b>Not sure which career fits you?</b><span>The free test shows your direction in 10 minutes.</span><a href="../en/">Take the test →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/en/">Career Test</a> · <a href="../glossary-static-en.html">Glossary</a> · <a href="business-analyst-ru.html">Русский</a></p>
 </footer>

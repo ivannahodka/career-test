@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../en/"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>career orientation test</small></span></a>
+  <nav class="site-nav" aria-label="Site menu"><a href="../how-to-use-en.html">How the test works</a><a href="../how-to-choose-en.html">How to choose a career</a><a href="#all-articles" class="on">Articles</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/en/" hreflang="ru" title="RU"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>EN</span></a>
+  <a class="hdr-cta" href="../en/">Take the test</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/en/">← Free career quiz</a>
+<nav class="crumbs" aria-label="Breadcrumbs"><a href="../en/">Home</a><span aria-hidden="true">›</span><a href="#all-articles">Articles</a><span aria-hidden="true">›</span><span>How to Become a Mobile Developer</span></nav>
 
 <h1>How to Become a Mobile Developer: A Guide for Teens</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-08-05">Updated: August 5, 2026</time></p>
+<p class="meta"><time datetime="2026-08-05">Updated: August 5, 2026</time><span aria-hidden="true">·</span>8 min read</p>
 <p class="subtitle">A mobile developer builds the apps people carry in their pocket and open ten times a day. If you're curious about how the apps on your phone actually work, keep reading.</p>
 <div class="tldr"><strong>In short:</strong> A mobile developer builds apps for iOS, Android, or both at once using Flutter. Most people start with one platform, and reaching a Junior level takes about 8-14 months.</div>
 
@@ -71,7 +80,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the quiz →</a>
 </div>
 
-<h2>What a mobile developer does</h2>
+<h2 id="s1">What a mobile developer does</h2>
 <p>If backend is the restaurant's kitchen and a website's frontend is the regular dining room, a mobile app is that same restaurant packed into a pocket-sized format the customer carries everywhere:</p>
 <ul>
   <li><strong>Builds the app's interface</strong> — screens, buttons, transitions between them.</li>
@@ -81,16 +90,16 @@
 </ul>
 <p>Unlike web development, mobile development is more tightly bound to platform-specific rules — Apple and Google each have their own requirements for design, publishing, and handling user data.</p>
 
-<h2>What you need to learn</h2>
+<h2 id="s2">What you need to learn</h2>
 
 <h3>1. Choosing a platform</h3>
 <p>The first decision is what to build for: one platform natively, or both at once with shared code.</p>
-<table>
+<div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Platform</th><th>Language</th><th>Notes</th></tr>
   <tr><td><strong>Android</strong></td><td>Kotlin</td><td>Free tools, works on any OS</td></tr>
   <tr><td><strong>iOS</strong></td><td>Swift</td><td>Requires a Mac, paid developer account to publish</td></tr>
   <tr><td><strong>Cross-platform (Flutter)</strong></td><td>Dart</td><td>One codebase for both iOS and Android</td></tr>
-</table>
+</table></div>
 <div class="tip"><strong>Tip:</strong> if you can't decide, start with Flutter — you'll get an app for both platforms from a single language right away.</div>
 
 <h3>2. Language basics and declarative UI</h3>
@@ -99,16 +108,16 @@
 <h3>3. Working with networking and data storage</h3>
 <p>Almost every real app fetches data from the internet and saves something locally — that's the next layer of skills after your first static screens.</p>
 
-<h2>How much time it takes</h2>
-<table>
+<h2 id="s3">How much time it takes</h2>
+<div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Stage</th><th>Time</th><th>Result</th></tr>
   <tr><td>Language basics + first screen</td><td>1-2 months</td><td>Build a simple single-screen app</td></tr>
   <tr><td>Multiple screens and navigation</td><td>2-3 months</td><td>An app with screen transitions and data input</td></tr>
   <tr><td>Networking and a local database</td><td>2-3 months</td><td>An app that actually saves and loads data</td></tr>
   <tr><td>Junior level</td><td>8-14 months total</td><td>Ready for an internship or first job</td></tr>
-</table>
+</table></div>
 
-<h2>Where to start right now</h2>
+<h2 id="s4">Where to start right now</h2>
 <div class="roadmap">
   <div class="step"><strong>Take Google's free course</strong> — <a href="https://developer.android.com/courses/android-basics-compose/course" target="_blank">Android Basics with Compose</a> — an official course on Kotlin and Jetpack Compose from scratch.</div>
   <div class="step"><strong>Or start with iOS</strong> — <a href="https://developer.apple.com/tutorials/swiftui" target="_blank">Apple: Introducing SwiftUI</a> — official free tutorials from Apple (requires a Mac).</div>
@@ -116,7 +125,7 @@
   <div class="step"><strong>See the full Android roadmap</strong> — <a href="https://roadmap.sh/android" target="_blank">roadmap.sh/android</a> — what to learn next, and in what order.</div>
 </div>
 
-<h2>Free resources</h2>
+<h2 id="s5">Free resources</h2>
 <ul>
   <li><a href="https://roadmap.sh/android" target="_blank">roadmap.sh/android</a> — a full skills roadmap for Android developers</li>
   <li><a href="https://developer.android.com/courses/android-basics-compose/course" target="_blank">Android Basics with Compose</a> — an official free course from Google</li>
@@ -128,7 +137,7 @@
   <strong>Don't try to learn Swift, Kotlin, and Flutter at the same time.</strong> Pick one direction — native Android, native iOS, or cross-platform Flutter — and finish your first app with it.
 </div>
 
-<h2>How much they earn</h2>
+<h2 id="s6">How much they earn</h2>
 <p>Mobile developers are in steady demand — almost every company with an app has a dedicated team for iOS and/or Android:</p>
 <ul>
   <li><strong>Junior</strong> — entry level, usually needs solid basics in one platform plus a couple of personal projects.</li>
@@ -137,7 +146,7 @@
 </ul>
 <p>Cross-platform developers (Flutter, React Native) are especially valued at smaller teams that can't afford separate iOS and Android specialists.</p>
 
-<h2>Mobile development is for you if...</h2>
+<h2 id="s7">Mobile development is for you if...</h2>
 <ul>
   <li>You use your phone constantly and notice how apps could be more convenient</li>
   <li>You enjoy building interfaces that look polished and respond instantly to a tap</li>
@@ -151,7 +160,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the free quiz →</a>
 </div>
 
-<h2>Frequently Asked Questions</h2>
+<h2 id="s8">Frequently Asked Questions</h2>
 <h3>Which platform should I choose first — iOS or Android?</h3>
 <p>Android is often easier to start with: free tools, no Mac required, and Kotlin is fairly approachable. iOS requires a Mac and a paid developer account to publish ($99/year), but Apple has excellent free learning materials. If you can't decide, start with Flutter — it covers both platforms at once.</p>
 
@@ -164,7 +173,7 @@
 <h3>Can I start at 13-14 years old?</h3>
 <p>Yes. You can start with Android or Flutter development without any special equipment — the official free courses from Google and Flutter are designed to work for complete beginners too.</p>
 
-<h2>All articles</h2>
+<h2 id="all-articles">All articles</h2>
 <div class="all-articles-acc">
 <details>
 <summary>🧭 Choosing a career</summary>
@@ -282,6 +291,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Contents"><div class="toc-t">Contents</div><a href="#s1">What a mobile developer does</a><a href="#s2">What you need to learn</a><a href="#s3">How much time it takes</a><a href="#s4">Where to start right now</a><a href="#s5">Free resources</a><a href="#s6">How much they earn</a><a href="#s7">Mobile development is for you if...</a><a href="#s8">Frequently Asked Questions</a></nav><div class="side-cta"><b>Not sure which career fits you?</b><span>The free test shows your direction in 10 minutes.</span><a href="../en/">Take the test →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/en/">Career quiz</a> · <a href="../glossary-static.html">Glossary</a> · <a href="mobile-developer-ru.html">Русский</a></p>
 </footer>

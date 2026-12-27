@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../en/"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>career orientation test</small></span></a>
+  <nav class="site-nav" aria-label="Site menu"><a href="../how-to-use-en.html">How the test works</a><a href="../how-to-choose-en.html">How to choose a career</a><a href="#all-articles" class="on">Articles</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/en/" hreflang="ru" title="RU"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>EN</span></a>
+  <a class="hdr-cta" href="../en/">Take the test</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/en/">← Free career aptitude test</a>
+<nav class="crumbs" aria-label="Breadcrumbs"><a href="../en/">Home</a><span aria-hidden="true">›</span><a href="#all-articles">Articles</a><span aria-hidden="true">›</span><span>How to become a backend developer</span></nav>
 
 <h1>How to become a backend developer: a guide for teenagers</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-07-19">Updated: July 19, 2026</time></p>
+<p class="meta"><time datetime="2026-07-19">Updated: July 19, 2026</time><span aria-hidden="true">·</span>8 min read</p>
 <p class="subtitle">Backend is the invisible part of every website and app. This is where everything important happens: storing data, authentication, business logic. If you like thinking more than designing — keep reading.</p>
 <div class="tldr"><strong>In short:</strong> A backend developer builds an application's "brain" — data storage, authentication, and server-side logic the user never sees directly. Most people start with one language (Python, JavaScript/Node.js, Java, or Go), and reaching a Junior level takes 8-14 months.</div>
 
@@ -71,7 +80,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the test →</a>
 </div>
 
-<h2>Backend vs frontend — what's the difference?</h2>
+<h2 id="s1">Backend vs frontend — what's the difference?</h2>
 <p>Think of an app like a restaurant:</p>
 <ul>
   <li><strong>Frontend</strong> — the dining room, tables, menus, waiters. Everything the customer sees.</li>
@@ -80,17 +89,17 @@
 </ul>
 <p>A backend developer builds and maintains that kitchen. Their code runs on servers — computers that never turn off and handle thousands of requests per second.</p>
 
-<h2>What you need to learn</h2>
+<h2 id="s2">What you need to learn</h2>
 
 <h3>1. A programming language</h3>
 <p>Backend can be written in several languages. Here are the most popular ones for beginners:</p>
-<table>
+<div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Language</th><th>Beginner-friendly?</th><th>Used by</th></tr>
   <tr><td><strong>Python</strong></td><td>Simplest syntax, huge community</td><td>Instagram, YouTube, Dropbox</td></tr>
   <tr><td><strong>JavaScript (Node.js)</strong></td><td>One language for frontend + backend</td><td>Netflix, LinkedIn, PayPal</td></tr>
   <tr><td><strong>Java</strong></td><td>Reliable, lots of jobs</td><td>banks, large enterprises</td></tr>
   <tr><td><strong>Go</strong></td><td>Fast, modern</td><td>Google, Uber, Twitch</td></tr>
-</table>
+</table></div>
 <div class="tip"><strong>Recommendation:</strong> start with Python. The most readable syntax, easiest to find learning materials, and huge community support.</div>
 
 <h3>2. Databases</h3>
@@ -103,17 +112,17 @@
 <h3>4. Server basics</h3>
 <p>You need to understand how to run code on a server, what HTTP is, how the internet works. This comes naturally with practice — you don't need to study it separately upfront.</p>
 
-<h2>How long does it take?</h2>
-<table>
+<h2 id="s3">How long does it take?</h2>
+<div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Stage</th><th>Time</th><th>Result</th></tr>
   <tr><td>Python basics</td><td>1–2 months</td><td>Read code, write simple scripts</td></tr>
   <tr><td>Databases + SQL</td><td>1 month</td><td>Store and query data</td></tr>
   <tr><td>First API project</td><td>1–2 months</td><td>A working app with a database</td></tr>
   <tr><td>Junior level</td><td>8–14 months total</td><td>Ready for a first job</td></tr>
-</table>
+</table></div>
 <p>Backend is slightly harder to start than frontend — it requires more abstract thinking. But if you enjoy logic and puzzles, that difficulty becomes interesting rather than frustrating.</p>
 
-<h2>What to do right now</h2>
+<h2 id="s4">What to do right now</h2>
 <div class="roadmap">
   <div class="step"><strong>Install Python</strong> — <a href="https://python.org" target="_blank">python.org</a>, free, 5 minutes. Open your terminal and type <code>print("Hello, world!")</code>. That's your first program.</div>
   <div class="step"><strong>Take an interactive course</strong> — <a href="https://www.freecodecamp.org" target="_blank">freeCodeCamp</a> has a full Python curriculum, free. Or <a href="https://cs50.harvard.edu/python/" target="_blank">CS50P from Harvard</a> — also completely free.</div>
@@ -122,7 +131,7 @@
   <div class="step"><strong>Build your first API</strong> — use Flask or FastAPI in Python. A simple server that responds to requests. Put it on GitHub.</div>
 </div>
 
-<h2>Free resources</h2>
+<h2 id="s5">Free resources</h2>
 <ul>
   <li><a href="https://cs50.harvard.edu/python/" target="_blank">CS50P — Harvard's Python course</a> — one of the best free courses available</li>
   <li><a href="https://pythontutor.com" target="_blank">Python Tutor</a> — visualises what your code does step by step</li>
@@ -135,7 +144,7 @@
   <strong>Don't try to learn everything at once.</strong> Backend is a broad field — databases, servers, security, cloud — that's years of work. Start with one language and one project. Depth comes with experience.
 </div>
 
-<h2>How much do backend developers earn?</h2>
+<h2 id="s6">How much do backend developers earn?</h2>
 <p>Backend development is traditionally paid higher than frontend — because of greater complexity and responsibility. The growth path is the same:</p>
 <ul>
   <li><strong>Junior</strong> — first income often comes during learning, through freelance or internships.</li>
@@ -144,7 +153,7 @@
 </ul>
 <p>Backend developers work remotely with ease — server-side code isn't tied to any office or location.</p>
 
-<h2>Backend is probably right for you if...</h2>
+<h2 id="s7">Backend is probably right for you if...</h2>
 <ul>
   <li>You enjoy solving problems that have multiple valid solutions</li>
   <li>You don't mind when the result of your work isn't visually obvious</li>
@@ -158,7 +167,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the free test →</a>
 </div>
 
-<h2>Frequently asked questions</h2>
+<h2 id="s8">Frequently asked questions</h2>
 <h3>Do you need maths for backend?</h3>
 <p>Basic logic and algorithmic thinking — yes. Advanced maths — no, unless you're going into machine learning or game dev. Most backend work is data handling and logic, not equations.</p>
 
@@ -171,7 +180,7 @@
 <h3>What's the difference between backend and DevOps?</h3>
 <p>Backend writes the application code. DevOps configures the servers, deployment and infrastructure where that code runs. At the start these are different jobs, though the lines blur at senior levels.</p>
 
-<h2>All articles</h2>
+<h2 id="all-articles">All articles</h2>
 <div class="all-articles-acc">
 <details>
 <summary>🧭 Choosing a career</summary>
@@ -289,6 +298,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Contents"><div class="toc-t">Contents</div><a href="#s1">Backend vs frontend — what's the difference?</a><a href="#s2">What you need to learn</a><a href="#s3">How long does it take?</a><a href="#s4">What to do right now</a><a href="#s5">Free resources</a><a href="#s6">How much do backend developers earn?</a><a href="#s7">Backend is probably right for you if...</a><a href="#s8">Frequently asked questions</a></nav><div class="side-cta"><b>Not sure which career fits you?</b><span>The free test shows your direction in 10 minutes.</span><a href="../en/">Take the test →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/en/">Career test</a> · <a href="../glossary-static-en.html">Glossary</a> · <a href="backend-developer-ru.html">Русский</a></p>
 </footer>

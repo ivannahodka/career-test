@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>тест профориентации</small></span></a>
+  <nav class="site-nav" aria-label="Меню сайта"><a href="../how-to-use.html">Как работает тест</a><a href="../how-to-choose-ru.html">Как выбрать профессию</a><a href="#all-articles" class="on">Статьи</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/" hreflang="en" title="EN"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>RU</span></a>
+  <a class="hdr-cta" href="../">Пройти тест</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/">← Бесплатный тест на профессию</a>
+<nav class="crumbs" aria-label="Навигация"><a href="../">Главная</a><span aria-hidden="true">›</span><a href="#all-articles">Статьи</a><span aria-hidden="true">›</span><span>Как стать врачом</span></nav>
 
 <h1>Как стать врачом: путь от школы до первой работы</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-11-17">Обновлено: 17 ноября 2026</time></p>
+<p class="meta"><time datetime="2026-11-17">Обновлено: 17 ноября 2026</time><span aria-hidden="true">·</span>8 мин чтения</p>
 <p class="subtitle">Врач — одна из самых уважаемых и самых сложных профессий: учиться долго, ответственность огромная, но и ощущение пользы ни с чем не сравнить. Разберём, чем отличаются врачебные специальности, сколько лет нужно учиться, какие предметы сдавать и как понять ещё в школе, подходит ли тебе медицина.</p>
 <div class="tldr"><strong>Коротко:</strong> чтобы стать врачом, нужно окончить медицинский университет (обычно 6 лет), а затем пройти дополнительную подготовку по выбранной специальности. Для поступления главные предметы — химия и биология. Без высшего медицинского образования врачом работать нельзя, но в медицину можно прийти через колледж — медсестрой или фельдшером.</div>
 
@@ -70,7 +79,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти тест →</a>
 </div>
 
-<h2>Какими бывают врачи</h2>
+<h2 id="s1">Какими бывают врачи</h2>
 <p>«Врач» — это десятки разных профессий. Работа хирурга и работа психиатра похожи гораздо меньше, чем кажется:</p>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Направление</th><th>Чем занимается</th><th>Кому подходит</th></tr>
@@ -84,7 +93,7 @@
 <p><strong>Подробнее о специальностях:</strong> <a href="dentist-ru.html">как стать стоматологом</a>, <a href="surgeon-ru.html">как стать хирургом</a>, <a href="psychiatrist-ru.html">как стать психиатром</a>.</p>
 <p>Если тебе интереснее помогать людям разговором, а не лекарствами, посмотри на <a href="psychologist-ru.html">профессию психолога</a> — там другое образование и другая работа.</p>
 
-<h2>Как стать врачом: путь по шагам</h2>
+<h2 id="s2">Как стать врачом: путь по шагам</h2>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Этап</th><th>Сколько длится</th><th>Что происходит</th></tr>
   <tr><td>Школа: химия и биология</td><td>8–11 класс</td><td>Готовишься к экзаменам по профильным предметам</td></tr>
@@ -98,10 +107,10 @@
   <strong>Есть путь короче — медицинский колледж.</strong> После 9 или 11 класса можно стать медсестрой, фельдшером или лаборантом. Это хорошая возможность проверить себя в медицине, начать работать раньше, а потом, если захочется, поступить в медуниверситет.
 </div>
 
-<h2>Какие предметы сдавать</h2>
+<h2 id="s3">Какие предметы сдавать</h2>
 <p>Почти везде для поступления в медицинский вуз нужны <strong>химия и биология</strong> плюс родной язык. Конкурс на медицинские специальности обычно высокий, поэтому к экзаменам по химии и биологии стоит готовиться заранее, ещё с 9–10 класса. Точный список экзаменов и проходные баллы смотри на сайте конкретного университета.</p>
 
-<h2>Что нужно, кроме знаний</h2>
+<h2 id="s4">Что нужно, кроме знаний</h2>
 <ul>
   <li><strong>Выносливость.</strong> Долгая учёба, дежурства, ночные смены, много часов на ногах.</li>
   <li><strong>Стрессоустойчивость.</strong> Врачи принимают решения, от которых зависит здоровье и жизнь людей, и сталкиваются с тяжёлыми ситуациями.</li>
@@ -110,7 +119,7 @@
   <li><strong>Готовность учиться всю жизнь.</strong> Медицина развивается очень быстро.</li>
 </ul>
 
-<h2>С чего начать прямо сейчас</h2>
+<h2 id="s5">С чего начать прямо сейчас</h2>
 <div class="roadmap">
   <div class="step"><strong>Подтяни химию и биологию.</strong> Это основа и для экзаменов, и для учёбы в университете. Олимпиады и профильный класс тоже помогут.</div>
   <div class="step"><strong>Почитай учебник анатомии.</strong> <a href="https://openstax.org/details/books/anatomy-and-physiology-2e" target="_blank">OpenStax: Anatomy and Physiology 2e</a> — бесплатный университетский учебник по анатомии и физиологии (на английском).</div>
@@ -119,14 +128,14 @@
   <div class="step"><strong>Посмотри на работу изнутри.</strong> Волонтёрство в больнице или доме престарелых, разговор со знакомым врачом, день открытых дверей в медуниверситете.</div>
 </div>
 
-<h2>Бесплатные ресурсы</h2>
+<h2 id="s6">Бесплатные ресурсы</h2>
 <ul>
   <li><a href="https://openstax.org/details/books/anatomy-and-physiology-2e" target="_blank">OpenStax: Anatomy and Physiology 2e</a> — бесплатный учебник по анатомии и физиологии</li>
   <li><a href="https://www.khanacademy.org/science/health-and-medicine" target="_blank">Khan Academy: Health and Medicine</a> — бесплатные видеоуроки о здоровье и медицине</li>
   <li><a href="https://openstax.org/details/books/biology-2e" target="_blank">OpenStax: Biology 2e</a> — бесплатный учебник биологии, хорошая база перед медициной</li>
 </ul>
 
-<h2>Сколько зарабатывают врачи</h2>
+<h2 id="s7">Сколько зарабатывают врачи</h2>
 <p>Доход врача сильно зависит от страны, специальности, опыта и места работы:</p>
 <ul>
   <li><strong>В начале карьеры</strong>, во время интернатуры или ординатуры, зарплата обычно скромная.</li>
@@ -135,7 +144,7 @@
 </ul>
 <p>Реальные цифры для своего города смотри в вакансиях на сайтах по поиску работы.</p>
 
-<h2>Медицина подходит тебе, если...</h2>
+<h2 id="s8">Медицина подходит тебе, если...</h2>
 <ul>
   <li>Тебе интересно, как устроен организм человека и почему он болеет</li>
   <li>Химия и биология даются тебе нормально или даже нравятся</li>
@@ -150,7 +159,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти бесплатный тест →</a>
 </div>
 
-<h2>Частые вопросы</h2>
+<h2 id="s9">Частые вопросы</h2>
 <h3>Сколько лет учиться на врача?</h3>
 <p>Обычно 6 лет в медицинском университете (на стоматолога — 5) и ещё от 1 до 5 лет подготовки по специальности в интернатуре или ординатуре. В итоге путь от поступления до самостоятельной работы узким специалистом занимает около 8–11 лет.</p>
 
@@ -163,7 +172,7 @@
 <h3>Заменит ли врачей искусственный интеллект?</h3>
 <p>ИИ уже помогает анализировать снимки и подсказывает возможные диагнозы, но решение и ответственность остаются за врачом, как и общение с пациентом. Медицина — одна из сфер, где в ближайшие годы ожидается рост числа рабочих мест. Подробнее — в статье <a href="future-careers-ru.html">профессии будущего и ИИ</a>.</p>
 
-<h2>Все статьи</h2>
+<h2 id="all-articles">Все статьи</h2>
 <div class="all-articles-acc">
 <details>
 <summary>🧭 Выбор профессии</summary>
@@ -283,6 +292,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Содержание"><div class="toc-t">Содержание</div><a href="#s1">Какими бывают врачи</a><a href="#s2">Как стать врачом: путь по шагам</a><a href="#s3">Какие предметы сдавать</a><a href="#s4">Что нужно, кроме знаний</a><a href="#s5">С чего начать прямо сейчас</a><a href="#s6">Бесплатные ресурсы</a><a href="#s7">Сколько зарабатывают врачи</a><a href="#s8">Медицина подходит тебе, если...</a></nav><div class="side-cta"><b>Не знаешь, какая профессия тебе подходит?</b><span>Бесплатный тест покажет твоё направление за 10 минут.</span><a href="../">Пройти тест →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/">Тест на профессию</a> · <a href="../glossary-static.html">Глоссарий</a> · <a href="doctor-en.html">English</a></p>
 </footer>

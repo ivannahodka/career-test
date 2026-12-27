@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../en/"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>career orientation test</small></span></a>
+  <nav class="site-nav" aria-label="Site menu"><a href="../how-to-use-en.html">How the test works</a><a href="../how-to-choose-en.html">How to choose a career</a><a href="#all-articles" class="on">Articles</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/en/" hreflang="ru" title="RU"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>EN</span></a>
+  <a class="hdr-cta" href="../en/">Take the test</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/en/">← Free Career Test</a>
+<nav class="crumbs" aria-label="Breadcrumbs"><a href="../en/">Home</a><span aria-hidden="true">›</span><a href="#all-articles">Articles</a><span aria-hidden="true">›</span><span>How to Become a Sales Manager</span></nav>
 
 <h1>How to Become a Sales Manager: A Guide for Teens</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-09-24">Updated: September 24, 2026</time></p>
+<p class="meta"><time datetime="2026-09-24">Updated: September 24, 2026</time><span aria-hidden="true">·</span>8 min read</p>
 <p class="subtitle">A sales manager helps a customer see how a company's product solves their specific problem, and carries that understanding through to an actual deal. It's one of the few careers where results are immediately measurable in money, and you can start practicing right now — no degree or specialized education required.</p>
 <div class="tldr"><strong>TL;DR:</strong> Sales managers build client relationships and close deals. You start with basic communication and objection-handling skills — CRM systems, pipeline management, and key account work come next.</div>
 
@@ -70,7 +79,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the test →</a>
 </div>
 
-<h2>What a sales manager actually does</h2>
+<h2 id="s1">What a sales manager actually does</h2>
 <p>Sales work revolves around constant communication with people and the ability to carry a conversation through to a result:</p>
 <ul>
   <li><strong>Finds clients</strong> — sources potential buyers through cold calls, social media, referrals, or inbound leads.</li>
@@ -80,7 +89,7 @@
 </ul>
 <p>A good salesperson doesn't "push" a sale — they honestly help the client decide whether the product is right for them. In the long run, that approach brings more repeat business and referrals.</p>
 
-<h2>What to learn</h2>
+<h2 id="s2">What to learn</h2>
 
 <h3>1. Negotiation and objection-handling basics</h3>
 <p>How to listen to a client, ask open-ended questions, uncover their real need, and stay calm in the face of rejection — this is the foundation without which no serious deal can be closed.</p>
@@ -91,16 +100,16 @@
 <h3>3. Understanding the product and the client</h3>
 <p>A salesperson needs to know the company's product better than most other employees — otherwise it's impossible to explain how it helps this specific client, rather than some abstract "average buyer."</p>
 
-<h2>How much time it takes</h2>
-<table>
+<h2 id="s3">How much time it takes</h2>
+<div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Stage</th><th>Time</th><th>Outcome</th></tr>
   <tr><td>Negotiation basics</td><td>1–2 months</td><td>Understand basic techniques for talking with clients and handling objections</td></tr>
   <tr><td>Practice on real calls</td><td>2–3 months</td><td>Feel more confident in live conversations with clients</td></tr>
   <tr><td>Learning a CRM</td><td>2–3 weeks</td><td>Can manage a sales pipeline without losing clients</td></tr>
   <tr><td>First junior sales role</td><td>3–6 months</td><td>Ready to work with real clients and close first deals</td></tr>
-</table>
+</table></div>
 
-<h2>Where to start right now</h2>
+<h2 id="s4">Where to start right now</h2>
 <div class="roadmap">
   <div class="step"><strong>Read a sales classic</strong> — Neil Rackham's "SPIN Selling" explains how to ask questions that naturally lead a client toward the decision to buy.</div>
   <div class="step"><strong>Learn a free CRM</strong> — create an account with <a href="https://www.hubspot.com/products/crm" target="_blank">HubSpot CRM</a> (free tier) and practice managing an imaginary sales pipeline.</div>
@@ -108,7 +117,7 @@
   <div class="step"><strong>Practice a live call</strong> — ask a friend to play a "client with objections" and try to carry the conversation through to a mock "deal," then review what worked.</div>
 </div>
 
-<h2>Free resources</h2>
+<h2 id="s5">Free resources</h2>
 <ul>
   <li><a href="https://blog.hubspot.com/sales" target="_blank">HubSpot Sales Blog</a> — free articles on sales techniques, negotiation, and working with a CRM</li>
   <li><a href="https://www.coursera.org/learn/sales-training" target="_blank">Coursera: Sales Training</a> — a course on sales fundamentals, free in audit mode</li>
@@ -119,7 +128,7 @@
   <strong>Start small.</strong> Try selling something real — your own services, things you no longer need, tickets to a school event. Even that small amount of experience teaches you to explain value and negotiate — exactly what a salesperson does every day.
 </div>
 
-<h2>How much sales managers earn</h2>
+<h2 id="s6">How much sales managers earn</h2>
 <p>Sales salaries are usually a base pay plus a commission on deals, so income depends a lot on results:</p>
 <ul>
   <li><strong>Junior sales manager</strong> — <strong>$600 to $1,200/month</strong> (base + small commission): first calls and deals under a mentor's guidance.</li>
@@ -128,7 +137,7 @@
 </ul>
 <p>Because of the commission structure, the income ceiling in this career is often higher than in other business roles at the same level — but it's also less stable, since income depends directly on the number of deals closed.</p>
 
-<h2>Sales might be for you if...</h2>
+<h2 id="s7">Sales might be for you if...</h2>
 <ul>
   <li>You're comfortable talking to strangers and pitching them something</li>
   <li>You're not afraid of rejection and can try again after hearing "no"</li>
@@ -142,7 +151,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the free test →</a>
 </div>
 
-<h2>Frequently asked questions</h2>
+<h2 id="s8">Frequently asked questions</h2>
 <h3>How is a sales manager different from a marketer?</h3>
 <p>A marketer draws attention to a product and generates interest among a large audience. A sales manager works with one specific person or company at a time — taking an already interested lead through to a closed deal, answering questions, and handling the close.</p>
 
@@ -155,7 +164,7 @@
 <h3>Can you start without a college degree?</h3>
 <p>Yes, sales is one of the few careers where a degree barely matters — real results and the ability to close deals count for much more. Many successful sales managers started without a relevant degree, learning entirely on the job.</p>
 
-<h2>All articles</h2>
+<h2 id="all-articles">All articles</h2>
 <div class="all-articles-acc">
 <details>
 <summary>🧭 Choosing a career</summary>
@@ -273,6 +282,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Contents"><div class="toc-t">Contents</div><a href="#s1">What a sales manager actually does</a><a href="#s2">What to learn</a><a href="#s3">How much time it takes</a><a href="#s4">Where to start right now</a><a href="#s5">Free resources</a><a href="#s6">How much sales managers earn</a><a href="#s7">Sales might be for you if...</a><a href="#s8">Frequently asked questions</a></nav><div class="side-cta"><b>Not sure which career fits you?</b><span>The free test shows your direction in 10 minutes.</span><a href="../en/">Take the test →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/en/">Career Test</a> · <a href="../glossary-static-en.html">Glossary</a> · <a href="sales-ru.html">Русский</a></p>
 </footer>

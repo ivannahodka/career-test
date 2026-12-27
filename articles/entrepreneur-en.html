@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../en/"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>career orientation test</small></span></a>
+  <nav class="site-nav" aria-label="Site menu"><a href="../how-to-use-en.html">How the test works</a><a href="../how-to-choose-en.html">How to choose a career</a><a href="#all-articles" class="on">Articles</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/en/" hreflang="ru" title="RU"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>EN</span></a>
+  <a class="hdr-cta" href="../en/">Take the test</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/en/">← Free Career Test</a>
+<nav class="crumbs" aria-label="Breadcrumbs"><a href="../en/">Home</a><span aria-hidden="true">›</span><a href="#all-articles">Articles</a><span aria-hidden="true">›</span><span>How to Become an Entrepreneur</span></nav>
 
 <h1>How to Become an Entrepreneur: A Guide for Teens</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-09-10">Updated: September 10, 2026</time></p>
+<p class="meta"><time datetime="2026-09-10">Updated: September 10, 2026</time><span aria-hidden="true">·</span>9 min read</p>
 <p class="subtitle">An entrepreneur is someone who sees a problem that others just complain about, and decides to solve it by building their own product or company from scratch. It's the only career on this list where you don't need to wait for a diploma, an internship, or anyone's permission — you can start testing ideas today, for free.</p>
 <div class="tldr"><strong>TL;DR:</strong> Entrepreneurs create new products and companies, take on risk, and own the results themselves. You don't start with money — you start with a small project that solves a real problem; a first version can launch in a couple of weeks using free tools.</div>
 
@@ -70,7 +79,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the test →</a>
 </div>
 
-<h2>What an entrepreneur actually does</h2>
+<h2 id="s1">What an entrepreneur actually does</h2>
 <p>There's no fixed job description for an entrepreneur — the real work looks more like a constant cycle of testing ideas and making decisions:</p>
 <ul>
   <li><strong>Finds a problem</strong> — spots something that annoys or inconveniences people, and checks whether they'd actually pay for a solution.</li>
@@ -80,7 +89,7 @@
 </ul>
 <p>Over time, entrepreneurs learn to make decisions under uncertainty faster and with more confidence than most people — and that's a skill valued inside traditional careers too, in roles like product manager, team lead, or their own next, bigger startup.</p>
 
-<h2>What to learn</h2>
+<h2 id="s2">What to learn</h2>
 
 <h3>1. Finding and validating ideas</h3>
 <p>How to tell a real problem from an imagined one, how to cheaply and quickly check whether people actually want a product before spending months building it — this is the foundation, without which even a brilliant idea risks ending up unwanted.</p>
@@ -91,16 +100,16 @@
 <h3>3. Comfort with uncertainty</h3>
 <p>Most ideas won't work the first time — the ability to calmly figure out what went wrong and try again, instead of giving up after the first failure, is what separates people who reach a result from people who quit halfway.</p>
 
-<h2>How much time it takes</h2>
-<table>
+<h2 id="s3">How much time it takes</h2>
+<div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Stage</th><th>Time</th><th>Outcome</th></tr>
   <tr><td>First small project</td><td>2–4 weeks</td><td>Real experience: found a problem, built a simple solution, got feedback</td></tr>
   <tr><td>Startup School (Y Combinator)</td><td>7 weeks</td><td>Understand the whole startup journey — from idea to first revenue</td></tr>
   <tr><td>Several idea iterations</td><td>3–6 months</td><td>You develop a sense for which ideas are worth testing and which aren't</td></tr>
   <tr><td>First real attempt</td><td>6+ months</td><td>Ready to launch a project aimed at real customers, not just practice</td></tr>
-</table>
+</table></div>
 
-<h2>Where to start right now</h2>
+<h2 id="s4">Where to start right now</h2>
 <div class="roadmap">
   <div class="step"><strong>Start small, right around you</strong> — find a problem at your school, in your neighborhood, or among people you know, and try to solve it in 30 days using whatever's available.</div>
   <div class="step"><strong>Take Startup School</strong> — <a href="https://www.startupschool.org/" target="_blank">Y Combinator: Startup School</a> — a free course from one of the world's leading startup accelerators on how to build a company from scratch.</div>
@@ -108,7 +117,7 @@
   <div class="step"><strong>Build and test the simplest possible version of your idea</strong> — don't wait for a "perfect" product: show a rough first draft to real people and watch their reaction before investing more time.</div>
 </div>
 
-<h2>Free resources</h2>
+<h2 id="s5">Free resources</h2>
 <ul>
   <li><a href="https://www.startupschool.org/" target="_blank">Y Combinator: Startup School</a> — a free course on launching a startup from the people behind Airbnb, Stripe, and Reddit</li>
   <li><a href="https://paulgraham.com/articles.html" target="_blank">Paul Graham: Essays</a> — free essays on founder mindset and building companies</li>
@@ -119,7 +128,7 @@
   <strong>Don't wait for a "real" business to get started.</strong> A school project, a paid favor for classmates, or a small service for your neighbors isn't "toy" entrepreneurship — it's the exact same skill of finding and testing ideas, just at a smaller scale.
 </div>
 
-<h2>How much entrepreneurs earn</h2>
+<h2 id="s6">How much entrepreneurs earn</h2>
 <p>There's no fixed salary for an entrepreneur — income depends entirely on whether the business ends up working:</p>
 <ul>
   <li><strong>First projects</strong> — often make no money at all, or a symbolic amount: the goal at this stage is experience, not income.</li>
@@ -128,7 +137,7 @@
 </ul>
 <p>That's why entrepreneurship isn't about "stable income from day one" — it's about being willing to invest time in an idea with no guaranteed result, in exchange for a ceiling that's far higher than a regular job.</p>
 
-<h2>Entrepreneurship might be for you if...</h2>
+<h2 id="s7">Entrepreneurship might be for you if...</h2>
 <ul>
   <li>You more often think "what if we did this differently" instead of just putting up with inconveniences</li>
   <li>You'd rather be personally responsible for the outcome than execute someone else's tasks</li>
@@ -142,7 +151,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the free test →</a>
 </div>
 
-<h2>Frequently asked questions</h2>
+<h2 id="s8">Frequently asked questions</h2>
 <h3>How is an entrepreneur different from a Product Manager?</h3>
 <p>A Product Manager develops a product inside an already existing company — they have a team, a budget, and managers above them. An entrepreneur builds the company and the product from scratch alone, takes on all the risk, and is fully responsible for every decision, from the idea to the first dollar earned.</p>
 
@@ -155,7 +164,7 @@
 <h3>Can you start at 13–14 years old?</h3>
 <p>Yes, and it's a great age for first mini-projects: helping neighbors, a small service for classmates, selling something you made yourself. It trains exactly the same skills — finding a problem, testing an idea, and talking to your first "customers" — as a real startup does.</p>
 
-<h2>All articles</h2>
+<h2 id="all-articles">All articles</h2>
 <div class="all-articles-acc">
 <details>
 <summary>🧭 Choosing a career</summary>
@@ -273,6 +282,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Contents"><div class="toc-t">Contents</div><a href="#s1">What an entrepreneur actually does</a><a href="#s2">What to learn</a><a href="#s3">How much time it takes</a><a href="#s4">Where to start right now</a><a href="#s5">Free resources</a><a href="#s6">How much entrepreneurs earn</a><a href="#s7">Entrepreneurship might be for you if...</a><a href="#s8">Frequently asked questions</a></nav><div class="side-cta"><b>Not sure which career fits you?</b><span>The free test shows your direction in 10 minutes.</span><a href="../en/">Take the test →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/en/">Career Test</a> · <a href="../glossary-static-en.html">Glossary</a> · <a href="entrepreneur-ru.html">Русский</a></p>
 </footer>

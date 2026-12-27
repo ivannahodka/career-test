@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>тест профориентации</small></span></a>
+  <nav class="site-nav" aria-label="Меню сайта"><a href="../how-to-use.html">Как работает тест</a><a href="../how-to-choose-ru.html">Как выбрать профессию</a><a href="#all-articles" class="on">Статьи</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/" hreflang="en" title="EN"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>RU</span></a>
+  <a class="hdr-cta" href="../">Пройти тест</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/">← Бесплатный тест на профессию</a>
+<nav class="crumbs" aria-label="Навигация"><a href="../">Главная</a><span aria-hidden="true">›</span><a href="#all-articles">Статьи</a><span aria-hidden="true">›</span><span>Как стать разработчиком игр (Game Developer)</span></nav>
 
 <h1>Как стать разработчиком игр (Game Developer): гайд для подростков</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-08-02">Обновлено: 2 августа 2026</time></p>
+<p class="meta"><time datetime="2026-08-02">Обновлено: 2 августа 2026</time><span aria-hidden="true">·</span>7 мин чтения</p>
 <p class="subtitle">Разработчик игр придумывает и программирует то, во что потом играют миллионы людей. Если тебе нравится не только играть в игры, но и разбираться, как они устроены изнутри, — читай дальше.</p>
 <div class="tldr"><strong>Коротко:</strong> Game Developer придумывает и программирует игры — от механик до финального билда. Начинают обычно с одного движка (Unity, Godot или Unreal), и путь до Junior-уровня или первого соло-проекта занимает 8–14 месяцев.</div>
 
@@ -71,7 +80,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти тест →</a>
 </div>
 
-<h2>Чем занимается разработчик игр</h2>
+<h2 id="s1">Чем занимается разработчик игр</h2>
 <p>Если backend — это кухня ресторана, а фронтенд — зал, то разработчик игр — это тот, кто проектирует целый аттракцион в парке развлечений:</p>
 <ul>
   <li><strong>Программирует механики</strong> — как персонаж прыгает, как работает бой, как считаются очки.</li>
@@ -81,16 +90,16 @@
 </ul>
 <p>Разработчик игр редко просто пишет код по готовому техническому заданию — часто приходится самому придумывать, как механика должна ощущаться на практике, и много раз её переделывать.</p>
 
-<h2>Что нужно выучить</h2>
+<h2 id="s2">Что нужно выучить</h2>
 
 <h3>1. Выбор игрового движка</h3>
 <p>Почти вся современная разработка игр строится вокруг готового движка — программы, которая берёт на себя графику, физику и звук, оставляя тебе игровую логику.</p>
-<table>
+<div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Движок</th><th>Язык</th><th>Для чего подходит</th></tr>
   <tr><td><strong>Unity</strong></td><td>C#</td><td>2D и 3D игры, мобильные игры, самый популярный выбор для старта</td></tr>
   <tr><td><strong>Godot</strong></td><td>GDScript / C#</td><td>Полностью бесплатный и открытый, лёгкий для новичков</td></tr>
   <tr><td><strong>Unreal Engine</strong></td><td>C++ / Blueprints</td><td>Реалистичная 3D-графика, более высокий порог входа</td></tr>
-</table>
+</table></div>
 <div class="tip"><strong>Рекомендация:</strong> выбери один движок — Unity или Godot — и не распыляйся на несколько сразу. Основы программирования и игровой логики легко переносятся между движками, когда понадобится.</div>
 
 <h3>2. Основы программирования и игровой логики</h3>
@@ -99,17 +108,17 @@
 <h3>3. Небольшие законченные проекты</h3>
 <p>Лучший способ учиться — повторять классику: клон Pong, Flappy Bird, Breakout. Это даёт быстрый результат и учит доводить проект до конца, что в геймдеве не менее важно, чем знание кода.</p>
 
-<h2>Сколько времени нужно</h2>
-<table>
+<h2 id="s3">Сколько времени нужно</h2>
+<div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Этап</th><th>Время</th><th>Результат</th></tr>
   <tr><td>Основы движка и первая простая игра</td><td>1–2 месяца</td><td>Собираешь клон Pong или Flappy Bird</td></tr>
   <tr><td>Игровая логика посложнее</td><td>2–4 месяца</td><td>Делаешь платформер или простую 2D-игру с несколькими уровнями</td></tr>
   <tr><td>Публикация первой игры</td><td>1–2 месяца</td><td>Выкладываешь готовый проект на itch.io и получаешь первый отклик игроков</td></tr>
   <tr><td>Junior-уровень</td><td>8–14 месяцев суммарно</td><td>Готов к стажировке в игровой студии или соло-проектам</td></tr>
-</table>
+</table></div>
 <p>Разработка игр — одна из немногих областей IT, где готовый проект (пусть и маленький) можно показать буквально с первых месяцев обучения.</p>
 
-<h2>С чего начать прямо сейчас</h2>
+<h2 id="s4">С чего начать прямо сейчас</h2>
 <div class="roadmap">
   <div class="step"><strong>Пройди вводные уроки Unity</strong> — <a href="https://learn.unity.com/" target="_blank">Unity Learn</a> — бесплатные курсы и обучающие "пути" (pathways) от создателей движка.</div>
   <div class="step"><strong>Или начни с Godot</strong> — <a href="https://docs.godotengine.org/en/stable/getting_started/step_by_step/index.html" target="_blank">Godot: Step by step</a> — бесплатный и открытый движок с пошаговым официальным гайдом.</div>
@@ -118,7 +127,7 @@
   <div class="step"><strong>Посмотри полную карту</strong> — <a href="https://roadmap.sh/game-developer" target="_blank">roadmap.sh/game-developer</a> — что учить дальше и в каком порядке.</div>
 </div>
 
-<h2>Бесплатные ресурсы</h2>
+<h2 id="s5">Бесплатные ресурсы</h2>
 <ul>
   <li><a href="https://roadmap.sh/game-developer" target="_blank">roadmap.sh/game-developer</a> — полная карта навыков разработчика игр</li>
   <li><a href="https://learn.unity.com/" target="_blank">Unity Learn</a> — бесплатные курсы и обучающие пути по Unity</li>
@@ -131,7 +140,7 @@
   <strong>Не пытайся учить Unity, Godot и Unreal одновременно.</strong> Выбери один движок, доведи на нём хотя бы одну игру до конца — и только потом, если понадобится, пробуй другой.
 </div>
 
-<h2>Сколько зарабатывают</h2>
+<h2 id="s6">Сколько зарабатывают</h2>
 <p>Игровая индустрия сильно отличается от обычной разработки ПО — тут больше конкуренции за вакансии, потому что много людей мечтают делать игры:</p>
 <ul>
   <li><strong>Junior</strong> — начальный уровень в студии, часто ниже, чем в обычной enterprise-разработке, зато с игровым портфолио проще пройти собеседование.</li>
@@ -140,7 +149,7 @@
 </ul>
 <p>Отдельный путь — инди-разработка: доход менее предсказуем, но при удачном проекте можно зарабатывать больше, чем в найме.</p>
 
-<h2>Game Developer подходит тебе, если...</h2>
+<h2 id="s7">Game Developer подходит тебе, если...</h2>
 <ul>
   <li>Тебе одинаково интересны и код, и творческая часть — левел-дизайн, механики, "ощущение" игры</li>
   <li>Ты готов много раз переделывать одно и то же, пока не станет действительно весело</li>
@@ -154,7 +163,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти бесплатный тест →</a>
 </div>
 
-<h2>Частые вопросы</h2>
+<h2 id="s8">Частые вопросы</h2>
 <h3>Какой движок выбрать первым — Unity или Unreal?</h3>
 <p>Для старта проще Unity (язык C#, много бесплатных уроков, подходит и для 2D, и для мобильных игр) или Godot (полностью бесплатный и открытый, лёгкий для новичков). Unreal мощнее для реалистичной 3D-графики, но порог входа выше — обычно к нему переходят после первого опыта.</p>
 
@@ -167,7 +176,7 @@
 <h3>Можно ли начать в 13–14 лет?</h3>
 <p>Да, и это одно из самых естественных направлений для старта в этом возрасте — многие разработчики игр начинали именно с простых уроков в Unity или Godot, а до этого пробовали Scratch.</p>
 
-<h2>Все статьи</h2>
+<h2 id="all-articles">Все статьи</h2>
 <div class="all-articles-acc">
 <details>
 <summary>🧭 Выбор профессии</summary>
@@ -286,6 +295,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Содержание"><div class="toc-t">Содержание</div><a href="#s1">Чем занимается разработчик игр</a><a href="#s2">Что нужно выучить</a><a href="#s3">Сколько времени нужно</a><a href="#s4">С чего начать прямо сейчас</a><a href="#s5">Бесплатные ресурсы</a><a href="#s6">Сколько зарабатывают</a><a href="#s7">Game Developer подходит тебе, если...</a></nav><div class="side-cta"><b>Не знаешь, какая профессия тебе подходит?</b><span>Бесплатный тест покажет твоё направление за 10 минут.</span><a href="../">Пройти тест →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/">Тест на профессию</a> · <a href="../glossary-static.html">Глоссарий</a> · <a href="game-developer-en.html">English</a></p>
 </footer>

@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../en/"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>career orientation test</small></span></a>
+  <nav class="site-nav" aria-label="Site menu"><a href="../how-to-use-en.html">How the test works</a><a href="../how-to-choose-en.html">How to choose a career</a><a href="#all-articles" class="on">Articles</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/en/" hreflang="ru" title="RU"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>EN</span></a>
+  <a class="hdr-cta" href="../en/">Take the test</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/en/">← Free career test</a>
+<nav class="crumbs" aria-label="Breadcrumbs"><a href="../en/">Home</a><span aria-hidden="true">›</span><a href="#all-articles">Articles</a><span aria-hidden="true">›</span><span>What Career to Choose After School</span></nav>
 
 <h1>What Career to Choose After School: A Guide for Ages 16 and 18</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-09-29">Updated: September 29, 2026</time></p>
+<p class="meta"><time datetime="2026-09-29">Updated: September 29, 2026</time><span aria-hidden="true">·</span>10 min read</p>
 <p class="subtitle">Deciding what to do after school can feel like a choice for life — and that makes it scary. In reality it's a first step you can adjust later. Here's what your options are at 16 and at 18, how they work in the US, the UK and India, how to figure out what suits you, and the mistakes students make most often.</p>
 <div class="tldr"><strong>In short:</strong> most school systems have two big decision points — around 16, when you choose subjects, a stream or a vocational route, and around 18, when you choose between university, college, an apprenticeship or work. Don't pick the "most prestigious" career — pick one where your interests, strengths and the real day-to-day work overlap. Start with a test, then check your choice in practice.</div>
 
@@ -70,7 +79,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the test →</a>
 </div>
 
-<h2>Two decision points: at 16 and at 18</h2>
+<h2 id="s1">Two decision points: at 16 and at 18</h2>
 <p>School systems have different names for the stages, but the logic is similar almost everywhere:</p>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Country</th><th>Around age 16</th><th>Around age 18</th></tr>
@@ -80,7 +89,7 @@
 </table></div>
 <p>In Russia and other CIS countries the same choices happen after 9th and 11th grade — see the <a href="after-9-11-grade-ru.html">Russian version of this guide</a>.</p>
 
-<h2>Your options at 16</h2>
+<h2 id="s2">Your options at 16</h2>
 <ul>
   <li><strong>Academic route</strong> — A-levels in the UK, AP/honors classes in the US, the Science or Commerce stream in India. It keeps the most doors open and prepares you for university.</li>
   <li><strong>Technical or vocational route</strong> — T-levels and BTECs in the UK, CTE programs in US high schools, polytechnic diplomas in India. You study a specific field — IT, engineering, healthcare, design, business — with a lot of practice.</li>
@@ -91,7 +100,7 @@
   <strong>The vocational route doesn't close the door to university.</strong> In the UK, T-levels and BTECs carry UCAS points; in the US, many students start at a community college and transfer to a 4-year university. You can start practical and go academic later.
 </div>
 
-<h2>Your options at 18</h2>
+<h2 id="s3">Your options at 18</h2>
 <ul>
   <li><strong>University</strong> — required for doctors, lawyers, scientists, most engineers and teachers.</li>
   <li><strong>Community college or college</strong> — shorter, cheaper programs that lead to a job or a transfer to university.</li>
@@ -100,7 +109,7 @@
   <li><strong>Gap year or work</strong> — a year of work, volunteering or travel can help you decide, as long as you use it to try things, not just to wait.</li>
 </ul>
 
-<h2>How to choose a career: 5 steps</h2>
+<h2 id="s4">How to choose a career: 5 steps</h2>
 <div class="roadmap">
   <div class="step"><strong>Understand your interests.</strong> Write down what you like doing when nobody makes you: figuring out gadgets, drawing, helping people, debating, working with numbers, building things. Answer honestly: "What could I talk about for hours?"</div>
   <div class="step"><strong>Find your strengths.</strong> Which subjects come easier than others? What do friends and teachers praise you for? Interest plus ability is the most reliable basis for a choice.</div>
@@ -109,7 +118,7 @@
   <div class="step"><strong>Try it in practice.</strong> A free online course, a club, a competition, volunteering, work experience, a small project of your own. A month of practice tells you more than a year of thinking.</div>
 </div>
 
-<h2>Which subjects lead to which careers</h2>
+<h2 id="s5">Which subjects lead to which careers</h2>
 <p>If you already know your favorite subjects, this table shows where to look:</p>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Favorite subjects</th><th>Field</th><th>Example careers</th></tr>
@@ -127,7 +136,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the free test →</a>
 </div>
 
-<h2>Common mistakes</h2>
+<h2 id="s6">Common mistakes</h2>
 <ul>
   <li><strong>Choosing to stay with friends.</strong> Your friend has different interests and abilities. What suits them won't necessarily suit you.</li>
   <li><strong>Choosing only for prestige or money.</strong> A high salary won't save you from boredom if the work isn't interesting. And in any field, good specialists earn more than average ones.</li>
@@ -140,7 +149,7 @@
   <strong>Don't be afraid to get it wrong.</strong> People change careers at 25 and at 40. The skills you gain are almost never wasted: analytical thinking, knowing how to learn and how to work in a team are useful everywhere.
 </div>
 
-<h2>FAQ</h2>
+<h2 id="s7">FAQ</h2>
 <h3>Should I go to university or do an apprenticeship?</h3>
 <p>It depends on the career and how you learn best. Some careers — medicine, law, research — require a degree. In many others, such as IT, engineering, business and skilled trades, apprenticeships and vocational programs are a strong alternative: you earn while you learn and gain real experience early. You can also start with an apprenticeship and study for a degree later.</p>
 
@@ -155,7 +164,7 @@
 
 <p><strong>For parents:</strong> how to talk with your teen about careers without pressure — see the <a href="../checklists/parents-checklist-en.html">checklist for parents</a>.</p>
 
-<h2>All articles</h2>
+<h2 id="all-articles">All articles</h2>
 <div class="all-articles-acc">
 <details open>
 <summary>🧭 Choosing a career</summary>
@@ -274,6 +283,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Contents"><div class="toc-t">Contents</div><a href="#s1">Two decision points: at 16 and at 18</a><a href="#s2">Your options at 16</a><a href="#s3">Your options at 18</a><a href="#s4">How to choose a career: 5 steps</a><a href="#s5">Which subjects lead to which careers</a><a href="#s6">Common mistakes</a></nav><div class="side-cta"><b>Not sure which career fits you?</b><span>The free test shows your direction in 10 minutes.</span><a href="../en/">Take the test →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/en/">Career test</a> · <a href="../glossary-static-en.html">Glossary</a> · <a href="after-9-11-grade-ru.html">Русский</a></p>
 </footer>

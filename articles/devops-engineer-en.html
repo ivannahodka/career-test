@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../en/"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>career orientation test</small></span></a>
+  <nav class="site-nav" aria-label="Site menu"><a href="../how-to-use-en.html">How the test works</a><a href="../how-to-choose-en.html">How to choose a career</a><a href="#all-articles" class="on">Articles</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/en/" hreflang="ru" title="RU"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>EN</span></a>
+  <a class="hdr-cta" href="../en/">Take the test</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/en/">← Free career aptitude test</a>
+<nav class="crumbs" aria-label="Breadcrumbs"><a href="../en/">Home</a><span aria-hidden="true">›</span><a href="#all-articles">Articles</a><span aria-hidden="true">›</span><span>How to become a DevOps engineer</span></nav>
 
 <h1>How to become a DevOps engineer: a guide for teenagers</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-07-21">Updated: July 21, 2026</time></p>
+<p class="meta"><time datetime="2026-07-21">Updated: July 21, 2026</time><span aria-hidden="true">·</span>8 min read</p>
 <p class="subtitle">A DevOps engineer makes sure developers' code reaches users quickly and without problems. If you enjoy automating repetitive work and bringing order to processes — keep reading.</p>
 <div class="tldr"><strong>In short:</strong> A DevOps engineer builds the automated pipeline that gets developers' code to users quickly and reliably — CI/CD, containers, cloud infrastructure, and server monitoring. It's rarely someone's first tech role, and reaching a Junior level usually takes 8-14 months.</div>
 
@@ -71,7 +80,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the test →</a>
 </div>
 
-<h2>What does a DevOps engineer actually do?</h2>
+<h2 id="s1">What does a DevOps engineer actually do?</h2>
 <p>If backend is a restaurant's kitchen and frontend is the dining room, DevOps is the logistics and warehouse system for the whole restaurant chain:</p>
 <ul>
   <li><strong>Developer</strong> — writes the code, "cooks the dish."</li>
@@ -80,20 +89,20 @@
 </ul>
 <p>A DevOps engineer rarely writes an app's business logic. Their code is scripts, configuration, and automation that tie development, testing, and servers together into one fast process.</p>
 
-<h2>What you need to learn</h2>
+<h2 id="s2">What you need to learn</h2>
 
 <h3>1. Linux and the command line</h3>
 <p>DevOps work happens mostly in a terminal, not a graphical interface. Understanding Linux commands is the foundation everything else builds on.</p>
 
 <h3>2. DevOps specializations</h3>
 <p>From there, specialization usually goes in a few directions:</p>
-<table>
+<div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Specialization</th><th>What you do</th><th>Tools</th></tr>
   <tr><td><strong>CI/CD</strong></td><td>Automate building, testing, and deploying code</td><td>GitHub Actions, Jenkins, GitLab CI</td></tr>
   <tr><td><strong>Containerization</strong></td><td>Package apps so they run the same way everywhere</td><td>Docker, Kubernetes</td></tr>
   <tr><td><strong>Cloud</strong></td><td>Configure and manage servers in the cloud</td><td>AWS, Google Cloud, Azure</td></tr>
   <tr><td><strong>Monitoring</strong></td><td>Watch server health and catch problems early</td><td>Grafana, Prometheus</td></tr>
-</table>
+</table></div>
 <div class="tip"><strong>Recommendation:</strong> start with the command line and Git, then move to Docker. That gives you the foundation for everything else.</div>
 
 <h3>3. Git and CI/CD</h3>
@@ -102,17 +111,17 @@
 <h3>4. Docker and containers</h3>
 <p>A container is a "box" that packages an app together with everything it needs to run. It launches the same way on any machine — a developer's laptop, a test server, or production. This solves the classic "it worked on my machine" problem.</p>
 
-<h2>How long does it take?</h2>
-<table>
+<h2 id="s3">How long does it take?</h2>
+<div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Stage</th><th>Time</th><th>Result</th></tr>
   <tr><td>Linux + command line</td><td>1–2 months</td><td>Comfortable working in a terminal</td></tr>
   <tr><td>Git + CI/CD basics</td><td>1 month</td><td>Can set up automated builds for a project</td></tr>
   <tr><td>Docker</td><td>1–2 months</td><td>Package and run an app in a container</td></tr>
   <tr><td>Junior level</td><td>8–14 months total</td><td>Ready for a first job or internship</td></tr>
-</table>
+</table></div>
 <p>DevOps is rarely someone's very first job in IT — people usually come to it already knowing some programming or systems administration basics.</p>
 
-<h2>What to do right now</h2>
+<h2 id="s4">What to do right now</h2>
 <div class="roadmap">
   <div class="step"><strong>Learn the command line</strong> — <a href="https://www.codecademy.com/learn/intro-to-the-command-line" target="_blank">Codecademy: Intro to the Command Line</a> — a free course with hands-on practice right in your browser.</div>
   <div class="step"><strong>Learn Git and build your first pipeline</strong> — <a href="https://github.com/skills" target="_blank">GitHub Skills</a> — interactive lessons inside real GitHub repositories.</div>
@@ -121,7 +130,7 @@
   <div class="step"><strong>See the full picture</strong> — <a href="https://roadmap.sh/devops" target="_blank">roadmap.sh/devops</a> — what to learn next and in what order.</div>
 </div>
 
-<h2>Free resources</h2>
+<h2 id="s5">Free resources</h2>
 <ul>
   <li><a href="https://roadmap.sh/devops" target="_blank">roadmap.sh/devops</a> — a full map of DevOps engineering skills</li>
   <li><a href="https://docs.docker.com/get-started/" target="_blank">Docker: Get Started</a> — the official guide to containers</li>
@@ -135,7 +144,7 @@
   <strong>Don't try to learn every tool at once.</strong> DevOps is a very broad field — Linux, networking, the cloud, containers, security. Start with the command line, Git, and Docker — that's enough for your first projects.
 </div>
 
-<h2>How much do DevOps engineers earn?</h2>
+<h2 id="s6">How much do DevOps engineers earn?</h2>
 <p>DevOps is traditionally one of the highest-paid technical tracks in IT — because this role carries responsibility for keeping everything running:</p>
 <ul>
   <li><strong>Junior</strong> — entry level, usually requires basic Linux, Git, and Docker knowledge.</li>
@@ -144,7 +153,7 @@
 </ul>
 <p>DevOps engineers work remotely with ease — infrastructure is configured and managed from a terminal, regardless of where the engineer is physically located.</p>
 
-<h2>DevOps is probably right for you if...</h2>
+<h2 id="s7">DevOps is probably right for you if...</h2>
 <ul>
   <li>You enjoy automating repetitive work and eliminating manual steps</li>
   <li>You're curious about how large systems work "under the hood"</li>
@@ -158,7 +167,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the free test →</a>
 </div>
 
-<h2>Frequently asked questions</h2>
+<h2 id="s8">Frequently asked questions</h2>
 <h3>Do you need to become a backend developer first?</h3>
 <p>Not required, but it helps — it's useful to understand the code you'll be automatically deploying to servers. Many people get into DevOps through system administration rather than development.</p>
 
@@ -171,7 +180,7 @@
 <h3>What's the difference between DevOps and SRE?</h3>
 <p>DevOps is a broad culture and set of practices for speeding up development and deployment. SRE (Site Reliability Engineer) is a narrower specialization focused on reliability and monitoring of production systems. In practice the two roles overlap a lot.</p>
 
-<h2>All articles</h2>
+<h2 id="all-articles">All articles</h2>
 <div class="all-articles-acc">
 <details>
 <summary>🧭 Choosing a career</summary>
@@ -289,6 +298,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Contents"><div class="toc-t">Contents</div><a href="#s1">What does a DevOps engineer actually do?</a><a href="#s2">What you need to learn</a><a href="#s3">How long does it take?</a><a href="#s4">What to do right now</a><a href="#s5">Free resources</a><a href="#s6">How much do DevOps engineers earn?</a><a href="#s7">DevOps is probably right for you if...</a><a href="#s8">Frequently asked questions</a></nav><div class="side-cta"><b>Not sure which career fits you?</b><span>The free test shows your direction in 10 minutes.</span><a href="../en/">Take the test →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/en/">Career test</a> · <a href="../glossary-static-en.html">Glossary</a> · <a href="devops-engineer-ru.html">Русский</a></p>
 </footer>

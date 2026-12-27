@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>тест профориентации</small></span></a>
+  <nav class="site-nav" aria-label="Меню сайта"><a href="../how-to-use.html">Как работает тест</a><a href="../how-to-choose-ru.html">Как выбрать профессию</a><a href="#all-articles" class="on">Статьи</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/" hreflang="en" title="EN"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>RU</span></a>
+  <a class="hdr-cta" href="../">Пройти тест</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/">← Бесплатный тест на профессию</a>
+<nav class="crumbs" aria-label="Навигация"><a href="../">Главная</a><span aria-hidden="true">›</span><a href="#all-articles">Статьи</a><span aria-hidden="true">›</span><span>Как стать бизнес-аналитиком</span></nav>
 
 <h1>Как стать бизнес-аналитиком: гайд для подростков</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-09-24">Обновлено: 24 сентября 2026</time></p>
+<p class="meta"><time datetime="2026-09-24">Обновлено: 24 сентября 2026</time><span aria-hidden="true">·</span>7 мин чтения</p>
 <p class="subtitle">Бизнес-аналитик — переводчик между бизнесом и командой, которая делает работу: он разбирается, какая проблема на самом деле стоит перед компанией, и превращает её в понятную задачу для остальных. Если тебе нравится разбираться, «как всё устроено на самом деле» и наводить порядок в хаосе — читай дальше.</p>
 <div class="tldr"><strong>Коротко:</strong> Бизнес-аналитик собирает требования у заказчиков, разбирает бизнес-процессы и превращает расплывчатые пожелания в чёткие задачи для команды. Стартовая точка — уверенный Excel и умение задавать правильные вопросы; программирование не обязательно.</div>
 
@@ -70,7 +79,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти тест →</a>
 </div>
 
-<h2>Чем занимается бизнес-аналитик</h2>
+<h2 id="s1">Чем занимается бизнес-аналитик</h2>
 <p>Работа бизнес-аналитика построена вокруг постоянного диалога между разными сторонами и превращения этого диалога в понятный план:</p>
 <ul>
   <li><strong>Собирает требования</strong> — разговаривает с заказчиками и сотрудниками, чтобы понять, какую именно проблему нужно решить.</li>
@@ -80,7 +89,7 @@
 </ul>
 <p>Хороший бизнес-аналитик умеет слушать больше, чем говорить — часто самая ценная часть работы происходит ещё до того, как написана первая строчка технического задания.</p>
 
-<h2>Что нужно выучить</h2>
+<h2 id="s2">Что нужно выучить</h2>
 
 <h3>1. Сбор требований и работа с заказчиками</h3>
 <p>Как задавать вопросы, которые вскрывают реальную проблему, а не только то, что заказчик сформулировал сам — часто настоящая задача отличается от того, как её описали в первый раз.</p>
@@ -91,16 +100,16 @@
 <h3>3. Составление документации</h3>
 <p>Требования нужно фиксировать так, чтобы их одинаково поняли и заказчик, и исполнитель — двусмысленная формулировка на этом этапе почти всегда приводит к переделкам позже.</p>
 
-<h2>Сколько времени нужно</h2>
-<table>
+<h2 id="s3">Сколько времени нужно</h2>
+<div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Этап</th><th>Время</th><th>Результат</th></tr>
   <tr><td>Основы бизнес-анализа</td><td>1–2 месяца</td><td>Понимаешь, как собирать требования и с чего начинать разговор с заказчиком</td></tr>
   <tr><td>Работа с процессами</td><td>2–3 месяца</td><td>Умеешь строить простые схемы процессов и находить в них проблемы</td></tr>
   <tr><td>Практика на реальных задачах</td><td>3–4 месяца</td><td>Составляешь документацию, понятную и заказчику, и исполнителю</td></tr>
   <tr><td>Первая junior-позиция</td><td>6–12 месяцев</td><td>Готов к работе с реальными проектами и командами</td></tr>
-</table>
+</table></div>
 
-<h2>С чего начать прямо сейчас</h2>
+<h2 id="s4">С чего начать прямо сейчас</h2>
 <div class="roadmap">
   <div class="step"><strong>Пройди вводный курс по бизнес-анализу</strong> — <a href="https://www.coursera.org/learn/introduction-to-business-analysis" target="_blank">Coursera: Introduction to Business Analysis (IBM)</a> — бесплатно в режиме аудита, разбирает именно сбор требований и работу с процессами.</div>
   <div class="step"><strong>Освой Excel на уверенном уровне</strong> — <a href="https://www.coursera.org/learn/excel-data-analysis" target="_blank">Coursera: Excel Skills for Data Analysis</a> — бесплатно в режиме аудита, пригодится для отчётов и лёгких расчётов.</div>
@@ -108,7 +117,7 @@
   <div class="step"><strong>Потренируйся на реальном примере</strong> — выбери любой процесс вокруг себя (запись на кружок, очередь в столовой) и разбери его по шагам: что медленно, что можно упростить.</div>
 </div>
 
-<h2>Бесплатные ресурсы</h2>
+<h2 id="s5">Бесплатные ресурсы</h2>
 <ul>
   <li><a href="https://www.coursera.org/learn/introduction-to-business-analysis" target="_blank">Coursera: Introduction to Business Analysis (IBM)</a> — бесплатный курс о сборе требований и анализе процессов, в режиме аудита</li>
   <li><a href="https://www.coursera.org/learn/excel-data-analysis" target="_blank">Coursera: Excel Skills for Data Analysis</a> — бесплатный курс по Excel для отчётности, в режиме аудита</li>
@@ -119,7 +128,7 @@
   <strong>Начни с наблюдения.</strong> Выбери любой процесс, которым ты часто пользуешься — школьное расписание, работа кружка, очередь в кафе — и распиши по шагам, что в нём происходит. Это тот же навык, который использует бизнес-аналитик, просто применённый к чему-то знакомому.
 </div>
 
-<h2>Сколько зарабатывают</h2>
+<h2 id="s6">Сколько зарабатывают</h2>
 <p>Зарплата бизнес-аналитика растёт вместе с опытом и масштабом проектов, с которыми он работает:</p>
 <ul>
   <li><strong>Junior бизнес-аналитик</strong> — от <strong>$800 до 1500/мес</strong>: сбор простых требований и помощь в документации под руководством наставника.</li>
@@ -128,7 +137,7 @@
 </ul>
 <p>Бизнес-аналитики нужны не только в IT-компаниях, но и в банках, консалтинге, ритейле — везде, где есть сложные процессы, которые нужно упрощать и объяснять.</p>
 
-<h2>Бизнес-анализ подходит тебе, если...</h2>
+<h2 id="s7">Бизнес-анализ подходит тебе, если...</h2>
 <ul>
   <li>Тебе нравится разбираться, «как всё устроено на самом деле», а не просто выполнять готовые инструкции</li>
   <li>Ты умеешь внимательно слушать и замечать, когда человек говорит одно, а имеет в виду другое</li>
@@ -142,7 +151,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти бесплатный тест →</a>
 </div>
 
-<h2>Частые вопросы</h2>
+<h2 id="s8">Частые вопросы</h2>
 <h3>Чем бизнес-аналитик отличается от аналитика данных (Data Analyst)?</h3>
 <p>Аналитик данных (Data Analyst) глубоко копается в самих данных — пишет SQL-запросы, обрабатывает таблицы в Python, ищет статистические закономерности. Бизнес-аналитик работает на уровень выше: разговаривает с заказчиками и командой, разбирается, какая проблема бизнеса стоит за задачей, и переводит её в понятные требования — часто именно для аналитика данных или разработчиков.</p>
 
@@ -155,7 +164,7 @@
 <h3>Можно ли начать без профильного образования?</h3>
 <p>Да, многие бизнес-аналитики приходят в профессию из смежных ролей — поддержки, продаж, координации проектов — принеся с собой понимание того, как устроен бизнес изнутри. Формальный диплом важен меньше, чем умение слушать людей и правильно формулировать задачи.</p>
 
-<h2>Все статьи</h2>
+<h2 id="all-articles">Все статьи</h2>
 <div class="all-articles-acc">
 <details>
 <summary>🧭 Выбор профессии</summary>
@@ -274,6 +283,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Содержание"><div class="toc-t">Содержание</div><a href="#s1">Чем занимается бизнес-аналитик</a><a href="#s2">Что нужно выучить</a><a href="#s3">Сколько времени нужно</a><a href="#s4">С чего начать прямо сейчас</a><a href="#s5">Бесплатные ресурсы</a><a href="#s6">Сколько зарабатывают</a><a href="#s7">Бизнес-анализ подходит тебе, если...</a></nav><div class="side-cta"><b>Не знаешь, какая профессия тебе подходит?</b><span>Бесплатный тест покажет твоё направление за 10 минут.</span><a href="../">Пройти тест →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/">Тест на профессию</a> · <a href="../glossary-static.html">Глоссарий</a> · <a href="business-analyst-en.html">English</a></p>
 </footer>

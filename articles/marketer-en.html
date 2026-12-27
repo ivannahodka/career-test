@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../en/"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>career orientation test</small></span></a>
+  <nav class="site-nav" aria-label="Site menu"><a href="../how-to-use-en.html">How the test works</a><a href="../how-to-choose-en.html">How to choose a career</a><a href="#all-articles" class="on">Articles</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/en/" hreflang="ru" title="RU"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>EN</span></a>
+  <a class="hdr-cta" href="../en/">Take the test</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/en/">← Free career test</a>
+<nav class="crumbs" aria-label="Breadcrumbs"><a href="../en/">Home</a><span aria-hidden="true">›</span><a href="#all-articles">Articles</a><span aria-hidden="true">›</span><span>How to Become a Marketer</span></nav>
 
 <h1>How to Become a Marketer: A Step-by-Step Guide for Beginners</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-10-20">Updated: October 20, 2026</time></p>
+<p class="meta"><time datetime="2026-10-20">Updated: October 20, 2026</time><span aria-hidden="true">·</span>9 min read</p>
 <p class="subtitle">A marketer sits at the intersection of creativity and analytics: coming up with how to tell people about a product, then checking the numbers to see if it worked. It's one of the most accessible business careers to break into — no degree, no formal education required, but with Google and HubSpot certificates you can earn for free right now.</p>
 <div class="tldr"><strong>TL;DR:</strong> A marketer promotes products and brands, attracts customers, and builds a growth strategy, working at the intersection of creativity and numbers. The starting point is free Google Ads certification and inbound marketing basics, and the path to a first internship takes 2-4 months.</div>
 
@@ -70,7 +79,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the test →</a>
 </div>
 
-<h2>What a marketer does</h2>
+<h2 id="s1">What a marketer does</h2>
 <p>A marketer rarely "just comes up with ads" — the real job is more complex and depends on numbers just as much as ideas:</p>
 <ul>
   <li><strong>Analyzes the market and audience</strong> — studies who buys the product, what matters to them, and what competitors are doing.</li>
@@ -80,7 +89,7 @@
 </ul>
 <p>Over time, a marketer becomes the person in the company who best understands the customer and what influences them — a direct path toward brand management, product marketing, or leading a marketing team.</p>
 
-<h2>What you need to learn</h2>
+<h2 id="s2">What you need to learn</h2>
 
 <h3>1. Online marketing and advertising basics</h3>
 <p>How Google Ads and Meta Ads accounts work, how search ads differ from targeted social ads, how email marketing and SEO work — this is the foundation any campaign is planned from.</p>
@@ -91,16 +100,16 @@
 <h3>3. Writing and pitching ideas</h3>
 <p>The ability to state clearly and convincingly why a product is worth buying, and to defend your idea in front of a team — a skill that even a great strategy can't succeed without.</p>
 
-<h2>How much time it takes</h2>
-<table>
+<h2 id="s3">How much time it takes</h2>
+<div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Stage</th><th>Time</th><th>Result</th></tr>
   <tr><td>Online marketing basics</td><td>1 month</td><td>Understand how advertising, email marketing, and SEO work</td></tr>
   <tr><td>Google Ads certification</td><td>2-4 weeks</td><td>Can set up and analyze an ad campaign</td></tr>
   <tr><td>Practice on your own project</td><td>1-2 months</td><td>Have a real case with numbers — your first portfolio piece</td></tr>
   <tr><td>Ready for a first internship</td><td>2-4 months total</td><td>Ready for an internship or a Junior Marketer / SMM role</td></tr>
-</table>
+</table></div>
 
-<h2>Where to start right now</h2>
+<h2 id="s4">Where to start right now</h2>
 <div class="roadmap">
   <div class="step"><strong>Get Google Ads certified</strong> — <a href="https://skillshop.withgoogle.com/" target="_blank">Google Skillshop</a> — free official training and certification in Google Ads, Google Analytics, and other Google tools.</div>
   <div class="step"><strong>Take a course on online marketing basics</strong> — <a href="https://academy.hubspot.com/courses/inbound-marketing" target="_blank">HubSpot Academy: Inbound Marketing</a> — a free course with a certificate covering content marketing, email, and promotion strategy.</div>
@@ -108,7 +117,7 @@
   <div class="step"><strong>Build and promote your own project</strong> — start a blog, a school page, or a small project's social account and try to grow its first audience — it's the best portfolio piece to start with.</div>
 </div>
 
-<h2>Free resources</h2>
+<h2 id="s5">Free resources</h2>
 <ul>
   <li><a href="https://skillshop.withgoogle.com/" target="_blank">Google Skillshop</a> — free official courses and certificates in Google Ads, Google Analytics, and other tools</li>
   <li><a href="https://academy.hubspot.com/courses/inbound-marketing" target="_blank">HubSpot Academy: Inbound Marketing</a> — free course and certificate on content marketing and promotion strategy</li>
@@ -120,7 +129,7 @@
   <strong>Your own project is the best start.</strong> You don't have to wait for a first job to start practicing: a school page, a blog, or a social account you grow yourself already gives you real numbers for a portfolio — views, followers, engagement.
 </div>
 
-<h2>How much they earn</h2>
+<h2 id="s6">How much they earn</h2>
 <p>Marketers are needed by almost any business that sells something — from a small local brand to a large company:</p>
 <ul>
   <li><strong>Junior Marketer / SMM</strong> — entry level, often a first internship with little experience, around $700/month.</li>
@@ -129,7 +138,7 @@
 </ul>
 <p>The range depends heavily on country, industry, and whether you work in-house or freelance/on your own projects — but the entry bar remains one of the lowest among business careers.</p>
 
-<h2>Marketing is for you if...</h2>
+<h2 id="s7">Marketing is for you if...</h2>
 <ul>
   <li>You're equally interested in coming up with ideas and testing them with numbers</li>
   <li>You like observing people and understanding what shapes their decisions</li>
@@ -143,7 +152,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the free test →</a>
 </div>
 
-<h2>Frequently asked questions</h2>
+<h2 id="s8">Frequently asked questions</h2>
 <h3>How is a marketer different from an SMM specialist or ads specialist?</h3>
 <p>An SMM specialist or ads specialist owns a single channel — social media or an ad account. A marketer thinks bigger: builds the overall promotion strategy, decides which channels to use and in what order, and owns the result as a whole. SMM and paid ads are often the first specialization on the way to a marketer role.</p>
 
@@ -156,7 +165,7 @@
 <h3>Can I start at 13-14 years old?</h3>
 <p>Yes. You can start learning the basics of marketing, advertising, and analytics for free right now through open courses — real hands-on experience with actual ad budgets will come later once you're old enough for a part-time job or internship.</p>
 
-<h2>All articles</h2>
+<h2 id="all-articles">All articles</h2>
 <div class="all-articles-acc">
 <details>
 <summary>🧭 Choosing a career</summary>
@@ -274,6 +283,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Contents"><div class="toc-t">Contents</div><a href="#s1">What a marketer does</a><a href="#s2">What you need to learn</a><a href="#s3">How much time it takes</a><a href="#s4">Where to start right now</a><a href="#s5">Free resources</a><a href="#s6">How much they earn</a><a href="#s7">Marketing is for you if...</a><a href="#s8">Frequently asked questions</a></nav><div class="side-cta"><b>Not sure which career fits you?</b><span>The free test shows your direction in 10 minutes.</span><a href="../en/">Take the test →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/en/">Career Test</a> · <a href="../glossary-static-en.html">Glossary</a> · <a href="marketer-ru.html">Русский</a></p>
 </footer>

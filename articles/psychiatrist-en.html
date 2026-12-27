@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../en/"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>career orientation test</small></span></a>
+  <nav class="site-nav" aria-label="Site menu"><a href="../how-to-use-en.html">How the test works</a><a href="../how-to-choose-en.html">How to choose a career</a><a href="#all-articles" class="on">Articles</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/en/" hreflang="ru" title="RU"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>EN</span></a>
+  <a class="hdr-cta" href="../en/">Take the test</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/en/">← Free career test</a>
+<nav class="crumbs" aria-label="Breadcrumbs"><a href="../en/">Home</a><span aria-hidden="true">›</span><a href="#all-articles">Articles</a><span aria-hidden="true">›</span><span>How to Become a Psychiatrist</span></nav>
 
 <h1>How to Become a Psychiatrist: Training, Specialties and First Steps</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-11-17">Updated: November 17, 2026</time></p>
+<p class="meta"><time datetime="2026-11-17">Updated: November 17, 2026</time><span aria-hidden="true">·</span>10 min read</p>
 <p class="subtitle">A psychiatrist is a medical doctor who diagnoses and treats mental health conditions: depression, anxiety disorders, bipolar disorder, schizophrenia, addiction and more. The job sits where medicine meets psychology — you need to understand both how the brain works and what a person is going through. Here's how to become a psychiatrist in the US, UK and India, how long it takes, how psychiatrists differ from psychologists and therapists, and how to tell in high school whether it suits you.</p>
 <div class="tldr"><strong>In short:</strong> a psychiatrist is a doctor first. You need a medical degree and then several years of psychiatry training — in total usually 11–13 years after high school in the US, and a similar length in the UK. Chemistry and biology are the key subjects. A psychology degree does not lead to psychiatry: it's a different career.</div>
 
@@ -70,7 +79,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the test →</a>
 </div>
 
-<h2>Psychiatrist vs psychologist vs therapist</h2>
+<h2 id="s1">Psychiatrist vs psychologist vs therapist</h2>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th></th><th>Psychiatrist</th><th>Psychologist</th><th>Therapist / counselor</th></tr>
   <tr><td>Training</td><td>Medical degree + psychiatry residency</td><td>Psychology degree plus graduate training</td><td>Usually a master's in counseling, social work or therapy</td></tr>
@@ -80,7 +89,7 @@
 </table></div>
 <p>Rules and protected titles differ by country and even by state. To learn more about the other path, read <a href="psychologist-en.html">how to become a psychologist</a>.</p>
 
-<h2>What a psychiatrist does</h2>
+<h2 id="s2">What a psychiatrist does</h2>
 <ul>
   <li><strong>Talks with patients</strong> — asks in detail about symptoms, life, sleep and mood. Conversation is a psychiatrist's main tool.</li>
   <li><strong>Makes a diagnosis</strong> — based on interviews, observation, questionnaires and, when needed, lab tests and scans.</li>
@@ -90,7 +99,7 @@
   <li><strong>Helps in a crisis</strong> — decides whether someone in an acute state needs hospital care.</li>
 </ul>
 
-<h2>Types of psychiatrists</h2>
+<h2 id="s3">Types of psychiatrists</h2>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Specialty</th><th>What they do</th></tr>
   <tr><td>General adult psychiatrist</td><td>Works with adults across a wide range of conditions</td></tr>
@@ -101,7 +110,7 @@
   <tr><td>Consultation-liaison psychiatrist</td><td>Helps patients in general hospitals whose physical illness affects their mental health</td></tr>
 </table></div>
 
-<h2>Training paths by country</h2>
+<h2 id="s4">Training paths by country</h2>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th></th><th>🇺🇸 United States</th><th>🇬🇧 United Kingdom</th><th>🇮🇳 India</th></tr>
   <tr><td>Become a doctor</td><td>4-year bachelor's degree, MCAT, 4 years of medical school</td><td>5–6-year medical degree, then the 2-year Foundation Programme</td><td>NEET, then MBBS of about 5.5 years including internship</td></tr>
@@ -114,7 +123,7 @@
   <strong>Psychiatry is not a shortcut around medicine.</strong> You first train as a full doctor: anatomy, biochemistry, surgery, internal medicine. That's a strength — psychiatrists understand how physical illness affects the mind and can tell, for example, depression apart from a thyroid problem.
 </div>
 
-<h2>A day in the life of a psychiatrist</h2>
+<h2 id="s5">A day in the life of a psychiatrist</h2>
 <ul>
   <li><strong>Morning</strong> — team meeting, ward rounds or the first clinic appointments.</li>
   <li><strong>Day</strong> — consultations, each lasting from 30 minutes to an hour or more, because listening carefully takes time.</li>
@@ -122,7 +131,7 @@
   <li><strong>On call</strong> — hospital psychiatrists take on-call shifts for people in acute crisis. Outpatient and private practice schedules are usually calmer.</li>
 </ul>
 
-<h2>What you need to be good at</h2>
+<h2 id="s6">What you need to be good at</h2>
 <ul>
   <li><strong>Listening.</strong> Much of the diagnosis lies in what patients say and how they say it.</li>
   <li><strong>Empathy with boundaries.</strong> You need to understand someone's feelings while keeping a clear head.</li>
@@ -132,7 +141,7 @@
   <li><strong>Patience.</strong> Treatment often takes months, and results don't come overnight.</li>
 </ul>
 
-<h2>Pros and cons</h2>
+<h2 id="s7">Pros and cons</h2>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Pros</th><th>Cons</th></tr>
   <tr><td>Fascinating work where medicine meets psychology</td><td>Long training: first as a doctor, then as a psychiatrist</td></tr>
@@ -141,7 +150,7 @@
   <tr><td>Options for private practice and telepsychiatry, no operating theatre</td><td>Some patients don't want treatment</td></tr>
 </table></div>
 
-<h2>How to start right now</h2>
+<h2 id="s8">How to start right now</h2>
 <div class="roadmap">
   <div class="step"><strong>Strengthen chemistry and biology.</strong> They're the core of medical school admissions.</div>
   <div class="step"><strong>Read about the brain and mind.</strong> Start with popular science books and the nervous system chapters of <a href="https://openstax.org/details/books/anatomy-and-physiology-2e" target="_blank">OpenStax: Anatomy and Physiology 2e</a>.</div>
@@ -150,14 +159,14 @@
   <div class="step"><strong>Take a <a href="https://ivannahodka.github.io/career-test/en/">career test</a>.</strong> It shows how well the Science &amp; Medicine track fits you and which other careers are worth a look.</div>
 </div>
 
-<h2>Free resources</h2>
+<h2 id="s9">Free resources</h2>
 <ul>
   <li><a href="https://openstax.org/details/books/psychology-2e" target="_blank">OpenStax: Psychology 2e</a> — a free psychology textbook</li>
   <li><a href="https://openstax.org/details/books/anatomy-and-physiology-2e" target="_blank">OpenStax: Anatomy and Physiology 2e</a> — a free anatomy and physiology textbook, including the nervous system</li>
   <li><a href="https://www.khanacademy.org/science/health-and-medicine" target="_blank">Khan Academy: Health and Medicine</a> — free video lessons, including mental health</li>
 </ul>
 
-<h2>How much psychiatrists earn</h2>
+<h2 id="s10">How much psychiatrists earn</h2>
 <p>Psychiatrists' pay depends on country, setting and experience:</p>
 <ul>
   <li><strong>During residency or junior training</strong>, pay is modest compared with later.</li>
@@ -166,7 +175,7 @@
 </ul>
 <p>For real figures, check official sources such as the US Bureau of Labor Statistics or NHS pay scales in the UK.</p>
 
-<h2>Psychiatry may be for you if...</h2>
+<h2 id="s11">Psychiatry may be for you if...</h2>
 <ul>
   <li>You're curious about how the brain and mind work and why people act the way they do</li>
   <li>Chemistry and biology go reasonably well for you</li>
@@ -181,7 +190,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the free test →</a>
 </div>
 
-<h2>FAQ</h2>
+<h2 id="s12">FAQ</h2>
 <h3>How many years does it take to become a psychiatrist?</h3>
 <p>In the US, usually about 12 years after high school: 4 years of college, 4 years of medical school and 4 years of residency, plus 1–2 years for a fellowship such as child psychiatry. In the UK it's a 5–6-year medical degree, 2 foundation years and about 6 years of psychiatry training.</p>
 
@@ -194,7 +203,7 @@
 <h3>Is being a psychiatrist emotionally hard?</h3>
 <p>It can be — psychiatrists deal with other people's suffering every day. That's why peer support, supervision, rest and life outside work matter. Many psychiatrists say that seeing a patient get better is one of the most rewarding parts of the job.</p>
 
-<h2>All articles</h2>
+<h2 id="all-articles">All articles</h2>
 <div class="all-articles-acc">
 <details>
 <summary>🧭 Choosing a career</summary>
@@ -313,6 +322,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Contents"><div class="toc-t">Contents</div><a href="#s1">Psychiatrist vs psychologist vs therapist</a><a href="#s2">What a psychiatrist does</a><a href="#s3">Types of psychiatrists</a><a href="#s4">Training paths by country</a><a href="#s5">A day in the life of a psychiatrist</a><a href="#s6">What you need to be good at</a><a href="#s7">Pros and cons</a><a href="#s8">How to start right now</a><a href="#s9">Free resources</a><a href="#s10">How much psychiatrists earn</a><a href="#s11">Psychiatry may be for you if...</a></nav><div class="side-cta"><b>Not sure which career fits you?</b><span>The free test shows your direction in 10 minutes.</span><a href="../en/">Take the test →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/en/">Career test</a> · <a href="../glossary-static-en.html">Glossary</a> · <a href="psychiatrist-ru.html">Русский</a></p>
 </footer>

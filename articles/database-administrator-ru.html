@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>тест профориентации</small></span></a>
+  <nav class="site-nav" aria-label="Меню сайта"><a href="../how-to-use.html">Как работает тест</a><a href="../how-to-choose-ru.html">Как выбрать профессию</a><a href="#all-articles" class="on">Статьи</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/" hreflang="en" title="EN"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>RU</span></a>
+  <a class="hdr-cta" href="../">Пройти тест</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/">← Бесплатный тест на профессию</a>
+<nav class="crumbs" aria-label="Навигация"><a href="../">Главная</a><span aria-hidden="true">›</span><a href="#all-articles">Статьи</a><span aria-hidden="true">›</span><span>Как стать администратором баз данных</span></nav>
 
 <h1>Как стать администратором баз данных: гайд для подростков</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-08-27">Обновлено: 27 августа 2026</time></p>
+<p class="meta"><time datetime="2026-08-27">Обновлено: 27 августа 2026</time><span aria-hidden="true">·</span>7 мин чтения</p>
 <p class="subtitle">Администратор баз данных отвечает за самое ценное, что есть у любой компании — её данные: чтобы они не терялись, не путались и не попадали в чужие руки. Если тебе интереснее не сами цифры, а то, как их правильно хранить и защищать, — читай дальше.</p>
 <div class="tldr"><strong>Коротко:</strong> Администратор баз данных (DBA) устанавливает, настраивает и защищает системы управления базами данных, следит за резервным копированием и скоростью запросов. Стартовая точка — SQL и одна СУБД (обычно PostgreSQL), а путь до Junior-уровня занимает 9–14 месяцев.</div>
 
@@ -70,7 +79,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти тест →</a>
 </div>
 
-<h2>Чем занимается администратор баз данных</h2>
+<h2 id="s1">Чем занимается администратор баз данных</h2>
 <p>Если backend-разработчик пишет код, который обращается к данным, то DBA следит, чтобы сами данные всегда были на месте, целы и быстро отвечали на запросы:</p>
 <ul>
   <li><strong>Устанавливает и настраивает СУБД</strong> — PostgreSQL, MySQL, MS SQL Server, Oracle и другие системы управления базами данных.</li>
@@ -80,7 +89,7 @@
 </ul>
 <p>В небольших компаниях эту роль часто совмещает backend-разработчик или системный администратор. В крупных — это отдельная специализация, особенно там, где база данных огромна и критически важна для бизнеса.</p>
 
-<h2>Что нужно выучить</h2>
+<h2 id="s2">Что нужно выучить</h2>
 
 <h3>1. SQL</h3>
 <p>SQL — язык запросов к базам данных, и это абсолютный фундамент профессии. Без свободного владения SELECT, JOIN, индексами и транзакциями стать DBA невозможно.</p>
@@ -91,16 +100,16 @@
 <h3>3. Резервное копирование и восстановление</h3>
 <p>Самый важный навык DBA — не потерять данные. Нужно понимать разные стратегии бэкапов и уметь на практике восстановить базу из резервной копии, а не только теоретически знать, что так можно.</p>
 
-<h2>Сколько времени нужно</h2>
-<table>
+<h2 id="s3">Сколько времени нужно</h2>
+<div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Этап</th><th>Время</th><th>Результат</th></tr>
   <tr><td>Основы SQL</td><td>2–3 месяца</td><td>Уверенно пишешь запросы с JOIN, группировками и подзапросами</td></tr>
   <tr><td>Администрирование одной СУБД</td><td>3–4 месяца</td><td>Устанавливаешь, настраиваешь и защищаешь PostgreSQL или аналог</td></tr>
   <tr><td>Практика на реальных задачах</td><td>3–4 месяца</td><td>Настраиваешь бэкапы, оптимизируешь медленные запросы</td></tr>
   <tr><td>Junior-уровень</td><td>9–14 месяцев суммарно</td><td>Готов к стажировке или первой работе</td></tr>
-</table>
+</table></div>
 
-<h2>С чего начать прямо сейчас</h2>
+<h2 id="s4">С чего начать прямо сейчас</h2>
 <div class="roadmap">
   <div class="step"><strong>Изучи SQL с нуля</strong> — <a href="https://www.sqltutorial.org/" target="_blank">SQL Tutorial</a> — бесплатный курс по SQL с понятными примерами, от простого SELECT до оконных функций.</div>
   <div class="step"><strong>Попрактикуйся на реальных задачах</strong> — <a href="https://pgexercises.com/" target="_blank">PostgreSQL Exercises</a> — бесплатные интерактивные упражнения по SQL прямо в браузере, от простых запросов до рекурсивных.</div>
@@ -108,7 +117,7 @@
   <div class="step"><strong>Изучи официальную документацию PostgreSQL</strong> — <a href="https://www.postgresql.org/docs/current/tutorial.html" target="_blank">PostgreSQL Tutorial</a> — бесплатный официальный туториал от разработчиков PostgreSQL, от установки до продвинутых возможностей.</div>
 </div>
 
-<h2>Бесплатные ресурсы</h2>
+<h2 id="s5">Бесплатные ресурсы</h2>
 <ul>
   <li><a href="https://www.sqltutorial.org/" target="_blank">SQL Tutorial</a> — бесплатный курс по SQL с нуля</li>
   <li><a href="https://pgexercises.com/" target="_blank">PostgreSQL Exercises</a> — бесплатные интерактивные упражнения по SQL</li>
@@ -120,7 +129,7 @@
   <strong>Не пропускай тему резервного копирования.</strong> DBA, который отлично пишет SQL, но ни разу не восстанавливал базу из бэкапа на практике, рискует потерять данные компании в первый же серьёзный сбой. Обязательно потренируйся делать это на тестовой базе.
 </div>
 
-<h2>Сколько зарабатывают</h2>
+<h2 id="s6">Сколько зарабатывают</h2>
 <p>Администраторы баз данных нужны почти любой компании с серьёзным объёмом данных — от финтеха до интернет-магазинов:</p>
 <ul>
   <li><strong>Junior</strong> — начальный уровень, обычно достаточно уверенного SQL и базовых навыков администрирования одной СУБД.</li>
@@ -129,7 +138,7 @@
 </ul>
 <p>DBA, которые дополнительно осваивают облачные базы данных (AWS RDS, Google Cloud SQL) и автоматизацию, легко переходят в облачную инженерию — там доход часто ещё выше.</p>
 
-<h2>Администрирование баз данных подходит тебе, если...</h2>
+<h2 id="s7">Администрирование баз данных подходит тебе, если...</h2>
 <ul>
   <li>Тебе нравится наводить порядок в структуре и следить, чтобы всё было надёжно организовано</li>
   <li>Тебя привлекает ответственность — понимание, что от твоей работы зависит сохранность важных данных</li>
@@ -143,7 +152,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти бесплатный тест →</a>
 </div>
 
-<h2>Частые вопросы</h2>
+<h2 id="s8">Частые вопросы</h2>
 <h3>Чем администратор баз данных отличается от Data Analyst?</h3>
 <p>Data Analyst работает с данными, чтобы находить в них ответы на бизнес-вопросы — строит отчёты и графики. Администратор баз данных (DBA) отвечает за то, чтобы сами данные были доступны, целы и защищены — устанавливает и настраивает СУБД, следит за резервным копированием, оптимизирует скорость запросов, управляет доступами. DBA работает ближе к инфраструктуре, чем к анализу.</p>
 
@@ -156,7 +165,7 @@
 <h3>Можно ли начать в 13–14 лет?</h3>
 <p>Да. PostgreSQL и MySQL бесплатны и устанавливаются на обычный домашний компьютер, а базовый SQL можно начать практиковать прямо в браузере на бесплатных тренажёрах без установки чего-либо.</p>
 
-<h2>Все статьи</h2>
+<h2 id="all-articles">Все статьи</h2>
 <div class="all-articles-acc">
 <details>
 <summary>🧭 Выбор профессии</summary>
@@ -275,6 +284,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Содержание"><div class="toc-t">Содержание</div><a href="#s1">Чем занимается администратор баз данных</a><a href="#s2">Что нужно выучить</a><a href="#s3">Сколько времени нужно</a><a href="#s4">С чего начать прямо сейчас</a><a href="#s5">Бесплатные ресурсы</a><a href="#s6">Сколько зарабатывают</a><a href="#s7">Администрирование баз данных подходит тебе, если...</a></nav><div class="side-cta"><b>Не знаешь, какая профессия тебе подходит?</b><span>Бесплатный тест покажет твоё направление за 10 минут.</span><a href="../">Пройти тест →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/">Тест на профессию</a> · <a href="../glossary-static.html">Глоссарий</a> · <a href="database-administrator-en.html">English</a></p>
 </footer>

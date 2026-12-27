@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>тест профориентации</small></span></a>
+  <nav class="site-nav" aria-label="Меню сайта"><a href="../how-to-use.html">Как работает тест</a><a href="../how-to-choose-ru.html">Как выбрать профессию</a><a href="#all-articles" class="on">Статьи</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/" hreflang="en" title="EN"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>RU</span></a>
+  <a class="hdr-cta" href="../">Пройти тест</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/">← Бесплатный тест на профессию</a>
+<nav class="crumbs" aria-label="Навигация"><a href="../">Главная</a><span aria-hidden="true">›</span><a href="#all-articles">Статьи</a><span aria-hidden="true">›</span><span>Как стать продакт-менеджером</span></nav>
 
 <h1>Как стать продакт-менеджером: гайд для подростков</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-08-14">Обновлено: 14 августа 2026</time></p>
+<p class="meta"><time datetime="2026-08-14">Обновлено: 14 августа 2026</time><span aria-hidden="true">·</span>7 мин чтения</p>
 <p class="subtitle">Product Manager решает не «как это запрограммировать», а «что вообще нужно сделать и зачем». Если тебе интереснее думать о продукте в целом, чем писать код, — читай дальше.</p>
 <div class="tldr"><strong>Коротко:</strong> Product Manager решает, ЧТО и ПОЧЕМУ делает команда — изучает пользователей, расставляет приоритеты и координирует разработчиков и дизайнеров, не программируя сам. Это редко стартовая позиция в IT — чаще в неё приходят из разработки, дизайна или аналитики.</div>
 
@@ -71,7 +80,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти тест →</a>
 </div>
 
-<h2>Чем занимается Product Manager</h2>
+<h2 id="s1">Чем занимается Product Manager</h2>
 <p>Если backend и frontend — кухня и зал ресторана, а UX/UI дизайнер — архитектор здания, то Product Manager — тот, кто решает, какое меню вообще должно быть в этом ресторане и для какой публики:</p>
 <ul>
   <li><strong>Изучает пользователей</strong> — разговаривает с ними, смотрит на данные, ищет реальные проблемы, а не додумывает их сам.</li>
@@ -81,7 +90,7 @@
 </ul>
 <p>PM не пишет код и не рисует макеты сам — его инструмент это вопросы, приоритизация и коммуникация между людьми, которые всё это создают.</p>
 
-<h2>Что нужно выучить</h2>
+<h2 id="s2">Что нужно выучить</h2>
 
 <h3>1. Как выявлять реальные потребности пользователей</h3>
 <p>Пользователи часто просят не то, что им реально нужно. Задача PM — научиться задавать правильные вопросы и смотреть на поведение, а не только слушать пожелания напрямую.</p>
@@ -92,16 +101,16 @@
 <h3>3. Базовое понимание процесса разработки</h3>
 <p>Не обязательно уметь программировать, но полезно понимать, что такое спринт, бэклог и релиз — иначе сложно ставить реалистичные сроки и разговаривать с разработчиками на одном языке.</p>
 
-<h2>Сколько времени нужно</h2>
-<table>
+<h2 id="s3">Сколько времени нужно</h2>
+<div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Этап</th><th>Время</th><th>Результат</th></tr>
   <tr><td>Основы продакт-менеджмента</td><td>1–2 месяца</td><td>Понимаешь роль PM, разницу между PM и Project Manager</td></tr>
   <tr><td>Фреймворки приоритизации и метрики</td><td>2–3 месяца</td><td>Умеешь оценивать идеи и объяснять, почему делаем именно это</td></tr>
   <tr><td>Практика на своих или учебных проектах</td><td>3–4 месяца</td><td>Есть опыт формулирования задач и работы с командой</td></tr>
   <tr><td>Junior-уровень (Associate PM)</td><td>обычно приходят из смежных ролей</td><td>Часто первый шаг — работа разработчиком, дизайнером или аналитиком</td></tr>
-</table>
+</table></div>
 
-<h2>С чего начать прямо сейчас</h2>
+<h2 id="s4">С чего начать прямо сейчас</h2>
 <div class="roadmap">
   <div class="step"><strong>Пройди карту навыков продакт-менеджера</strong> — <a href="https://roadmap.sh/product-manager" target="_blank">roadmap.sh/product-manager</a> — что учить и в каком порядке.</div>
   <div class="step"><strong>Прочитай базовый бесплатный гайд</strong> — <a href="https://www.atlassian.com/agile/product-management" target="_blank">Atlassian: What is Product Management</a> — понятное введение в роль, обязанности и разницу с Project Manager.</div>
@@ -109,7 +118,7 @@
   <div class="step"><strong>Потренируйся на маленьком проекте</strong> — организуй школьное мероприятие или клуб: поговори с участниками, пойми, что им нужно, расставь приоритеты. Это тот же навык, только в миниатюре.</div>
 </div>
 
-<h2>Бесплатные ресурсы</h2>
+<h2 id="s5">Бесплатные ресурсы</h2>
 <ul>
   <li><a href="https://roadmap.sh/product-manager" target="_blank">roadmap.sh/product-manager</a> — карта навыков продакт-менеджера</li>
   <li><a href="https://www.atlassian.com/agile/product-management" target="_blank">Atlassian: What is Product Management</a> — бесплатный базовый гайд по роли</li>
@@ -120,7 +129,7 @@
   <strong>Не путай продакт-менеджера с руководителем проекта.</strong> PM решает, что и зачем делать; Project Manager — как и когда это будет сделано. Это разные роли, и в начале карьеры важно понимать, к какой из них ты на самом деле тянешься.
 </div>
 
-<h2>Сколько зарабатывают</h2>
+<h2 id="s6">Сколько зарабатывают</h2>
 <p>Продакт-менеджмент — одна из самых высокооплачиваемых ролей в IT, но и одна из самых конкурентных, потому что редко бывает стартовой позицией:</p>
 <ul>
   <li><strong>Associate / Junior PM</strong> — начальный уровень, обычно приходят сюда уже имея опыт в разработке, дизайне или аналитике.</li>
@@ -129,7 +138,7 @@
 </ul>
 <p>Поскольку это редко первая работа в IT, многим полезно сначала получить опыт в разработке, дизайне или аналитике данных, а затем перейти в продакт-менеджмент.</p>
 
-<h2>Продакт-менеджмент подходит тебе, если...</h2>
+<h2 id="s7">Продакт-менеджмент подходит тебе, если...</h2>
 <ul>
   <li>Тебе интереснее понять, ПОЧЕМУ продукт устроен именно так, чем как именно он запрограммирован</li>
   <li>Тебе нравится разговаривать с разными людьми и находить общий язык между непохожими точками зрения</li>
@@ -143,7 +152,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти бесплатный тест →</a>
 </div>
 
-<h2>Частые вопросы</h2>
+<h2 id="s8">Частые вопросы</h2>
 <h3>Чем Product Manager отличается от Project Manager?</h3>
 <p>Product Manager решает, ЧТО делать и ПОЧЕМУ — какую проблему пользователя решает продукт, какие функции нужны в первую очередь. Project Manager решает, КАК и КОГДА — координирует команду, следит за сроками и ресурсами. Часто это две разные роли в одной команде, которые тесно работают вместе.</p>
 
@@ -156,7 +165,7 @@
 <h3>Можно ли начать в 13–14 лет?</h3>
 <p>Да, изучать принципы продакт-менеджмента можно бесплатно по открытым материалам уже сейчас. Первая настоящая работа продакт-менеджером обычно начинается позже — эта роль реже бывает стартовой в IT, чаще в неё приходят из разработки, дизайна или аналитики.</p>
 
-<h2>Все статьи</h2>
+<h2 id="all-articles">Все статьи</h2>
 <div class="all-articles-acc">
 <details>
 <summary>🧭 Выбор профессии</summary>
@@ -275,6 +284,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Содержание"><div class="toc-t">Содержание</div><a href="#s1">Чем занимается Product Manager</a><a href="#s2">Что нужно выучить</a><a href="#s3">Сколько времени нужно</a><a href="#s4">С чего начать прямо сейчас</a><a href="#s5">Бесплатные ресурсы</a><a href="#s6">Сколько зарабатывают</a><a href="#s7">Продакт-менеджмент подходит тебе, если...</a></nav><div class="side-cta"><b>Не знаешь, какая профессия тебе подходит?</b><span>Бесплатный тест покажет твоё направление за 10 минут.</span><a href="../">Пройти тест →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/">Тест на профессию</a> · <a href="../glossary-static.html">Глоссарий</a> · <a href="product-manager-en.html">English</a></p>
 </footer>

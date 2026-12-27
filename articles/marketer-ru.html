@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>тест профориентации</small></span></a>
+  <nav class="site-nav" aria-label="Меню сайта"><a href="../how-to-use.html">Как работает тест</a><a href="../how-to-choose-ru.html">Как выбрать профессию</a><a href="#all-articles" class="on">Статьи</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/" hreflang="en" title="EN"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>RU</span></a>
+  <a class="hdr-cta" href="../">Пройти тест</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/">← Бесплатный тест на профессию</a>
+<nav class="crumbs" aria-label="Навигация"><a href="../">Главная</a><span aria-hidden="true">›</span><a href="#all-articles">Статьи</a><span aria-hidden="true">›</span><span>Как стать маркетологом</span></nav>
 
 <h1>Как стать маркетологом: гайд для подростков</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-09-06">Обновлено: 6 сентября 2026</time></p>
+<p class="meta"><time datetime="2026-09-06">Обновлено: 6 сентября 2026</time><span aria-hidden="true">·</span>7 мин чтения</p>
 <p class="subtitle">Маркетолог — человек на стыке творчества и аналитики: придумывает, как рассказать о продукте, и проверяет цифрами, сработало ли это. Это один из самых доступных входов в бизнес-профессии — без диплома, без формального образования, но с сертификатами Google и HubSpot, которые можно получить бесплатно уже сейчас.</p>
 <div class="tldr"><strong>Коротко:</strong> Маркетолог продвигает продукты и бренды, привлекает клиентов и строит стратегию роста, работая на стыке креатива и цифр. Стартовая точка — бесплатные сертификаты Google Ads и основы интернет-маркетинга, а путь до первой стажировки занимает 2–4 месяца.</div>
 
@@ -70,7 +79,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти тест →</a>
 </div>
 
-<h2>Чем занимается маркетолог</h2>
+<h2 id="s1">Чем занимается маркетолог</h2>
 <p>Маркетолог редко «просто придумывает рекламу» — его настоящая работа устроена сложнее и завязана на цифры не меньше, чем на идеи:</p>
 <ul>
   <li><strong>Анализирует рынок и аудиторию</strong> — изучает, кто покупает продукт, что для этих людей важно и чем занимаются конкуренты.</li>
@@ -80,7 +89,7 @@
 </ul>
 <p>Со временем маркетолог начинает лучше всех в компании понимать, кто клиент и что на него влияет — а это прямой путь в бренд-менеджмент, продуктовый маркетинг или руководство маркетинговой командой.</p>
 
-<h2>Что нужно выучить</h2>
+<h2 id="s2">Что нужно выучить</h2>
 
 <h3>1. Основы интернет-маркетинга и рекламы</h3>
 <p>Как устроены рекламные кабинеты Google Ads и Meta Ads, чем контекстная реклама отличается от таргетированной, как работает email-маркетинг и SEO — это база, без которой невозможно спланировать ни одну кампанию.</p>
@@ -91,16 +100,16 @@
 <h3>3. Письмо и презентация идей</h3>
 <p>Умение коротко и убедительно сформулировать, почему продукт стоит купить, и защитить свою идею перед командой — навык, без которого даже отличная стратегия останется незамеченной.</p>
 
-<h2>Сколько времени нужно</h2>
-<table>
+<h2 id="s3">Сколько времени нужно</h2>
+<div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Этап</th><th>Время</th><th>Результат</th></tr>
   <tr><td>Основы интернет-маркетинга</td><td>1 месяц</td><td>Понимаешь, как устроены реклама, email-маркетинг и SEO</td></tr>
   <tr><td>Сертификат Google Ads</td><td>2–4 недели</td><td>Умеешь настраивать и анализировать рекламную кампанию</td></tr>
   <tr><td>Практика на своём проекте</td><td>1–2 месяца</td><td>Есть реальный кейс с цифрами — первое портфолио</td></tr>
   <tr><td>Готовность к первой стажировке</td><td>2–4 месяца суммарно</td><td>Готов к стажировке или позиции Junior Marketer / SMM</td></tr>
-</table>
+</table></div>
 
-<h2>С чего начать прямо сейчас</h2>
+<h2 id="s4">С чего начать прямо сейчас</h2>
 <div class="roadmap">
   <div class="step"><strong>Получи сертификат Google Ads</strong> — <a href="https://skillshop.withgoogle.com/" target="_blank">Google Skillshop</a> — бесплатное официальное обучение и сертификация по Google Ads, Google Analytics и другим инструментам Google.</div>
   <div class="step"><strong>Пройди курс по основам интернет-маркетинга</strong> — <a href="https://academy.hubspot.com/courses/inbound-marketing" target="_blank">HubSpot Academy: Inbound Marketing</a> — бесплатный курс с сертификатом про контент-маркетинг, email и стратегию продвижения.</div>
@@ -108,7 +117,7 @@
   <div class="step"><strong>Создай и продвигай свой проект</strong> — заведи блог, школьный паблик или страницу небольшого проекта и попробуй привлечь первую аудиторию — это лучшее портфолио для старта.</div>
 </div>
 
-<h2>Бесплатные ресурсы</h2>
+<h2 id="s5">Бесплатные ресурсы</h2>
 <ul>
   <li><a href="https://skillshop.withgoogle.com/" target="_blank">Google Skillshop</a> — бесплатные официальные курсы и сертификаты по Google Ads, Google Analytics и другим инструментам</li>
   <li><a href="https://academy.hubspot.com/courses/inbound-marketing" target="_blank">HubSpot Academy: Inbound Marketing</a> — бесплатный курс и сертификат по контент-маркетингу и стратегии продвижения</li>
@@ -120,7 +129,7 @@
   <strong>Собственный проект — лучший старт.</strong> Не обязательно ждать первую работу, чтобы начать практиковаться: школьный паблик, блог или страница в соцсетях, которую ты продвигаешь сам, уже даёт реальные цифры для портфолио — просмотры, подписчиков, вовлечённость.
 </div>
 
-<h2>Сколько зарабатывают</h2>
+<h2 id="s6">Сколько зарабатывают</h2>
 <p>Маркетологи нужны практически любому бизнесу, который что-то продаёт — от небольшого локального бренда до крупной компании:</p>
 <ul>
   <li><strong>Junior Marketer / SMM</strong> — начальный уровень, часто первая стажировка без большого опыта, около $700/мес.</li>
@@ -129,7 +138,7 @@
 </ul>
 <p>Диапазон сильно зависит от страны, отрасли и того, работаешь ли ты в найме или на фрилансе/своих проектах — но входной порог остаётся одним из самых низких среди бизнес-профессий.</p>
 
-<h2>Маркетинг подходит тебе, если...</h2>
+<h2 id="s7">Маркетинг подходит тебе, если...</h2>
 <ul>
   <li>Тебе одинаково интересно и придумывать идеи, и проверять их цифрами</li>
   <li>Ты любишь наблюдать за людьми и понимать, что влияет на их решения</li>
@@ -143,7 +152,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти бесплатный тест →</a>
 </div>
 
-<h2>Частые вопросы</h2>
+<h2 id="s8">Частые вопросы</h2>
 <h3>Чем маркетолог отличается от SMM-специалиста и таргетолога?</h3>
 <p>SMM-специалист и таргетолог отвечают за отдельные каналы — соцсети или рекламные кабинеты. Маркетолог смотрит шире: строит общую стратегию продвижения, решает, какие каналы использовать и в каком порядке, и отвечает за результат в целом. SMM и таргет часто становятся первой специализацией на пути к позиции маркетолога.</p>
 
@@ -156,7 +165,7 @@
 <h3>Можно ли начать в 13–14 лет?</h3>
 <p>Да. Основы маркетинга, рекламы и аналитики можно бесплатно изучать уже сейчас по открытым курсам — а первый реальный опыт с рекламными бюджетами появится позже, когда позволит возраст для подработки или стажировки.</p>
 
-<h2>Все статьи</h2>
+<h2 id="all-articles">Все статьи</h2>
 <div class="all-articles-acc">
 <details>
 <summary>🧭 Выбор профессии</summary>
@@ -275,6 +284,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Содержание"><div class="toc-t">Содержание</div><a href="#s1">Чем занимается маркетолог</a><a href="#s2">Что нужно выучить</a><a href="#s3">Сколько времени нужно</a><a href="#s4">С чего начать прямо сейчас</a><a href="#s5">Бесплатные ресурсы</a><a href="#s6">Сколько зарабатывают</a><a href="#s7">Маркетинг подходит тебе, если...</a></nav><div class="side-cta"><b>Не знаешь, какая профессия тебе подходит?</b><span>Бесплатный тест покажет твоё направление за 10 минут.</span><a href="../">Пройти тест →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/">Тест на профессию</a> · <a href="../glossary-static.html">Глоссарий</a> · <a href="marketer-en.html">English</a></p>
 </footer>

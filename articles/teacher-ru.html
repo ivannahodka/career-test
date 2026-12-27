@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>тест профориентации</small></span></a>
+  <nav class="site-nav" aria-label="Меню сайта"><a href="../how-to-use.html">Как работает тест</a><a href="../how-to-choose-ru.html">Как выбрать профессию</a><a href="#all-articles" class="on">Статьи</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/" hreflang="en" title="EN"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>RU</span></a>
+  <a class="hdr-cta" href="../">Пройти тест</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/">← Бесплатный тест на профессию</a>
+<nav class="crumbs" aria-label="Навигация"><a href="../">Главная</a><span aria-hidden="true">›</span><a href="#all-articles">Статьи</a><span aria-hidden="true">›</span><span>Как стать учителем</span></nav>
 
 <h1>Как стать учителем: гайд для школьников и взрослых</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-10-28">Обновлено: 28 октября 2026</time></p>
+<p class="meta"><time datetime="2026-10-28">Обновлено: 28 октября 2026</time><span aria-hidden="true">·</span>8 мин чтения</p>
 <p class="subtitle">Учитель — одна из немногих профессий, которая нужна всегда и везде: в больших городах и маленьких посёлках, в школах, колледжах и онлайн. Разберём, чем на самом деле занимается учитель, где учиться, можно ли прийти в профессию после другого вуза и с чего начать прямо сейчас.</p>
 <div class="tldr"><strong>Коротко:</strong> чтобы работать учителем в школе, нужно педагогическое образование — педагогический вуз, педколледж (для начальных классов) или переподготовка, если у тебя уже есть другое высшее. Главное в профессии — не только знать свой предмет, но и уметь объяснять, держать внимание класса и находить подход к разным детям. Попробовать себя можно уже сейчас: помогать младшим с учёбой или вести кружок.</div>
 
@@ -70,7 +79,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти тест →</a>
 </div>
 
-<h2>Чем занимается учитель</h2>
+<h2 id="s1">Чем занимается учитель</h2>
 <p>Уроки — это только видимая часть работы. Обычно учитель:</p>
 <ul>
   <li><strong>Готовится к урокам</strong> — продумывает, как объяснить тему, подбирает задания и примеры.</li>
@@ -92,7 +101,7 @@
   <tr><td>Дополнительное образование</td><td>Кружки, студии, лагеря — больше творчества и свободы</td></tr>
 </table></div>
 
-<h2>Где учиться на учителя</h2>
+<h2 id="s2">Где учиться на учителя</h2>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Путь</th><th>Сколько учиться</th><th>Кому подходит</th></tr>
   <tr><td>Педагогический колледж после 9 или 11 класса</td><td>2–4 года</td><td>Тем, кто хочет работать учителем начальных классов, воспитателем или педагогом допобразования</td></tr>
@@ -104,7 +113,7 @@
   <strong>Учитель — частый вариант смены профессии.</strong> Специалист с опытом в своей области — программист, химик, переводчик — часто становится сильным учителем: он знает, как предмет применяется в жизни. Подробнее — в статье <a href="career-change-30-ru.html">как сменить профессию в 30+</a>.
 </div>
 
-<h2>Что нужно уметь</h2>
+<h2 id="s3">Что нужно уметь</h2>
 
 <h3>1. Хорошо знать свой предмет</h3>
 <p>Объяснить можно только то, что понимаешь сам. Учитель должен знать предмет глубже школьной программы — чтобы отвечать на неожиданные вопросы и показывать, зачем это нужно.</p>
@@ -121,7 +130,7 @@
 <h3>5. Работать с цифровыми инструментами</h3>
 <p>Электронные журналы, презентации, онлайн-платформы, а теперь и ИИ-инструменты для подготовки заданий. Современному учителю это нужно почти так же, как мел и доска.</p>
 
-<h2>Сколько времени нужно</h2>
+<h2 id="s4">Сколько времени нужно</h2>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Этап</th><th>Время</th><th>Результат</th></tr>
   <tr><td>Пробы в школе: помощь младшим, кружки, вожатство</td><td>Сейчас, параллельно с учёбой</td><td>Понимаешь, нравится ли тебе работать с детьми</td></tr>
@@ -129,7 +138,7 @@
   <tr><td>Первые годы работы</td><td>2–3 года</td><td>Свои методы, уверенность в классе</td></tr>
 </table></div>
 
-<h2>С чего начать прямо сейчас</h2>
+<h2 id="s5">С чего начать прямо сейчас</h2>
 <div class="roadmap">
   <div class="step"><strong>Помогай младшим с учёбой.</strong> Объясни младшему брату, сестре или однокласснику сложную тему. Это лучший способ понять, нравится ли тебе учить.</div>
   <div class="step"><strong>Разберись, как люди учатся.</strong> <a href="https://www.coursera.org/learn/learning-how-to-learn" target="_blank">Coursera: Learning How to Learn</a> — один из самых популярных онлайн-курсов о том, как работает память и внимание. Бесплатный в режиме аудита.</div>
@@ -137,14 +146,14 @@
   <div class="step"><strong>Попробуй вести занятие.</strong> Кружок, мастер-класс для младших, вожатство в лагере, волонтёрство в детском центре — любая возможность побыть «по ту сторону парты».</div>
 </div>
 
-<h2>Бесплатные ресурсы</h2>
+<h2 id="s6">Бесплатные ресурсы</h2>
 <ul>
   <li><a href="https://www.coursera.org/learn/learning-how-to-learn" target="_blank">Coursera: Learning How to Learn</a> — курс о том, как устроено обучение, бесплатный в режиме аудита</li>
   <li><a href="https://www.khanacademy.org/" target="_blank">Khan Academy</a> — бесплатные видеоуроки, пример понятной подачи материала</li>
   <li><a href="https://www.edutopia.org/" target="_blank">Edutopia</a> — бесплатные статьи и видео для учителей о методиках преподавания (на английском)</li>
 </ul>
 
-<h2>Сколько зарабатывают</h2>
+<h2 id="s7">Сколько зарабатывают</h2>
 <p>Зарплата учителя сильно зависит от страны, региона, нагрузки и вида школы:</p>
 <ul>
   <li><strong>В государственной школе</strong> доход складывается из ставки, надбавок за стаж и категорию, классное руководство и дополнительные часы. Он стабильный, но обычно не самый высокий.</li>
@@ -153,7 +162,7 @@
 </ul>
 <p>Многие учителя совмещают работу в школе с репетиторством или онлайн-преподаванием. Реальные цифры для своего города смотри в вакансиях на сайтах по поиску работы.</p>
 
-<h2>Профессия учителя подходит тебе, если...</h2>
+<h2 id="s8">Профессия учителя подходит тебе, если...</h2>
 <ul>
   <li>Тебе нравится объяснять и ты радуешься, когда другой человек наконец понял</li>
   <li>У тебя есть любимый предмет, о котором можешь говорить часами</li>
@@ -168,7 +177,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти бесплатный тест →</a>
 </div>
 
-<h2>Частые вопросы</h2>
+<h2 id="s9">Частые вопросы</h2>
 <h3>Можно ли стать учителем без педагогического образования?</h3>
 <p>Для работы в школе обычно нужна педагогическая подготовка. Если у тебя уже есть высшее образование по другой специальности, можно пройти профессиональную переподготовку по педагогике — это быстрее, чем второй диплом. Репетитором или преподавателем в онлайн-школе можно работать и без педагогического диплома, но знание методики всё равно сильно помогает.</p>
 
@@ -181,7 +190,7 @@
 <h3>Заменит ли учителей искусственный интеллект?</h3>
 <p>ИИ уже помогает готовить задания и проверять работы, но заменить учителя ему сложно: ученикам нужен человек, который замотивирует, поддержит и поймёт, почему у них не получается. Учителя — одна из профессий, где в ближайшие годы ожидается рост числа рабочих мест. Подробнее — в статье <a href="future-careers-ru.html">профессии будущего и ИИ</a>.</p>
 
-<h2>Все статьи</h2>
+<h2 id="all-articles">Все статьи</h2>
 <div class="all-articles-acc">
 <details>
 <summary>🧭 Выбор профессии</summary>
@@ -301,6 +310,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Содержание"><div class="toc-t">Содержание</div><a href="#s1">Чем занимается учитель</a><a href="#s2">Где учиться на учителя</a><a href="#s3">Что нужно уметь</a><a href="#s4">Сколько времени нужно</a><a href="#s5">С чего начать прямо сейчас</a><a href="#s6">Бесплатные ресурсы</a><a href="#s7">Сколько зарабатывают</a><a href="#s8">Профессия учителя подходит тебе, если...</a></nav><div class="side-cta"><b>Не знаешь, какая профессия тебе подходит?</b><span>Бесплатный тест покажет твоё направление за 10 минут.</span><a href="../">Пройти тест →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/">Тест на профессию</a> · <a href="../glossary-static.html">Глоссарий</a> · <a href="teacher-en.html">English</a></p>
 </footer>

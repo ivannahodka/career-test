@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../en/"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>career orientation test</small></span></a>
+  <nav class="site-nav" aria-label="Site menu"><a href="../how-to-use-en.html">How the test works</a><a href="../how-to-choose-en.html">How to choose a career</a><a href="#all-articles" class="on">Articles</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/en/" hreflang="ru" title="RU"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>EN</span></a>
+  <a class="hdr-cta" href="../en/">Take the test</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/en/">← Free career quiz</a>
+<nav class="crumbs" aria-label="Breadcrumbs"><a href="../en/">Home</a><span aria-hidden="true">›</span><a href="#all-articles">Articles</a><span aria-hidden="true">›</span><span>How to Become a Cybersecurity Specialist</span></nav>
 
 <h1>How to Become a Cybersecurity Specialist: A Beginner's Roadmap</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-10-20">Updated: October 20, 2026</time></p>
+<p class="meta"><time datetime="2026-10-20">Updated: October 20, 2026</time><span aria-hidden="true">·</span>9 min read</p>
 <p class="subtitle">A cybersecurity specialist protects systems, data, and people from hackers and attacks. If you like figuring out how something could be broken into — and how to stop it — keep reading.</p>
 <div class="tldr"><strong>In short:</strong> A cybersecurity specialist protects systems and data from hackers by understanding both how attacks work and how to defend against them. Many start with the CompTIA Security+ certification, and reaching a Junior level usually takes 8-14 months.</div>
 
@@ -71,7 +80,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the quiz →</a>
 </div>
 
-<h2>What a cybersecurity specialist does</h2>
+<h2 id="s1">What a cybersecurity specialist does</h2>
 <p>If DevOps is the restaurant chain's logistics and a Data Analyst studies its receipts and sales, a security specialist is the chain's locksmith and security guard, all in one:</p>
 <ul>
   <li><strong>Checks the locks in advance</strong> — finds weak spots in doors and alarms before a thief does (pentesting, vulnerability research).</li>
@@ -80,20 +89,20 @@
 </ul>
 <p>A developer writes the code that makes the product work. A security specialist checks that this code and the infrastructure around it don't leave openings for an attack.</p>
 
-<h2>What you need to learn</h2>
+<h2 id="s2">What you need to learn</h2>
 
 <h3>1. Computer networks and Linux</h3>
 <p>Before you can hack or defend anything, you need to understand how networks and servers actually work: TCP/IP, DNS, HTTP, and working from the Linux command line. This is the foundation everything else builds on.</p>
 
 <h3>2. Directions within cybersecurity</h3>
 <p>From there, specialization usually splits into a few directions:</p>
-<table>
+<div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Direction</th><th>What you do</th><th>Tools</th></tr>
   <tr><td><strong>Offensive security (pentesting)</strong></td><td>Legally find vulnerabilities, simulate attacks</td><td>Burp Suite, Kali Linux, Metasploit</td></tr>
   <tr><td><strong>Defensive security (blue team)</strong></td><td>Monitor systems, respond to attacks</td><td>SIEM systems, IDS/IPS</td></tr>
   <tr><td><strong>AppSec</strong></td><td>Build security into development from the start</td><td>Code review, static analysis</td></tr>
   <tr><td><strong>GRC / compliance</strong></td><td>Develop security policies, run audits</td><td>Standards like ISO 27001</td></tr>
-</table>
+</table></div>
 <div class="tip"><strong>Tip:</strong> start with networking, Linux, and beginner platforms like TryHackMe — that gives you a feel for both offensive and defensive security before you pick a narrow specialization.</div>
 
 <h3>3. Web application vulnerabilities (OWASP Top 10)</h3>
@@ -102,17 +111,17 @@
 <h3>4. Practice on real (but legal) targets</h3>
 <p>Theory needs to be reinforced with practice right away — on dedicated platforms with intentionally vulnerable systems, where you can legally "break" things and learn without breaking the law.</p>
 
-<h2>How much time it takes</h2>
-<table>
+<h2 id="s3">How much time it takes</h2>
+<div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Stage</th><th>Time</th><th>Result</th></tr>
   <tr><td>Networking + Linux</td><td>2-3 months</td><td>Understand how infrastructure works</td></tr>
   <tr><td>Web vulnerability basics (OWASP Top 10)</td><td>2-3 months</td><td>Spot common vulnerabilities in training labs</td></tr>
   <tr><td>Practice on TryHackMe / Web Security Academy</td><td>2-3 months</td><td>Ready to try real lab challenges and CTFs</td></tr>
   <tr><td>Junior level</td><td>8-14 months total</td><td>Ready for a first job or internship</td></tr>
-</table>
+</table></div>
 <p>Many people in cybersecurity start with the CompTIA Security+ certification — it gives you a structured knowledge base and is valued by employers even without prior experience.</p>
 
-<h2>Where to start right now</h2>
+<h2 id="s4">Where to start right now</h2>
 <div class="roadmap">
   <div class="step"><strong>Get comfortable with networking and Linux</strong> — a basic understanding of TCP/IP and the command line is needed for everything that follows.</div>
   <div class="step"><strong>Do your first labs</strong> — <a href="https://tryhackme.com/" target="_blank">TryHackMe</a> — free, interactive beginner challenges right in the browser.</div>
@@ -122,7 +131,7 @@
   <div class="step"><strong>See the full map</strong> — <a href="https://roadmap.sh/cyber-security" target="_blank">roadmap.sh/cyber-security</a> — what to learn next, and in what order.</div>
 </div>
 
-<h2>Free resources</h2>
+<h2 id="s5">Free resources</h2>
 <ul>
   <li><a href="https://roadmap.sh/cyber-security" target="_blank">roadmap.sh/cyber-security</a> — a full skills roadmap for security specialists</li>
   <li><a href="https://tryhackme.com/" target="_blank">TryHackMe</a> — free interactive labs for beginners</li>
@@ -135,7 +144,7 @@
   <strong>Never try to "hack" real websites or services without permission</strong> — even out of curiosity. All practice should happen on dedicated training platforms like TryHackMe or Web Security Academy, where it's legal and safe.
 </div>
 
-<h2>How much they earn</h2>
+<h2 id="s6">How much they earn</h2>
 <p>Demand for cybersecurity specialists keeps rising steadily — the number of attacks is growing faster than the number of trained defenders:</p>
 <ul>
   <li><strong>Junior</strong> — entry level, usually needs networking basics, Linux, and a certification like Security+.</li>
@@ -144,7 +153,7 @@
 </ul>
 <p>Security specialists are needed in almost every industry — from banking and healthcare to game studios and government agencies.</p>
 
-<h2>Cybersecurity is for you if...</h2>
+<h2 id="s7">Cybersecurity is for you if...</h2>
 <ul>
   <li>You like figuring out how something works so you can understand how it could be broken</li>
   <li>You enjoy puzzles and problems where you have to think like an attacker to stop one</li>
@@ -158,7 +167,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the free quiz →</a>
 </div>
 
-<h2>Frequently Asked Questions</h2>
+<h2 id="s8">Frequently Asked Questions</h2>
 <h3>Is it legal to learn how to hack systems?</h3>
 <p>Yes, if you do it on dedicated training platforms (TryHackMe, Web Security Academy) or with written permission from the system's owner. Hacking someone else's systems without permission is a criminal offense in every country.</p>
 
@@ -171,7 +180,7 @@
 <h3>Can I start at 13-14 years old?</h3>
 <p>Yes. You can start with computer basics, Linux, and networking, and beginner platforms like TryHackMe are designed specifically for people with no prior experience.</p>
 
-<h2>All articles</h2>
+<h2 id="all-articles">All articles</h2>
 <div class="all-articles-acc">
 <details>
 <summary>🧭 Choosing a career</summary>
@@ -284,6 +293,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Contents"><div class="toc-t">Contents</div><a href="#s1">What a cybersecurity specialist does</a><a href="#s2">What you need to learn</a><a href="#s3">How much time it takes</a><a href="#s4">Where to start right now</a><a href="#s5">Free resources</a><a href="#s6">How much they earn</a><a href="#s7">Cybersecurity is for you if...</a><a href="#s8">Frequently Asked Questions</a></nav><div class="side-cta"><b>Not sure which career fits you?</b><span>The free test shows your direction in 10 minutes.</span><a href="../en/">Take the test →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/en/">Career quiz</a> · <a href="../glossary-static.html">Glossary</a> · <a href="cybersecurity-ru.html">Русский</a></p>
 </footer>

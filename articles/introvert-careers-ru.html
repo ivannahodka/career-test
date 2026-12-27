@@ -25,45 +25,54 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>тест профориентации</small></span></a>
+  <nav class="site-nav" aria-label="Меню сайта"><a href="../how-to-use.html">Как работает тест</a><a href="../how-to-choose-ru.html">Как выбрать профессию</a><a href="#all-articles" class="on">Статьи</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/" hreflang="en" title="EN"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>RU</span></a>
+  <a class="hdr-cta" href="../">Пройти тест</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/">← Бесплатный тест на профессию</a>
+<nav class="crumbs" aria-label="Навигация"><a href="../">Главная</a><span aria-hidden="true">›</span><a href="#all-articles">Статьи</a><span aria-hidden="true">›</span><span>Работа для интроверта</span></nav>
 
 <h1>Работа для интроверта: 20 профессий и как выбрать свою</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-10-20">Обновлено: 20 октября 2026</time></p>
+<p class="meta"><time datetime="2026-10-20">Обновлено: 20 октября 2026</time><span aria-hidden="true">·</span>8 мин чтения</p>
 <p class="subtitle">Если после общения с людьми тебе нужно время побыть одному, а лучше всего работается в тишине — это не недостаток, а особенность, которую можно превратить в сильную сторону. Разберём, какие профессии подходят интровертам, сколько в них общения и как найти ту, где тебе будет комфортно.</p>
 <div class="tldr"><strong>Коротко:</strong> интроверту не обязательно избегать людей — важно, чтобы работа давала время на сосредоточенность и не требовала постоянного общения с незнакомыми. Хорошо подходят IT, аналитика, исследования, инженерия, дизайн и работа с текстами. Выбирай не по ярлыку «интроверт», а по тому, сколько и какого общения тебе комфортно.</div>
 
-<h2>Кто такой интроверт на самом деле</h2>
+<h2 id="s1">Кто такой интроверт на самом деле</h2>
 <p>Слова «интроверт» и «экстраверт» ввёл в психологию Карл Юнг. Интроверт направлен больше на свой внутренний мир: мысли, идеи, переживания. Экстраверт — на внешний: людей, события, действия.</p>
 <p>Главное отличие не в том, любит ли человек общаться, а в том, <strong>откуда он берёт энергию</strong>. Экстраверт заряжается в компании, интроверт — в одиночестве или в узком кругу. Поэтому интроверт вполне может быть общительным, выступать на сцене и дружить с кучей людей — просто после этого ему нужно восстановиться.</p>
 <div class="warn">
@@ -76,7 +85,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти тест →</a>
 </div>
 
-<h2>Сильные стороны интровертов в работе</h2>
+<h2 id="s2">Сильные стороны интровертов в работе</h2>
 <ul>
   <li><strong>Глубокая концентрация.</strong> Способность часами работать над одной задачей, не отвлекаясь, — то, что ценится в программировании, науке и аналитике.</li>
   <li><strong>Внимание к деталям.</strong> Интроверты часто замечают ошибки и нюансы, которые другие пропускают.</li>
@@ -85,7 +94,7 @@
   <li><strong>Самостоятельность.</strong> Им комфортно работать без постоянного контроля и долго разбираться в проблеме самому.</li>
 </ul>
 
-<h2>Профессии для интроверта по направлениям</h2>
+<h2 id="s3">Профессии для интроверта по направлениям</h2>
 
 <h3>💻 IT и технологии</h3>
 <ul>
@@ -127,7 +136,7 @@
   <li><a href="business-analyst-ru.html">Бизнес-аналитик</a> — разбирается, как устроены процессы в компании, и предлагает улучшения. Общения больше, чем у аналитика данных, но оно спокойное и по делу.</li>
 </ul>
 
-<h2>Сколько общения в разных профессиях</h2>
+<h2 id="s4">Сколько общения в разных профессиях</h2>
 <p>У каждого интроверта своя «норма» общения. Эта таблица поможет прикинуть, что тебе ближе:</p>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Профессия</th><th>Общение</th><th>Какое</th></tr>
@@ -142,7 +151,7 @@
   <strong>Важно не только «сколько», но и «какое».</strong> Многим интровертам тяжело даются толпы, шумные офисы и разговоры с незнакомыми, но легко — глубокий разговор один на один. Поэтому, например, психолог или репетитор могут отлично подойти интроверту, хотя работа построена на общении.
 </div>
 
-<h2>Профессии, где интроверту может быть непросто</h2>
+<h2 id="s5">Профессии, где интроверту может быть непросто</h2>
 <p>Это не запрет — интроверты успешно работают и здесь, просто стоит понимать, что такая работа будет сильнее утомлять:</p>
 <ul>
   <li><a href="sales-ru.html">Менеджер по продажам</a> — много звонков и встреч с незнакомыми людьми каждый день.</li>
@@ -152,7 +161,7 @@
 </ul>
 <p>Если тебя тянет в одну из этих сфер — не отказывайся сразу. Обрати внимание на роли, где меньше «фронтового» общения: например, в маркетинге можно стать аналитиком или контент-специалистом, а не работать на переговорах.</p>
 
-<h2>Как выбрать профессию интроверту: 4 шага</h2>
+<h2 id="s6">Как выбрать профессию интроверту: 4 шага</h2>
 <div class="roadmap">
   <div class="step"><strong>Проверь, где ты на шкале.</strong> Вспомни, что тебя заряжает, а что утомляет: вечеринка с друзьями, день в одиночестве, разговор один на один. Возможно, ты амбиверт, и выбор шире, чем кажется.</div>
   <div class="step"><strong>Пойми, какое общение тебе комфортно.</strong> Письменное или устное, с близкими или с незнакомыми, в маленькой команде или в большой компании.</div>
@@ -165,7 +174,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти бесплатный тест →</a>
 </div>
 
-<h2>Частые вопросы</h2>
+<h2 id="s7">Частые вопросы</h2>
 <h3>Какая самая подходящая профессия для интроверта?</h3>
 <p>Одной лучшей нет. Чаще всего интровертам комфортно в IT (разработка, аналитика, тестирование), науке, инженерии, дизайне и работе с текстами — там много сосредоточенной самостоятельной работы. Но решают ещё интересы и способности, поэтому лучше начать с теста профориентации.</p>
 
@@ -178,7 +187,7 @@
 <h3>Подходит ли интроверту удалённая работа?</h3>
 <p>Часто да: меньше шума, меньше спонтанных разговоров, больше контроля над своим временем. Но и интровертам нужно общение — полная изоляция со временем может утомлять. Хороший вариант — гибридный формат или удалёнка с регулярными созвонами с командой.</p>
 
-<h2>Все статьи</h2>
+<h2 id="all-articles">Все статьи</h2>
 <div class="all-articles-acc">
 <details open>
 <summary>🧭 Выбор профессии</summary>
@@ -298,6 +307,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Содержание"><div class="toc-t">Содержание</div><a href="#s1">Кто такой интроверт на самом деле</a><a href="#s2">Сильные стороны интровертов в работе</a><a href="#s3">Профессии для интроверта по направлениям</a><a href="#s4">Сколько общения в разных профессиях</a><a href="#s5">Профессии, где интроверту может быть непросто</a><a href="#s6">Как выбрать профессию интроверту: 4 шага</a></nav><div class="side-cta"><b>Не знаешь, какая профессия тебе подходит?</b><span>Бесплатный тест покажет твоё направление за 10 минут.</span><a href="../">Пройти тест →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/">Тест на профессию</a> · <a href="../glossary-static.html">Глоссарий</a> · <a href="introvert-careers-en.html">English</a></p>
 </footer>

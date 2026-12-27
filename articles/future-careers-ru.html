@@ -25,46 +25,55 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>тест профориентации</small></span></a>
+  <nav class="site-nav" aria-label="Меню сайта"><a href="../how-to-use.html">Как работает тест</a><a href="../how-to-choose-ru.html">Как выбрать профессию</a><a href="#all-articles" class="on">Статьи</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/" hreflang="en" title="EN"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>RU</span></a>
+  <a class="hdr-cta" href="../">Пройти тест</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/">← Бесплатный тест на профессию</a>
+<nav class="crumbs" aria-label="Навигация"><a href="../">Главная</a><span aria-hidden="true">›</span><a href="#all-articles">Статьи</a><span aria-hidden="true">›</span><span>Профессии будущего</span></nav>
 
 <h1>Профессии будущего: что будет востребовано до 2030 года и как на это влияет ИИ</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-11-11">Обновлено: 11 ноября 2026</time></p>
+<p class="meta"><time datetime="2026-11-11">Обновлено: 11 ноября 2026</time><span aria-hidden="true">·</span>8 мин чтения</p>
 <p class="subtitle">Искусственный интеллект меняет рынок труда быстрее, чем когда-либо: одни задачи автоматизируются, другие профессии растут. Разберём, какие профессии будут нужны в ближайшие годы, какие сокращаются, какие навыки ценятся больше всего — и как выбрать направление, не гоняясь за модой.</p>
 <p><em>Обновлено: октябрь 2026</em></p>
 <div class="tldr"><strong>Коротко:</strong> быстрее всего растёт спрос на специалистов по данным, ИИ, кибербезопасности и разработке, а в абсолютных числах — на работников ухода, образования, строительства и логистики. Сокращаются рутинные офисные профессии. ИИ чаще меняет задачи внутри профессии, чем полностью её заменяет, поэтому важнее всего аналитическое мышление, гибкость и умение постоянно учиться.</div>
 
-<h2>Что происходит с рынком труда</h2>
+<h2 id="s1">Что происходит с рынком труда</h2>
 <p>Каждые несколько лет Всемирный экономический форум публикует доклад <a href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/" target="_blank">Future of Jobs</a> — опрос более тысячи крупных работодателей по всему миру. Согласно докладу 2025 года, к 2030 году:</p>
 <ul>
   <li>появится около <strong>170 миллионов</strong> новых рабочих мест;</li>
@@ -79,7 +88,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти тест →</a>
 </div>
 
-<h2>Профессии, которые растут быстрее всего</h2>
+<h2 id="s2">Профессии, которые растут быстрее всего</h2>
 <p>По темпу роста лидируют технологические профессии:</p>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Профессия</th><th>Почему растёт</th></tr>
@@ -102,7 +111,7 @@
   <li><strong>Логистика и торговля</strong> — водители доставки, продавцы, сельскохозяйственные работники.</li>
 </ul>
 
-<h2>Профессии, которые сокращаются</h2>
+<h2 id="s3">Профессии, которые сокращаются</h2>
 <p>Быстрее всего уменьшается спрос на рутинные задачи, которые легко автоматизировать:</p>
 <ul>
   <li>кассиры и операционисты банков;</li>
@@ -115,7 +124,7 @@
   <strong>«Сокращается» не значит «исчезнет завтра».</strong> В докладе в число сокращающихся попали и графические дизайнеры — генеративный ИИ берёт на себя простые макеты и баннеры. Но спрос на сильных дизайнеров, которые понимают задачу бизнеса, создают фирменный стиль и умеют работать с ИИ-инструментами, никуда не делся. Меняется не сама профессия, а то, что от неё ждут. Подробнее — в статье <a href="graphic-designer-ru.html">как стать графическим дизайнером</a>.
 </div>
 
-<h2>Как ИИ меняет профессии</h2>
+<h2 id="s4">Как ИИ меняет профессии</h2>
 <p>ИИ редко заменяет профессию целиком — чаще он забирает отдельные задачи. Программист пишет код быстрее с помощью ИИ-ассистента, но по-прежнему решает, что и зачем строить. Маркетолог генерирует варианты текстов, но выбирает стратегию сам. Врач получает подсказки при чтении снимков, но ставит диагноз и общается с пациентом.</p>
 <p>Отсюда простое правило: <strong>чем больше в работе рутины по шаблону, тем сильнее она изменится</strong>. А чем больше в ней живого общения, ответственности за решения, творчества и работы руками в непредсказуемых условиях, тем она устойчивее.</p>
 <div style="overflow-x:auto" tabindex="0"><table>
@@ -127,7 +136,7 @@
 </table></div>
 <p>ИИ меняет и <a href="cybersecurity-ru.html">кибербезопасность</a>: нейросети уже помогают находить уязвимости в программах, а специалистам приходится проверять их находки и защищаться от атак, где ИИ используют злоумышленники. Разборы таких случаев выходят в Telegram-канале <a href="https://t.me/bug_v_matrice" target="_blank" rel="noopener">«Баг в матрице»</a>.</p>
 
-<h2>Навыки будущего</h2>
+<h2 id="s5">Навыки будущего</h2>
 <p>Работодатели в докладе называют самым важным навыком <strong>аналитическое мышление</strong>. Дальше идут:</p>
 <ul>
   <li><strong>Устойчивость, гибкость и адаптивность</strong> — спокойно переживать перемены и быстро перестраиваться.</li>
@@ -137,7 +146,7 @@
 </ul>
 <p>А быстрее всего растёт спрос на <strong>навыки работы с ИИ и большими данными</strong>, сетями и кибербезопасностью, а также общую <strong>технологическую грамотность</strong>. Это нужно не только айтишникам: умение пользоваться ИИ-инструментами пригодится и учителю, и юристу, и дизайнеру.</p>
 
-<h2>Как выбрать профессию с прицелом на будущее</h2>
+<h2 id="s6">Как выбрать профессию с прицелом на будущее</h2>
 <div class="roadmap">
   <div class="step"><strong>Начни с себя, а не с рейтинга.</strong> Самая востребованная профессия не принесёт успеха, если она тебе неинтересна. Пройди <a href="https://ivannahodka.github.io/career-test/">тест профориентации</a>, чтобы понять, какие направления тебе ближе.</div>
   <div class="step"><strong>Посмотри, как ИИ меняет выбранную сферу.</strong> Какие задачи там уже автоматизируют, а какие остаются за человеком? Целься в ту часть работы, где нужен человек.</div>
@@ -151,7 +160,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти бесплатный тест →</a>
 </div>
 
-<h2>Частые вопросы</h2>
+<h2 id="s7">Частые вопросы</h2>
 <h3>Какие профессии заменит искусственный интеллект?</h3>
 <p>В первую очередь те, где много однотипных задач по шаблону: ввод данных, работа кассира, простая бухгалтерская и секретарская работа, типовые тексты и макеты. Но чаще ИИ не заменяет профессию целиком, а меняет её: часть задач автоматизируется, а человек занимается более сложной работой.</p>
 
@@ -164,7 +173,7 @@
 <h3>Что учить школьнику, чтобы не остаться без работы?</h3>
 <p>Математику и логику — для аналитического мышления. Английский — на нём большая часть знаний и инструментов. Основы работы с ИИ и данными. И «человеческие» навыки: говорить, писать, работать в команде. А главное — выбрать направление, которое тебе интересно, потому что учиться придётся постоянно.</p>
 
-<h2>Все статьи</h2>
+<h2 id="all-articles">Все статьи</h2>
 <div class="all-articles-acc">
 <details open>
 <summary>🧭 Выбор профессии</summary>
@@ -284,6 +293,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Содержание"><div class="toc-t">Содержание</div><a href="#s1">Что происходит с рынком труда</a><a href="#s2">Профессии, которые растут быстрее всего</a><a href="#s3">Профессии, которые сокращаются</a><a href="#s4">Как ИИ меняет профессии</a><a href="#s5">Навыки будущего</a><a href="#s6">Как выбрать профессию с прицелом на будущее</a></nav><div class="side-cta"><b>Не знаешь, какая профессия тебе подходит?</b><span>Бесплатный тест покажет твоё направление за 10 минут.</span><a href="../">Пройти тест →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/">Тест на профессию</a> · <a href="../glossary-static.html">Глоссарий</a> · <a href="future-careers-en.html">English</a></p>
 </footer>

@@ -25,45 +25,54 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>тест профориентации</small></span></a>
+  <nav class="site-nav" aria-label="Меню сайта"><a href="../how-to-use.html">Как работает тест</a><a href="../how-to-choose-ru.html">Как выбрать профессию</a><a href="#all-articles" class="on">Статьи</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/" hreflang="en" title="EN"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>RU</span></a>
+  <a class="hdr-cta" href="../">Пройти тест</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/">← Бесплатный тест на профессию</a>
+<nav class="crumbs" aria-label="Навигация"><a href="../">Главная</a><span aria-hidden="true">›</span><a href="#all-articles">Статьи</a><span aria-hidden="true">›</span><span>Нужны ли программисты в эпоху вайбкодинга?</span></nav>
 
 <h1>Нужны ли программисты в эпоху вайбкодинга?</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-12-27">Обновлено: 27 декабря 2026</time></p>
+<p class="meta"><time datetime="2026-12-27">Обновлено: 27 декабря 2026</time><span aria-hidden="true">·</span>7 мин чтения</p>
 <p class="subtitle">Сегодня человек без технического образования может описать идею словами, и ИИ за вечер соберёт ему работающее приложение. Это называют вайбкодингом. Отсюда вопрос, который волнует многих школьников и родителей: есть ли смысл учиться на программиста, если код всё равно будет писать ИИ? Разберёмся спокойно — что ИИ уже умеет, где он ломается и что это значит для тех, кто выбирает профессию.</p>
 <div class="tldr"><strong>Коротко:</strong> вайбкодинг сильно упростил создание простых программ, и некоторые задачи начинающих программистов действительно забирает ИИ. Но сложные, надёжные и безопасные системы по-прежнему требуют людей, которые понимают, как всё устроено. Профессия не исчезает, а меняется: меньше набора кода, больше проектирования, проверки и ответственности. Учиться программированию по-прежнему имеет смысл — но учиться нужно иначе.</div>
 
-<h2>Что такое вайбкодинг</h2>
+<h2 id="s1">Что такое вайбкодинг</h2>
 <p>Слово «вайбкодинг» (от английского vibe coding) появилось в 2025 году: так стали называть подход, когда человек описывает, что хочет получить, обычными словами, а ИИ сам пишет код. Автор не вчитывается в каждую строчку, а смотрит на результат: работает — хорошо, не работает — просит ИИ исправить.</p>
 <p>С помощью такого подхода уже сейчас:</p>
 <ul>
@@ -78,7 +87,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти тест →</a>
 </div>
 
-<h2>Где вайбкодинг ломается</h2>
+<h2 id="s2">Где вайбкодинг ломается</h2>
 <p>Сделать прототип и сделать продукт, которым каждый день пользуются тысячи людей, — это разные задачи. Именно на этой разнице и держится профессия программиста:</p>
 <ul>
   <li><strong>Сложность.</strong> Когда проект растёт, код, который никто не понимает, превращается в лабиринт. Исправить одну ошибку и не создать три новых становится всё труднее.</li>
@@ -89,7 +98,7 @@
 </ul>
 <div class="tip"><strong>Простое сравнение:</strong> с хорошим конструктором любой соберёт домик для дачи. Но строить многоэтажный дом всё равно будут инженеры — и чем мощнее инструменты, тем больше они успевают построить.</div>
 
-<h2>Аргументы обеих сторон</h2>
+<h2 id="s3">Аргументы обеих сторон</h2>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>«Программисты скоро будут не нужны»</th><th>«Программисты будут нужны»</th></tr>
   <tr><td>ИИ уже пишет большую часть простого кода</td><td>Простой код — это лишь часть работы; сложные системы требуют понимания</td></tr>
@@ -99,7 +108,7 @@
 </table></div>
 <p>Честный ответ: никто точно не знает, как будет выглядеть профессия через 10 лет. Но похоже, что программисты не исчезнут, а их работа сместится от «писать код» к «понимать задачу, проектировать решение и отвечать за результат».</p>
 
-<h2>Что уже меняется в работе программиста</h2>
+<h2 id="s4">Что уже меняется в работе программиста</h2>
 <ul>
   <li><strong>Меньше набора кода, больше чтения и проверки.</strong> Программист всё чаще читает, проверяет и исправляет то, что написал ИИ.</li>
   <li><strong>Важнее постановка задачи.</strong> Кто чётко понимает, что нужно сделать, получает от ИИ хороший результат.</li>
@@ -109,7 +118,7 @@
 </ul>
 <p>Эти же изменения затрагивают и соседние профессии — <a href="qa-engineer-ru.html">тестировщиков</a>, <a href="cybersecurity-ru.html">специалистов по кибербезопасности</a>, <a href="ai-ml-engineer-ru.html">AI/ML-инженеров</a>. Многие из них, наоборот, становятся нужнее: кто-то должен проверять, что сгенерированные программы работают правильно и безопасно.</p>
 
-<h2>Стоит ли сейчас учиться программированию</h2>
+<h2 id="s5">Стоит ли сейчас учиться программированию</h2>
 <p>Если тебе интересно, как устроены программы, — да. Но учиться стоит с учётом новых условий:</p>
 <ul>
   <li><strong>Учи основы, а не только «как попросить ИИ».</strong> Тот, кто понимает, как работает код, всегда сможет проверить ИИ. Тот, кто не понимает, зависит от него.</li>
@@ -120,7 +129,7 @@
 </ul>
 <p>Подробно о том, как войти в профессию, — в статье <a href="programmer-ru.html">как стать программистом</a>.</p>
 
-<h2>Вайбкодинг — навык для всех</h2>
+<h2 id="s6">Вайбкодинг — навык для всех</h2>
 <p>Интересный побочный эффект: умение собрать себе программу с помощью ИИ становится полезным не только программистам. Маркетолог может сделать себе отчёт, учитель — тренажёр для учеников, врач — удобную таблицу для записи пациентов. Поэтому базовое понимание программирования пригодится почти в любой профессии, даже если ты не собираешься становиться разработчиком.</p>
 
 <div class="cta-block">
@@ -128,7 +137,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти бесплатный тест →</a>
 </div>
 
-<h2>Частые вопросы</h2>
+<h2 id="s7">Частые вопросы</h2>
 <h3>Есть ли смысл учиться на программиста, если ИИ пишет код?</h3>
 <p>Да, если тебе это интересно. ИИ забирает простую рутину, но людям остаются проектирование, проверка, безопасность и ответственность за результат. Только учиться нужно с прицелом на понимание, а не на механическое написание кода, и сразу осваивать работу с ИИ.</p>
 
@@ -141,7 +150,7 @@
 <h3>Что будет с начинающими программистами?</h3>
 <p>Им стало сложнее: простых задач для новичков меньше. Поэтому важно не просто пройти курс, а показать реальные проекты, разобраться в основах глубже и научиться использовать ИИ, чтобы делать больше. Тем, кто это делает, по-прежнему удаётся найти первую работу.</p>
 
-<h2>Все статьи</h2>
+<h2 id="all-articles">Все статьи</h2>
 <div class="all-articles-acc">
 <details>
 <summary>🧭 Выбор профессии</summary>
@@ -261,6 +270,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Содержание"><div class="toc-t">Содержание</div><a href="#s1">Что такое вайбкодинг</a><a href="#s2">Где вайбкодинг ломается</a><a href="#s3">Аргументы обеих сторон</a><a href="#s4">Что уже меняется в работе программиста</a><a href="#s5">Стоит ли сейчас учиться программированию</a><a href="#s6">Вайбкодинг — навык для всех</a></nav><div class="side-cta"><b>Не знаешь, какая профессия тебе подходит?</b><span>Бесплатный тест покажет твоё направление за 10 минут.</span><a href="../">Пройти тест →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/">Тест на профессию</a> · <a href="../glossary-static.html">Глоссарий</a> · <a href="vibe-coding-en.html">English</a></p>
 </footer>

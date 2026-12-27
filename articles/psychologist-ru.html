@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>тест профориентации</small></span></a>
+  <nav class="site-nav" aria-label="Меню сайта"><a href="../how-to-use.html">Как работает тест</a><a href="../how-to-choose-ru.html">Как выбрать профессию</a><a href="#all-articles" class="on">Статьи</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/" hreflang="en" title="EN"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>RU</span></a>
+  <a class="hdr-cta" href="../">Пройти тест</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/">← Бесплатный тест на профессию</a>
+<nav class="crumbs" aria-label="Навигация"><a href="../">Главная</a><span aria-hidden="true">›</span><a href="#all-articles">Статьи</a><span aria-hidden="true">›</span><span>Как стать психологом</span></nav>
 
 <h1>Как стать психологом: гайд для подростков и взрослых</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-11-17">Обновлено: 17 ноября 2026</time></p>
+<p class="meta"><time datetime="2026-11-17">Обновлено: 17 ноября 2026</time><span aria-hidden="true">·</span>8 мин чтения</p>
 <p class="subtitle">Психолог помогает людям разобраться в себе, справиться с трудностями и лучше понимать других. Это одна из самых популярных профессий среди тех, кому интересны люди, — но путь в неё длиннее, чем кажется по видео в соцсетях. Разберём, чем на самом деле занимается психолог, где учиться, сколько это занимает и с чего начать уже сейчас.</p>
 <div class="tldr"><strong>Коротко:</strong> чтобы работать психологом, нужно профильное высшее образование — бакалавриат по психологии или переподготовка, если у тебя уже есть другой диплом. Дальше выбираешь направление: консультирование, школа, клиника, HR, исследования. Для консультирования важны практика под руководством опытного специалиста (супервизия) и постоянное обучение.</div>
 
@@ -70,7 +79,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти тест →</a>
 </div>
 
-<h2>Психолог, психотерапевт и психиатр — в чём разница</h2>
+<h2 id="s1">Психолог, психотерапевт и психиатр — в чём разница</h2>
 <p>Эти профессии часто путают, хотя они заметно отличаются:</p>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th></th><th>Психолог</th><th>Психотерапевт</th><th>Психиатр</th></tr>
@@ -80,7 +89,7 @@
 </table></div>
 <p>В разных странах эти слова закреплены законом по-разному. Например, в России «психотерапевт» официально — врачебная специальность. Поэтому перед поступлением стоит проверить, какие требования действуют там, где ты собираешься работать. Если тебе ближе медицинский путь, читай статью <a href="psychiatrist-ru.html">как стать психиатром</a>.</p>
 
-<h2>Чем занимается психолог</h2>
+<h2 id="s2">Чем занимается психолог</h2>
 <p>У психологии много направлений, и работа в них сильно отличается:</p>
 <ul>
   <li><strong>Психолог-консультант</strong> — помогает клиентам на индивидуальных или семейных встречах: тревога, отношения, кризисы, выбор жизненного пути.</li>
@@ -91,7 +100,7 @@
   <li><strong>UX-исследователь</strong> — изучает, как люди пользуются приложениями и сайтами. Психологическое образование здесь отличная база.</li>
 </ul>
 
-<h2>Что нужно выучить</h2>
+<h2 id="s3">Что нужно выучить</h2>
 
 <h3>1. Основы психологии</h3>
 <p>Общая психология, психология развития, социальная психология, психология личности. Это фундамент: как устроены восприятие, память, эмоции, мотивация и как человек меняется с возрастом.</p>
@@ -105,7 +114,7 @@
 <h3>4. Метод работы</h3>
 <p>Консультанты обычно осваивают один или несколько подходов: когнитивно-поведенческую терапию (КПТ), гештальт, психоанализ, системную семейную терапию и другие. Обучение методу идёт уже после базового образования.</p>
 
-<h2>Сколько времени нужно</h2>
+<h2 id="s4">Сколько времени нужно</h2>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Этап</th><th>Время</th><th>Результат</th></tr>
   <tr><td>Бакалавриат по психологии</td><td>4 года</td><td>Базовое психологическое образование, можно работать по ряду направлений</td></tr>
@@ -117,7 +126,7 @@
   <strong>Короткие курсы не делают психологом.</strong> Курс на пару месяцев может дать интересные знания, но не заменяет профильное образование. Работать с людьми в трудной ситуации без подготовки — риск и для клиента, и для тебя.
 </div>
 
-<h2>С чего начать прямо сейчас</h2>
+<h2 id="s5">С чего начать прямо сейчас</h2>
 <div class="roadmap">
   <div class="step"><strong>Пройди вводный курс.</strong> <a href="https://www.coursera.org/learn/introduction-psychology" target="_blank">Coursera: Introduction to Psychology (Yale)</a> — понятный курс от Йельского университета, бесплатный в режиме аудита.</div>
   <div class="step"><strong>Почитай учебник.</strong> <a href="https://openstax.org/details/books/psychology-2e" target="_blank">OpenStax: Psychology 2e</a> — полный бесплатный учебник по психологии на английском.</div>
@@ -125,7 +134,7 @@
   <div class="step"><strong>Попробуй на практике.</strong> Волонтёрство, школьная служба медиации, помощь младшим в учёбе — всё, где нужно внимательно слушать и поддерживать людей.</div>
 </div>
 
-<h2>Бесплатные ресурсы</h2>
+<h2 id="s6">Бесплатные ресурсы</h2>
 <ul>
   <li><a href="https://www.coursera.org/learn/introduction-psychology" target="_blank">Coursera: Introduction to Psychology (Yale)</a> — вводный курс по основам психологии, бесплатный в режиме аудита</li>
   <li><a href="https://www.coursera.org/learn/the-science-of-well-being" target="_blank">Coursera: The Science of Well-Being (Yale)</a> — популярный курс о том, что на самом деле делает людей счастливее</li>
@@ -137,7 +146,7 @@
   <strong>Обрати внимание на биологию и математику.</strong> Психологию часто представляют как «разговоры о чувствах», но в учёбе много физиологии мозга и статистики. Если эти предметы даются тебе нормально, учиться будет заметно легче.
 </div>
 
-<h2>Сколько зарабатывают</h2>
+<h2 id="s7">Сколько зарабатывают</h2>
 <p>Доход психолога сильно зависит от направления, страны и формата работы:</p>
 <ul>
   <li><strong>В штате</strong> — школа, больница, компания — платят фиксированную зарплату. Обычно стартовый доход скромный, зато стабильный и с опытом растёт.</li>
@@ -146,7 +155,7 @@
 </ul>
 <p>Чтобы понять реальные цифры, посмотри вакансии психологов в своём городе на сайтах по поиску работы.</p>
 
-<h2>Психология подходит тебе, если...</h2>
+<h2 id="s8">Психология подходит тебе, если...</h2>
 <ul>
   <li>Тебе искренне интересно, почему люди поступают так, а не иначе</li>
   <li>Ты умеешь внимательно слушать и не спешишь давать советы</li>
@@ -161,7 +170,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти бесплатный тест →</a>
 </div>
 
-<h2>Частые вопросы</h2>
+<h2 id="s9">Частые вопросы</h2>
 <h3>Можно ли стать психологом без высшего образования?</h3>
 <p>Как правило, нет. Для работы психологом нужно профильное высшее образование: бакалавриат или магистратура по психологии, либо профессиональная переподготовка, если у тебя уже есть другой диплом о высшем образовании. Короткие онлайн-курсы без этой базы не дают права работать психологом.</p>
 
@@ -174,7 +183,7 @@
 <h3>Подходит ли профессия психолога интроверту?</h3>
 <p>Часто да. Работа психолога — это обычно глубокие разговоры один на один, а не шумные встречи, и многим интровертам такой формат комфортен. Главное — оставлять время на восстановление между сессиями. Больше вариантов — в статье <a href="introvert-careers-ru.html">профессии для интроверта</a>.</p>
 
-<h2>Все статьи</h2>
+<h2 id="all-articles">Все статьи</h2>
 <div class="all-articles-acc">
 <details>
 <summary>🧭 Выбор профессии</summary>
@@ -294,6 +303,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Содержание"><div class="toc-t">Содержание</div><a href="#s1">Психолог, психотерапевт и психиатр — в чём разница</a><a href="#s2">Чем занимается психолог</a><a href="#s3">Что нужно выучить</a><a href="#s4">Сколько времени нужно</a><a href="#s5">С чего начать прямо сейчас</a><a href="#s6">Бесплатные ресурсы</a><a href="#s7">Сколько зарабатывают</a><a href="#s8">Психология подходит тебе, если...</a></nav><div class="side-cta"><b>Не знаешь, какая профессия тебе подходит?</b><span>Бесплатный тест покажет твоё направление за 10 минут.</span><a href="../">Пройти тест →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/">Тест на профессию</a> · <a href="../glossary-static.html">Глоссарий</a> · <a href="psychologist-en.html">English</a></p>
 </footer>

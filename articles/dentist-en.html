@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../en/"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>career orientation test</small></span></a>
+  <nav class="site-nav" aria-label="Site menu"><a href="../how-to-use-en.html">How the test works</a><a href="../how-to-choose-en.html">How to choose a career</a><a href="#all-articles" class="on">Articles</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/en/" hreflang="ru" title="RU"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>EN</span></a>
+  <a class="hdr-cta" href="../en/">Take the test</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/en/">← Free career test</a>
+<nav class="crumbs" aria-label="Breadcrumbs"><a href="../en/">Home</a><span aria-hidden="true">›</span><a href="#all-articles">Articles</a><span aria-hidden="true">›</span><span>How to Become a Dentist</span></nav>
 
 <h1>How to Become a Dentist: Education, Specialties and First Steps</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-11-07">Updated: November 7, 2026</time></p>
+<p class="meta"><time datetime="2026-11-07">Updated: November 7, 2026</time><span aria-hidden="true">·</span>9 min read</p>
 <p class="subtitle">A dentist is a doctor who treats teeth, gums and the whole mouth. It's one of the most in-demand healthcare careers — everyone needs a dentist, from young children to older adults. Here's how dentistry differs from other medical careers, how long training takes in the US, UK and India, which specialties exist and how to tell in high school whether it suits you.</p>
 <div class="tldr"><strong>In short:</strong> to become a dentist you need a dental degree — a DDS or DMD in the US after college, or a BDS in the UK and India. Training usually takes about 5–8 years in total, plus more for specialties such as orthodontics or oral surgery. Chemistry and biology matter most for admission. Beyond knowledge, you need steady hands and the ability to put anxious patients at ease.</div>
 
@@ -70,7 +79,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the test →</a>
 </div>
 
-<h2>What a dentist does</h2>
+<h2 id="s1">What a dentist does</h2>
 <ul>
   <li><strong>Examines and diagnoses</strong> — finds cavities, gum disease and bite problems, reads X-rays.</li>
   <li><strong>Treats teeth</strong> — places fillings, performs root canals, removes tartar.</li>
@@ -80,7 +89,7 @@
   <li><strong>Prevents problems</strong> — teaches patients how to care for their teeth and does professional cleanings.</li>
 </ul>
 
-<h2>Types of dentists</h2>
+<h2 id="s2">Types of dentists</h2>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Specialty</th><th>What they do</th></tr>
   <tr><td>General dentist</td><td>Handles most everyday care: cavities, fillings, cleanings, check-ups</td></tr>
@@ -92,7 +101,7 @@
   <tr><td>Periodontist</td><td>Treats gum disease and the tissues around the teeth</td></tr>
 </table></div>
 
-<h2>Training paths by country</h2>
+<h2 id="s3">Training paths by country</h2>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th></th><th>🇺🇸 United States</th><th>🇬🇧 United Kingdom</th><th>🇮🇳 India</th></tr>
   <tr><td>Before dental school</td><td>Bachelor's degree with science prerequisites, then the DAT exam</td><td>Entry from school with A-levels (usually chemistry and biology) and an admissions test</td><td>Class 12 with physics, chemistry and biology, then the NEET exam</td></tr>
@@ -106,7 +115,7 @@
   <strong>There are shorter routes into dentistry.</strong> Dental hygienists, dental assistants and dental technicians (who make crowns and dentures in a lab) train for much less time. These roles let you work in dental care sooner — and test whether you'd enjoy becoming a dentist later.
 </div>
 
-<h2>How dentistry differs from other medical careers</h2>
+<h2 id="s4">How dentistry differs from other medical careers</h2>
 <ul>
   <li><strong>Training is often a little shorter</strong> than for many medical specialties.</li>
   <li><strong>The work is mostly hands-on.</strong> Many describe dentistry as precision craftsmanship.</li>
@@ -115,7 +124,7 @@
   <li><strong>A specific physical load</strong> — long hours in one position strain the back, neck and eyes.</li>
 </ul>
 
-<h2>What you need to be good at</h2>
+<h2 id="s5">What you need to be good at</h2>
 <ul>
   <li><strong>Steady hands and fine motor skills.</strong> You work on a millimeter scale.</li>
   <li><strong>Spatial thinking.</strong> You need to picture teeth and jaws in 3D, often while working through a mirror.</li>
@@ -124,7 +133,7 @@
   <li><strong>An eye for aesthetics.</strong> Especially important in cosmetic and restorative dentistry.</li>
 </ul>
 
-<h2>How to start right now</h2>
+<h2 id="s6">How to start right now</h2>
 <div class="roadmap">
   <div class="step"><strong>Strengthen chemistry and biology.</strong> Dental school places are highly competitive.</div>
   <div class="step"><strong>Train your hands.</strong> Sculpting, model building, woodworking, drawing — anything that builds precision and fine motor skills.</div>
@@ -132,14 +141,14 @@
   <div class="step"><strong>See the job from the inside.</strong> Ask your own dentist a few questions about the profession, shadow at a dental clinic if possible, or attend a dental school open day.</div>
 </div>
 
-<h2>Free resources</h2>
+<h2 id="s7">Free resources</h2>
 <ul>
   <li><a href="https://openstax.org/details/books/anatomy-and-physiology-2e" target="_blank">OpenStax: Anatomy and Physiology 2e</a> — a free anatomy and physiology textbook</li>
   <li><a href="https://openstax.org/details/books/biology-2e" target="_blank">OpenStax: Biology 2e</a> — a free biology textbook</li>
   <li><a href="https://www.khanacademy.org/science/health-and-medicine" target="_blank">Khan Academy: Health and Medicine</a> — free video lessons on health and medicine</li>
 </ul>
 
-<h2>How much dentists earn</h2>
+<h2 id="s8">How much dentists earn</h2>
 <p>Dentists' pay depends on country, specialty, experience and setting:</p>
 <ul>
   <li><strong>Employed dentists</strong> in public services earn a stable salary.</li>
@@ -149,7 +158,7 @@
 </ul>
 <p>For real figures, check official sources such as the US Bureau of Labor Statistics or NHS pay information in the UK.</p>
 
-<h2>Dentistry may be for you if...</h2>
+<h2 id="s9">Dentistry may be for you if...</h2>
 <ul>
   <li>You enjoy working with your hands and doing things very precisely</li>
   <li>Chemistry and biology go reasonably well for you</li>
@@ -164,7 +173,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the free test →</a>
 </div>
 
-<h2>FAQ</h2>
+<h2 id="s10">FAQ</h2>
 <h3>How many years does it take to become a dentist?</h3>
 <p>In the US, usually 8 years: a 4-year bachelor's degree and 4 years of dental school. In the UK and India, a BDS takes about 5 years. Specialties such as orthodontics or oral surgery add several more years of training.</p>
 
@@ -177,7 +186,7 @@
 <h3>Do I need to be good at art to become a dentist?</h3>
 <p>Not necessarily, but strong spatial thinking and steady hands help a lot. Drawing, sculpting and model building develop exactly these skills, which is why many future dentists enjoy them in school.</p>
 
-<h2>All articles</h2>
+<h2 id="all-articles">All articles</h2>
 <div class="all-articles-acc">
 <details>
 <summary>🧭 Choosing a career</summary>
@@ -296,6 +305,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Contents"><div class="toc-t">Contents</div><a href="#s1">What a dentist does</a><a href="#s2">Types of dentists</a><a href="#s3">Training paths by country</a><a href="#s4">How dentistry differs from other medical careers</a><a href="#s5">What you need to be good at</a><a href="#s6">How to start right now</a><a href="#s7">Free resources</a><a href="#s8">How much dentists earn</a><a href="#s9">Dentistry may be for you if...</a></nav><div class="side-cta"><b>Not sure which career fits you?</b><span>The free test shows your direction in 10 minutes.</span><a href="../en/">Take the test →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/en/">Career test</a> · <a href="../glossary-static-en.html">Glossary</a> · <a href="dentist-ru.html">Русский</a></p>
 </footer>

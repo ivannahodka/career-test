@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>тест профориентации</small></span></a>
+  <nav class="site-nav" aria-label="Меню сайта"><a href="../how-to-use.html">Как работает тест</a><a href="../how-to-choose-ru.html">Как выбрать профессию</a><a href="#all-articles" class="on">Статьи</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/" hreflang="en" title="EN"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>RU</span></a>
+  <a class="hdr-cta" href="../">Пройти тест</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/">← Бесплатный тест на профессию</a>
+<nav class="crumbs" aria-label="Навигация"><a href="../">Главная</a><span aria-hidden="true">›</span><a href="#all-articles">Статьи</a><span aria-hidden="true">›</span><span>Как сменить профессию в 30, 40 лет и позже</span></nav>
 
 <h1>Как сменить профессию в 30, 40 лет и позже: пошаговый план</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-12-22">Обновлено: 22 декабря 2026</time></p>
+<p class="meta"><time datetime="2026-12-22">Обновлено: 22 декабря 2026</time><span aria-hidden="true">·</span>7 мин чтения</p>
 <p class="subtitle">Работа перестала радовать, а мысль «уже поздно что-то менять» не даёт сдвинуться с места? Сменить профессию во взрослом возрасте можно — и опыт, который у тебя уже есть, часто становится преимуществом. Разберём, как понять, куда двигаться, как подготовиться без лишнего риска и каких ошибок избежать.</p>
 <div class="tldr"><strong>Коротко:</strong> в 30 и 40 лет менять профессию не поздно. Начни с того, что тебя не устраивает сейчас и какие навыки уже есть, выбери направление, попробуй его без увольнения, подготовь финансовую подушку и переходи постепенно. Часто проще всего сменить профессию через смежную роль, где пригодится прежний опыт.</div>
 
@@ -70,7 +79,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти тест →</a>
 </div>
 
-<h2>Признаки, что пора менять профессию</h2>
+<h2 id="s1">Признаки, что пора менять профессию</h2>
 <ul>
   <li><strong>Работа не интересна уже давно</strong>, а не просто выдался тяжёлый месяц.</li>
   <li><strong>Нет куда расти</strong>: ты упёрся в потолок, а следующая ступень тебя не привлекает.</li>
@@ -82,7 +91,7 @@
   <strong>Сначала отдели профессию от места работы.</strong> Иногда проблема не в самой профессии, а в начальнике, коллективе или графике. Тогда может хватить смены компании или должности, а не всей карьеры.
 </div>
 
-<h2>Чего боятся при смене профессии — и что с этим делать</h2>
+<h2 id="s2">Чего боятся при смене профессии — и что с этим делать</h2>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Страх</th><th>Что на самом деле</th></tr>
   <tr><td>«Уже поздно»</td><td>Работать предстоит ещё 20–30 лет и больше. Это достаточно, чтобы освоить новую профессию и вырасти в ней.</td></tr>
@@ -91,7 +100,7 @@
   <tr><td>«Не смогу учиться»</td><td>Взрослые учатся осознаннее: знают, зачем им это, и умеют планировать время. Нужна регулярность, а не талант.</td></tr>
 </table></div>
 
-<h2>Пошаговый план смены профессии</h2>
+<h2 id="s3">Пошаговый план смены профессии</h2>
 <div class="roadmap">
   <div class="step"><strong>Разберись, что не так сейчас.</strong> Выпиши, что именно не устраивает в работе и что, наоборот, нравится. Это подскажет, что искать в новой профессии, а что точно не повторять.</div>
   <div class="step"><strong>Составь список своих навыков.</strong> Не только профессиональных, но и переносимых: умение вести переговоры, организовывать процессы, анализировать, писать, обучать людей. Они пригодятся почти в любой новой сфере.</div>
@@ -102,7 +111,7 @@
   <div class="step"><strong>Переходи постепенно.</strong> Собери портфолио, перепиши резюме под новую роль, начни с подработки или стажировки. Иногда лучший путь — перейти на новую должность внутри своей же компании.</div>
 </div>
 
-<h2>Как прошлый опыт помогает в новой профессии</h2>
+<h2 id="s4">Как прошлый опыт помогает в новой профессии</h2>
 <p>Проще всего менять профессию через смежную роль — ту, где пригодится то, что ты уже знаешь:</p>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Кем работал</th><th>Куда можно перейти</th><th>Что пригодится</th></tr>
@@ -124,7 +133,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти бесплатный тест →</a>
 </div>
 
-<h2>Частые ошибки</h2>
+<h2 id="s5">Частые ошибки</h2>
 <ul>
   <li><strong>Уволиться, ничего не попробовав.</strong> Профессия «изнутри» может оказаться совсем не такой, как в рекламе курсов.</li>
   <li><strong>Выбрать направление только из-за моды.</strong> Если тебе неинтересна новая работа, через пару лет захочется сменить и её.</li>
@@ -133,7 +142,7 @@
   <li><strong>Делать всё в одиночку.</strong> Поговори с людьми, которые уже работают в новой сфере или сами меняли профессию. Их опыт сэкономит тебе месяцы.</li>
 </ul>
 
-<h2>Частые вопросы</h2>
+<h2 id="s6">Частые вопросы</h2>
 <h3>Не поздно ли менять профессию в 40 лет?</h3>
 <p>Нет. Впереди ещё много лет работы — достаточно, чтобы освоить новое дело и вырасти в нём. Многие работодатели ценят взрослых сотрудников за ответственность и опыт. Главное — выбрать направление осознанно и переходить постепенно, без лишнего финансового риска.</p>
 
@@ -146,7 +155,7 @@
 <h3>Как понять, какая профессия мне подойдёт?</h3>
 <p>Начни с того, что тебе нравилось и не нравилось в прошлой работе, и с теста профориентации — он покажет, какие направления тебе ближе. Затем проверь 2–3 варианта на практике: короткий курс, пробный проект, разговор со специалистом.</p>
 
-<h2>Все статьи</h2>
+<h2 id="all-articles">Все статьи</h2>
 <div class="all-articles-acc">
 <details open>
 <summary>🧭 Выбор профессии</summary>
@@ -266,6 +275,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Содержание"><div class="toc-t">Содержание</div><a href="#s1">Признаки, что пора менять профессию</a><a href="#s2">Чего боятся при смене профессии — и что с этим делать</a><a href="#s3">Пошаговый план смены профессии</a><a href="#s4">Как прошлый опыт помогает в новой профессии</a><a href="#s5">Частые ошибки</a></nav><div class="side-cta"><b>Не знаешь, какая профессия тебе подходит?</b><span>Бесплатный тест покажет твоё направление за 10 минут.</span><a href="../">Пройти тест →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/">Тест на профессию</a> · <a href="../glossary-static.html">Глоссарий</a> · <a href="career-change-30-en.html">English</a></p>
 </footer>

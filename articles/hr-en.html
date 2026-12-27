@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../en/"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>career orientation test</small></span></a>
+  <nav class="site-nav" aria-label="Site menu"><a href="../how-to-use-en.html">How the test works</a><a href="../how-to-choose-en.html">How to choose a career</a><a href="#all-articles" class="on">Articles</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/en/" hreflang="ru" title="RU"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>EN</span></a>
+  <a class="hdr-cta" href="../en/">Take the test</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/en/">← Free Career Test</a>
+<nav class="crumbs" aria-label="Breadcrumbs"><a href="../en/">Home</a><span aria-hidden="true">›</span><a href="#all-articles">Articles</a><span aria-hidden="true">›</span><span>How to Become an HR Manager</span></nav>
 
 <h1>How to Become an HR Manager: A Guide for Teens</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-09-20">Updated: September 20, 2026</time></p>
+<p class="meta"><time datetime="2026-09-20">Updated: September 20, 2026</time><span aria-hidden="true">·</span>8 min read</p>
 <p class="subtitle">An HR manager connects people and companies: finding the right specialists, helping them settle into a team, and growing alongside them. This career is built on understanding people rather than numbers or code — a great fit for anyone more interested in conversation and motivation than sitting behind calculations.</p>
 <div class="tldr"><strong>TL;DR:</strong> HR managers find talent, develop people, and build company culture. You start with basic communication and interviewing skills — working with ATS systems, onboarding, and HR strategy come next.</div>
 
@@ -70,7 +79,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the test →</a>
 </div>
 
-<h2>What an HR manager actually does</h2>
+<h2 id="s1">What an HR manager actually does</h2>
 <p>An HR manager's work changes day to day, but usually revolves around a few recurring tasks:</p>
 <ul>
   <li><strong>Sources candidates</strong> — reviews resumes and looks for the right people for open roles through LinkedIn and other platforms.</li>
@@ -80,7 +89,7 @@
 </ul>
 <p>A good HR manager is equally comfortable talking to a candidate in an interview and to a company leader discussing what kind of people the business needs to grow.</p>
 
-<h2>What to learn</h2>
+<h2 id="s2">What to learn</h2>
 
 <h3>1. Recruiting and interviewing basics</h3>
 <p>How to write a good job posting, where to find candidates, what questions to ask in an interview to assess not just experience but soft skills too — this is the foundation nearly every HR professional starts with.</p>
@@ -91,16 +100,16 @@
 <h3>3. Understanding people and communication</h3>
 <p>HR constantly deals with emotions and motivation — the ability to listen carefully, ask the right questions, and resolve conflicts between employees matters just as much as formal process knowledge.</p>
 
-<h2>How much time it takes</h2>
-<table>
+<h2 id="s3">How much time it takes</h2>
+<div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Stage</th><th>Time</th><th>Outcome</th></tr>
   <tr><td>Recruiting basics</td><td>1–2 months</td><td>Understand how to source candidates and write job postings</td></tr>
   <tr><td>Interviewing skills</td><td>2–3 months</td><td>Confidently run initial interviews</td></tr>
   <tr><td>ATS and tools</td><td>1 month</td><td>Comfortable with LinkedIn Recruiter and basic HR tools</td></tr>
   <tr><td>First junior recruiter role</td><td>6–9 months</td><td>Ready to work on real open positions</td></tr>
-</table>
+</table></div>
 
-<h2>Where to start right now</h2>
+<h2 id="s4">Where to start right now</h2>
 <div class="roadmap">
   <div class="step"><strong>Learn recruiting basics</strong> — <a href="https://www.coursera.org/learn/human-resource-management" target="_blank">Coursera: Human Resource Management</a> — free to take in audit mode (without a paid certificate).</div>
   <div class="step"><strong>Read HR-focused articles</strong> — <a href="https://www.shrm.org/topics-tools/topics" target="_blank">SHRM: HR Topics</a> — free material from one of the world's largest HR organizations.</div>
@@ -108,7 +117,7 @@
   <div class="step"><strong>Practice interviewing</strong> — ask a friend or family member to play a candidate and run a mock interview, then discuss what worked and what didn't.</div>
 </div>
 
-<h2>Free resources</h2>
+<h2 id="s5">Free resources</h2>
 <ul>
   <li><a href="https://www.coursera.org/learn/human-resource-management" target="_blank">Coursera: Human Resource Management</a> — a course on HR fundamentals, free in audit mode</li>
   <li><a href="https://www.shrm.org/topics-tools/topics" target="_blank">SHRM: HR Topics</a> — a free library of articles covering every area of HR</li>
@@ -119,7 +128,7 @@
   <strong>Start small.</strong> Organize something that requires finding and coordinating people — a school event, a club, a volunteer group. It's the same logic HR uses: figure out who's needed, find the right people, and keep them motivated.
 </div>
 
-<h2>How much HR professionals earn</h2>
+<h2 id="s6">How much HR professionals earn</h2>
 <p>An HR professional's salary grows with experience and specialization:</p>
 <ul>
   <li><strong>Junior recruiter</strong> — <strong>$600 to $1,000/month</strong>: sourcing candidates and running initial interviews under a mentor's guidance.</li>
@@ -128,7 +137,7 @@
 </ul>
 <p>The range varies a lot by country, industry, and company size — but HR remains one of the few roles needed by absolutely every business, no matter what it does.</p>
 
-<h2>HR might be for you if...</h2>
+<h2 id="s7">HR might be for you if...</h2>
 <ul>
   <li>You're more interested in talking to people and understanding their motivation than working with numbers or code</li>
   <li>You listen carefully and notice details others miss</li>
@@ -142,7 +151,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the free test →</a>
 </div>
 
-<h2>Frequently asked questions</h2>
+<h2 id="s8">Frequently asked questions</h2>
 <h3>How is an HR manager different from a recruiter?</h3>
 <p>A recruiter usually only handles sourcing and hiring candidates. An HR manager is responsible for a broader range of tasks: onboarding, training, employee development, company culture, and HR strategy across the whole company. Recruiting is often the first step on the way to an HR manager role.</p>
 
@@ -155,7 +164,7 @@
 <h3>Can you start without company work experience?</h3>
 <p>Yes. Many people start as a junior recruiter, where the main job is sourcing candidates for open roles and running initial interviews. It doesn't require prior HR experience, but it does require attentiveness to people and strong organization.</p>
 
-<h2>All articles</h2>
+<h2 id="all-articles">All articles</h2>
 <div class="all-articles-acc">
 <details>
 <summary>🧭 Choosing a career</summary>
@@ -273,6 +282,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Contents"><div class="toc-t">Contents</div><a href="#s1">What an HR manager actually does</a><a href="#s2">What to learn</a><a href="#s3">How much time it takes</a><a href="#s4">Where to start right now</a><a href="#s5">Free resources</a><a href="#s6">How much HR professionals earn</a><a href="#s7">HR might be for you if...</a><a href="#s8">Frequently asked questions</a></nav><div class="side-cta"><b>Not sure which career fits you?</b><span>The free test shows your direction in 10 minutes.</span><a href="../en/">Take the test →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/en/">Career Test</a> · <a href="../glossary-static-en.html">Glossary</a> · <a href="hr-ru.html">Русский</a></p>
 </footer>

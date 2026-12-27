@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../en/"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>career orientation test</small></span></a>
+  <nav class="site-nav" aria-label="Site menu"><a href="../how-to-use-en.html">How the test works</a><a href="../how-to-choose-en.html">How to choose a career</a><a href="#all-articles" class="on">Articles</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/en/" hreflang="ru" title="RU"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>EN</span></a>
+  <a class="hdr-cta" href="../en/">Take the test</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/en/">← Free career test</a>
+<nav class="crumbs" aria-label="Breadcrumbs"><a href="../en/">Home</a><span aria-hidden="true">›</span><a href="#all-articles">Articles</a><span aria-hidden="true">›</span><span>How to Become a Teacher</span></nav>
 
 <h1>How to Become a Teacher: A Guide for Students and Career Changers</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-10-28">Updated: October 28, 2026</time></p>
+<p class="meta"><time datetime="2026-10-28">Updated: October 28, 2026</time><span aria-hidden="true">·</span>9 min read</p>
 <p class="subtitle">Teachers are needed everywhere — in big cities and small towns, in schools, colleges and online. Here's what teachers really do, how to qualify in the US and UK, whether you can switch into teaching from another career, and how to get started right now.</p>
 <div class="tldr"><strong>In short:</strong> to teach in a public school you usually need a bachelor's degree plus a teacher preparation program and a state license (US), or a degree plus Qualified Teacher Status (UK). Career changers can use alternative routes. The job is about more than knowing your subject — you need to explain clearly, manage a class and connect with very different students. You can test it now by tutoring or running a club.</div>
 
@@ -70,7 +79,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the test →</a>
 </div>
 
-<h2>What a teacher does</h2>
+<h2 id="s1">What a teacher does</h2>
 <p>Lessons are only the visible part of the job. A typical teacher:</p>
 <ul>
   <li><strong>Plans lessons</strong> — works out how to explain a topic and chooses tasks and examples.</li>
@@ -92,7 +101,7 @@
   <tr><td>Clubs, camps and after-school programs</td><td>More creativity and freedom, often part-time</td></tr>
 </table></div>
 
-<h2>How to qualify as a teacher</h2>
+<h2 id="s2">How to qualify as a teacher</h2>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th></th><th>🇺🇸 United States</th><th>🇬🇧 United Kingdom (England)</th></tr>
   <tr><td>Standard route</td><td>Bachelor's degree with a teacher preparation program, student teaching, and a state teaching license (many states require exams such as Praxis)</td><td>Degree, then teacher training leading to Qualified Teacher Status (QTS) — for example a PGCE or school-based training</td></tr>
@@ -104,7 +113,7 @@
   <strong>Teaching is a popular second career.</strong> Professionals with real-world experience — engineers, programmers, scientists, translators — often make strong teachers because they know how the subject is used in life. Read more in <a href="career-change-30-en.html">how to change careers at 30+</a>.
 </div>
 
-<h2>What you need to be good at</h2>
+<h2 id="s3">What you need to be good at</h2>
 
 <h3>1. Knowing your subject</h3>
 <p>You can only explain what you truly understand. A teacher needs to know the subject beyond the curriculum — to answer unexpected questions and show why it matters.</p>
@@ -121,7 +130,7 @@
 <h3>5. Using digital tools</h3>
 <p>Learning platforms, presentations, online gradebooks and now AI tools for preparing materials are part of everyday teaching.</p>
 
-<h2>How long it takes</h2>
+<h2 id="s4">How long it takes</h2>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Stage</th><th>Time</th><th>Result</th></tr>
   <tr><td>Trying it out: tutoring, clubs, camp counseling</td><td>Now, alongside school</td><td>You find out whether you enjoy working with young people</td></tr>
@@ -129,7 +138,7 @@
   <tr><td>First years in the classroom</td><td>2–3 years</td><td>Your own methods and confidence</td></tr>
 </table></div>
 
-<h2>How to start right now</h2>
+<h2 id="s5">How to start right now</h2>
 <div class="roadmap">
   <div class="step"><strong>Tutor someone younger.</strong> Explain a tricky topic to a younger sibling or classmate. It's the best way to find out whether you enjoy teaching.</div>
   <div class="step"><strong>Learn how people learn.</strong> <a href="https://www.coursera.org/learn/learning-how-to-learn" target="_blank">Coursera: Learning How to Learn</a> is one of the most popular online courses about how memory and attention work. Free to audit.</div>
@@ -137,14 +146,14 @@
   <div class="step"><strong>Run a session yourself.</strong> A club, a workshop for younger students, camp counseling, volunteering at a youth center — any chance to stand on the other side of the desk.</div>
 </div>
 
-<h2>Free resources</h2>
+<h2 id="s6">Free resources</h2>
 <ul>
   <li><a href="https://www.coursera.org/learn/learning-how-to-learn" target="_blank">Coursera: Learning How to Learn</a> — how learning works, free to audit</li>
   <li><a href="https://www.khanacademy.org/" target="_blank">Khan Academy</a> — free video lessons and a model of clear explanation</li>
   <li><a href="https://www.edutopia.org/" target="_blank">Edutopia</a> — free articles and videos for teachers on teaching strategies</li>
 </ul>
 
-<h2>How much teachers earn</h2>
+<h2 id="s7">How much teachers earn</h2>
 <p>Teacher pay depends heavily on country, state or region, experience and type of school:</p>
 <ul>
   <li><strong>Public schools</strong> usually pay on a salary scale that rises with experience and qualifications. Pay is stable and comes with benefits, though it is rarely the highest among graduate jobs.</li>
@@ -153,7 +162,7 @@
 </ul>
 <p>For real figures, check official salary scales for your state or country and local job postings.</p>
 
-<h2>Teaching may be for you if...</h2>
+<h2 id="s8">Teaching may be for you if...</h2>
 <ul>
   <li>You love explaining things and enjoy the moment someone finally "gets it"</li>
   <li>You have a favorite subject you could talk about for hours</li>
@@ -168,7 +177,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the free test →</a>
 </div>
 
-<h2>FAQ</h2>
+<h2 id="s9">FAQ</h2>
 <h3>Can I become a teacher without a teaching degree?</h3>
 <p>Often, yes. In the US, many states offer alternative certification for people with a bachelor's degree in another field. In the UK, graduates can gain Qualified Teacher Status through postgraduate training such as a PGCE or school-based routes. Tutoring and many online teaching jobs don't require a teaching qualification at all, though training in teaching methods helps a lot.</p>
 
@@ -181,7 +190,7 @@
 <h3>Will AI replace teachers?</h3>
 <p>AI already helps prepare materials and grade work, but replacing teachers is much harder: students need a person who motivates them, supports them and understands why they're struggling. Teaching is one of the fields where job growth is expected in the coming years. Read more in <a href="future-careers-en.html">jobs of the future and AI</a>.</p>
 
-<h2>All articles</h2>
+<h2 id="all-articles">All articles</h2>
 <div class="all-articles-acc">
 <details>
 <summary>🧭 Choosing a career</summary>
@@ -300,6 +309,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Contents"><div class="toc-t">Contents</div><a href="#s1">What a teacher does</a><a href="#s2">How to qualify as a teacher</a><a href="#s3">What you need to be good at</a><a href="#s4">How long it takes</a><a href="#s5">How to start right now</a><a href="#s6">Free resources</a><a href="#s7">How much teachers earn</a><a href="#s8">Teaching may be for you if...</a></nav><div class="side-cta"><b>Not sure which career fits you?</b><span>The free test shows your direction in 10 minutes.</span><a href="../en/">Take the test →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/en/">Career test</a> · <a href="../glossary-static-en.html">Glossary</a> · <a href="teacher-ru.html">Русский</a></p>
 </footer>

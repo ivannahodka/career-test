@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>тест профориентации</small></span></a>
+  <nav class="site-nav" aria-label="Меню сайта"><a href="../how-to-use.html">Как работает тест</a><a href="../how-to-choose-ru.html">Как выбрать профессию</a><a href="#all-articles" class="on">Статьи</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/" hreflang="en" title="EN"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>RU</span></a>
+  <a class="hdr-cta" href="../">Пройти тест</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/">← Бесплатный тест на профессию</a>
+<nav class="crumbs" aria-label="Навигация"><a href="../">Главная</a><span aria-hidden="true">›</span><a href="#all-articles">Статьи</a><span aria-hidden="true">›</span><span>Какую профессию выбрать после 9 и 11 класса</span></nav>
 
 <h1>Какую профессию выбрать после 9 и 11 класса: гайд для школьников</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-09-29">Обновлено: 29 сентября 2026</time></p>
+<p class="meta"><time datetime="2026-09-29">Обновлено: 29 сентября 2026</time><span aria-hidden="true">·</span>8 мин чтения</p>
 <p class="subtitle">Выбор после школы кажется решением на всю жизнь — и поэтому пугает. На деле это первый шаг, который можно скорректировать. Разберём, чем отличаются пути после 9 и 11 класса, как понять, что тебе подходит, и какие ошибки чаще всего делают школьники.</p>
 <div class="tldr"><strong>Коротко:</strong> после 9 класса можно идти в колледж и получить профессию уже к 18–19 годам, после 11 — в вуз, колледж или на короткие курсы. Выбирай не «самую престижную» профессию, а ту, где совпадают твои интересы, сильные стороны и реальная работа. Начни с теста, затем проверь выбор на практике.</div>
 
@@ -70,7 +79,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти тест →</a>
 </div>
 
-<h2>После 9 или после 11 класса: в чём разница</h2>
+<h2 id="s1">После 9 или после 11 класса: в чём разница</h2>
 <p>Главный вопрос для девятиклассника — уходить в колледж (техникум, училище) или оставаться в школе до 11 класса. Оба пути нормальные, у каждого свои плюсы.</p>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th></th><th>Колледж после 9 класса</th><th>10–11 класс, затем вуз</th></tr>
@@ -83,7 +92,7 @@
   <strong>Колледж не закрывает дорогу в вуз.</strong> После колледжа можно поступить в университет, часто на родственную специальность и нередко с сокращённым сроком обучения. Многие так и делают: сначала рабочая профессия и опыт, потом высшее образование.
 </div>
 
-<h2>Какие варианты есть после 9 класса</h2>
+<h2 id="s2">Какие варианты есть после 9 класса</h2>
 <ul>
   <li><strong>Колледж или техникум</strong> — IT (программирование, сети, системное администрирование), дизайн, экономика, медицина (медсестра, фельдшер, фармацевт), педагогика, инженерные и строительные специальности.</li>
   <li><strong>10–11 класс в профильном классе</strong> — физмат, химбио, гуманитарный, IT-класс. Даёт больше времени на выбор и готовит к экзаменам нужного профиля.</li>
@@ -91,7 +100,7 @@
 </ul>
 <p>Если после 9 класса ты уже горишь конкретным делом — например, чинишь компьютеры или рисуешь каждый день, — колледж даст два года форы. Если нет, остаться в школе вполне разумно: это не потеря времени.</p>
 
-<h2>Какие варианты есть после 11 класса</h2>
+<h2 id="s3">Какие варианты есть после 11 класса</h2>
 <ul>
   <li><strong>Университет</strong> — обязателен для врачей, юристов, учёных, большинства инженерных специальностей и школьных учителей.</li>
   <li><strong>Колледж на базе 11 классов</strong> — учёба короче, чем после 9 класса, и быстрее выводит на работу.</li>
@@ -99,7 +108,7 @@
   <li><strong>Работа + заочное обучение</strong> — вариант для тех, кто хочет раньше начать зарабатывать и получать опыт.</li>
 </ul>
 
-<h2>Как выбрать профессию: 5 шагов</h2>
+<h2 id="s4">Как выбрать профессию: 5 шагов</h2>
 <div class="roadmap">
   <div class="step"><strong>Пойми свои интересы.</strong> Выпиши, чем тебе нравится заниматься, когда никто не заставляет: разбираться в технике, рисовать, помогать людям, спорить, считать, что-то строить. Ответь честно на вопрос: «О чём я могу говорить часами?»</div>
   <div class="step"><strong>Найди сильные стороны.</strong> Какие предметы даются легче остальных? За что тебя хвалят друзья и учителя? Интерес плюс способности — самая надёжная основа для выбора.</div>
@@ -108,7 +117,7 @@
   <div class="step"><strong>Попробуй на практике.</strong> Бесплатный онлайн-курс, кружок, олимпиада, волонтёрство, маленький собственный проект. Месяц практики скажет больше, чем год размышлений.</div>
 </div>
 
-<h2>Какие предметы к каким профессиям ведут</h2>
+<h2 id="s5">Какие предметы к каким профессиям ведут</h2>
 <p>Если ты уже знаешь любимые предметы, эта таблица подскажет, в какую сторону смотреть:</p>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Любимые предметы</th><th>Направление</th><th>Примеры профессий</th></tr>
@@ -126,7 +135,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/">Пройти бесплатный тест →</a>
 </div>
 
-<h2>Частые ошибки при выборе</h2>
+<h2 id="s6">Частые ошибки при выборе</h2>
 <ul>
   <li><strong>Выбирать за компанию.</strong> У друга другие интересы и способности. То, что подходит ему, не обязательно подойдёт тебе.</li>
   <li><strong>Выбирать только из-за престижа или денег.</strong> Высокая зарплата не спасёт от скуки, если работа неинтересна. А в любой сфере хорошие специалисты зарабатывают больше средних.</li>
@@ -139,7 +148,7 @@
   <strong>Не бойся ошибиться.</strong> Люди меняют профессию и в 25, и в 40 лет. Навыки, которые ты получишь, почти никогда не пропадают даром: аналитическое мышление, умение учиться и работать в команде пригодятся где угодно.
 </div>
 
-<h2>Частые вопросы</h2>
+<h2 id="s7">Частые вопросы</h2>
 <h3>Что лучше: колледж после 9 класса или вуз после 11?</h3>
 <p>Универсального ответа нет. Колледж подходит тем, кто уже знает, чем хочет заниматься, и любит практику: профессию получишь раньше, а поступить в вуз сможешь и потом. Если ты ещё не определился или выбираешь профессию, где обязателен диплом университета (врач, юрист, учёный), логичнее остаться в школе.</p>
 
@@ -154,7 +163,7 @@
 
 <p><strong>Родителям:</strong> как обсудить с ребёнком выбор профессии и не давить — в <a href="../checklists/parents-checklist-ru.html">чек-листе для родителей</a>.</p>
 
-<h2>Все статьи</h2>
+<h2 id="all-articles">Все статьи</h2>
 <div class="all-articles-acc">
 <details open>
 <summary>🧭 Выбор профессии</summary>
@@ -274,6 +283,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Содержание"><div class="toc-t">Содержание</div><a href="#s1">После 9 или после 11 класса: в чём разница</a><a href="#s2">Какие варианты есть после 9 класса</a><a href="#s3">Какие варианты есть после 11 класса</a><a href="#s4">Как выбрать профессию: 5 шагов</a><a href="#s5">Какие предметы к каким профессиям ведут</a><a href="#s6">Частые ошибки при выборе</a></nav><div class="side-cta"><b>Не знаешь, какая профессия тебе подходит?</b><span>Бесплатный тест покажет твоё направление за 10 минут.</span><a href="../">Пройти тест →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/">Тест на профессию</a> · <a href="../glossary-static.html">Глоссарий</a> · <a href="../how-to-choose-ru.html">Как выбрать профессию</a> · <a href="career-after-school-en.html">English</a></p>
 </footer>

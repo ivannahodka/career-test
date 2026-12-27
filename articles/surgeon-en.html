@@ -25,41 +25,50 @@
 <style>
   body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1a202c;line-height:1.75}
   h1{font-size:2rem;margin-bottom:8px;line-height:1.3}
-  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #5b52f0;color:#5b52f0}
+  h2{font-size:1.35rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid #2570BE;color:#2570BE}
   h3{font-size:1.05rem;margin:24px 0 8px;color:#2d3748}
   .subtitle{color:#5f6b7d;margin-bottom:36px;font-size:1.05rem}
-  .tldr{background:#f7f6ff;border-left:4px solid #5b52f0;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
-  .back{display:inline-block;margin-bottom:24px;color:#5b52f0;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
+  .tldr{background:#F6F8FB;border-left:4px solid #2570BE;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0 28px;font-size:1rem}
+  .back{display:inline-block;margin-bottom:24px;color:#2570BE;text-decoration:none;font-size:.95rem;padding:12px 0;margin-bottom:12px}
   .back:hover{text-decoration:underline}
-  .cta{background:#5b52f0;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
-  .cta:hover{background:#5a52d5}
-  .cta-block{background:#f0efff;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
+  .cta{background:#2570BE;color:white;display:inline-block;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;margin:16px 0;font-size:1rem}
+  .cta:hover{background:#1F5FA3}
+  .cta-block{background:#EAF1F9;border-radius:12px;padding:24px;margin:40px 0;text-align:center}
   .cta-block p{margin:0 0 16px;font-size:1.05rem}
   .tip{background:#f0fff4;border-left:4px solid #48bb78;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .warn{background:#fffbeb;border-left:4px solid #f6e05e;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
   .roadmap{counter-reset:step}
-  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #5b52f0;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
-  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#5b52f0;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+  .step{counter-increment:step;background:#f7f8fc;border-left:4px solid #2570BE;padding:16px 20px 16px 56px;border-radius:0 8px 8px 0;margin:16px 0;position:relative}
+  .step::before{content:counter(step);position:absolute;left:16px;top:16px;background:#2570BE;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
   table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9rem}
-  th{background:#5b52f0;color:white;padding:10px 12px;text-align:left}
+  th{background:#2570BE;color:white;padding:10px 12px;text-align:left}
   td{padding:9px 12px;border-bottom:1px solid #e2e8f0}
   tr:nth-child(even) td{background:#f7f8fc}
   ul,ol{padding-left:24px}
   li{margin:8px 0}
-  code{background:#f0efff;padding:2px 6px;border-radius:4px;font-size:.9em;color:#5b52f0}
+  code{background:#EAF1F9;padding:2px 6px;border-radius:4px;font-size:.9em;color:#2570BE}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:.8rem}
   .all-articles-acc details{background:#f7f8fc;border-radius:8px;margin:8px 0;padding:10px 16px}
-  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#5b52f0}
+  .all-articles-acc summary{cursor:pointer;font-weight:700;color:#2570BE}
   .all-articles-acc ul{margin:10px 0 4px;padding-left:24px}
   .all-articles-acc li{margin:6px 0}
 </style>
+<link rel="stylesheet" href="../css/article.css">
 </head>
-<body>
+<body class="is-article">
+<header class="site-header"><div class="site-header-in">
+  <a class="brand" href="../en/"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2570BE"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9.5l2.6 6.5L16 22.5 13.4 16z" fill="#fff"/><circle cx="16" cy="16" r="1.6" fill="#2570BE"/></svg><span class="brand-name">Career Test<small>career orientation test</small></span></a>
+  <nav class="site-nav" aria-label="Site menu"><a href="../how-to-use-en.html">How the test works</a><a href="../how-to-choose-en.html">How to choose a career</a><a href="#all-articles" class="on">Articles</a></nav>
+  <a class="lang-toggle" href="https://ivannahodka.github.io/career-test/en/" hreflang="ru" title="RU"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>EN</span></a>
+  <a class="hdr-cta" href="../en/">Take the test</a>
+</div></header>
+
+<div class="layout">
 <main>
-<a class="back" href="https://ivannahodka.github.io/career-test/en/">← Free career test</a>
+<nav class="crumbs" aria-label="Breadcrumbs"><a href="../en/">Home</a><span aria-hidden="true">›</span><a href="#all-articles">Articles</a><span aria-hidden="true">›</span><span>How to Become a Surgeon</span></nav>
 
 <h1>How to Become a Surgeon: Training, Specialties and Skills</h1>
-<p class="updated" style="font-size:13px;opacity:.65;margin:-6px 0 14px"><time datetime="2026-11-11">Updated: November 11, 2026</time></p>
+<p class="meta"><time datetime="2026-11-11">Updated: November 11, 2026</time><span aria-hidden="true">·</span>9 min read</p>
 <p class="subtitle">A surgeon is a doctor who treats disease and injury through operations. It's one of the most demanding and responsible careers in medicine: long training, heavy workloads and decisions that directly affect people's lives. Here's how to become a surgeon in the US, UK and India, how long it takes, which surgical specialties exist and how to tell in high school whether it's right for you.</p>
 <div class="tldr"><strong>In short:</strong> becoming a surgeon means first becoming a doctor and then completing several years of surgical training — in total usually 12–15 years or more after high school. Chemistry and biology are the key subjects. The most important qualities are steady hands, stamina, composure under stress and quick decision-making.</div>
 
@@ -70,7 +79,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the test →</a>
 </div>
 
-<h2>What a surgeon does</h2>
+<h2 id="s1">What a surgeon does</h2>
 <ul>
   <li><strong>Examines and diagnoses</strong> — using tests and scans to decide whether surgery is needed.</li>
   <li><strong>Plans operations</strong> — chooses the approach and discusses risks with the patient and team.</li>
@@ -80,7 +89,7 @@
   <li><strong>Works in a team</strong> — with anesthesiologists, theatre nurses and other doctors.</li>
 </ul>
 
-<h2>Types of surgeons</h2>
+<h2 id="s2">Types of surgeons</h2>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Specialty</th><th>What they do</th></tr>
   <tr><td>General surgeon</td><td>Operations on abdominal organs: appendix, hernias, gallbladder and more</td></tr>
@@ -94,7 +103,7 @@
 </table></div>
 <p>Today many operations are done through small incisions with a camera (laparoscopy) or with robotic systems, so modern surgeons also need to be comfortable with technology.</p>
 
-<h2>Training paths by country</h2>
+<h2 id="s3">Training paths by country</h2>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th></th><th>🇺🇸 United States</th><th>🇬🇧 United Kingdom</th><th>🇮🇳 India</th></tr>
   <tr><td>Become a doctor</td><td>4-year bachelor's degree, MCAT, 4 years of medical school</td><td>5–6-year medical degree, then the 2-year Foundation Programme</td><td>NEET, then MBBS of about 5.5 years including internship</td></tr>
@@ -107,7 +116,7 @@
   <strong>Surgery is a marathon.</strong> From the first day of medical school to confident independent practice usually takes well over a decade. That's normal: surgical skill grows with every operation, and experienced surgeons keep learning throughout their careers.
 </div>
 
-<h2>A day in the life of a surgeon</h2>
+<h2 id="s4">A day in the life of a surgeon</h2>
 <ul>
   <li><strong>Morning</strong> — team handover, ward rounds, checking wounds.</li>
   <li><strong>Day</strong> — planned operations, each lasting from one to several hours.</li>
@@ -115,7 +124,7 @@
   <li><strong>On call</strong> — several times a month, staying overnight to handle emergencies.</li>
 </ul>
 
-<h2>What you need to be good at</h2>
+<h2 id="s5">What you need to be good at</h2>
 <ul>
   <li><strong>Steady hands.</strong> Fine motor skills and coordination are the foundation of the job.</li>
   <li><strong>Stamina.</strong> Operations last for hours and you work standing up.</li>
@@ -125,7 +134,7 @@
   <li><strong>Responsibility.</strong> The surgeon is accountable for the outcome and the patient's recovery.</li>
 </ul>
 
-<h2>Pros and cons</h2>
+<h2 id="s6">Pros and cons</h2>
 <div style="overflow-x:auto" tabindex="0"><table>
   <tr><th>Pros</th><th>Cons</th></tr>
   <tr><td>You see the results of your work, often immediately</td><td>Very long training</td></tr>
@@ -134,7 +143,7 @@
   <tr><td>Constant growth: new techniques and technology</td><td>High responsibility and high stakes</td></tr>
 </table></div>
 
-<h2>How to start right now</h2>
+<h2 id="s7">How to start right now</h2>
 <div class="roadmap">
   <div class="step"><strong>Strengthen chemistry and biology.</strong> They're the core of medical school admissions.</div>
   <div class="step"><strong>Train your hands.</strong> Model building, crafts, sewing, playing a musical instrument — anything that builds precision and coordination.</div>
@@ -143,14 +152,14 @@
   <div class="step"><strong>Stay active.</strong> Stamina matters: long operations require good physical fitness.</div>
 </div>
 
-<h2>Free resources</h2>
+<h2 id="s8">Free resources</h2>
 <ul>
   <li><a href="https://openstax.org/details/books/anatomy-and-physiology-2e" target="_blank">OpenStax: Anatomy and Physiology 2e</a> — a free anatomy and physiology textbook</li>
   <li><a href="https://openstax.org/details/books/biology-2e" target="_blank">OpenStax: Biology 2e</a> — a free biology textbook</li>
   <li><a href="https://www.khanacademy.org/science/health-and-medicine" target="_blank">Khan Academy: Health and Medicine</a> — free video lessons on health and medicine</li>
 </ul>
 
-<h2>How much surgeons earn</h2>
+<h2 id="s9">How much surgeons earn</h2>
 <p>Surgeons' pay depends on country, specialty, experience and employer:</p>
 <ul>
   <li><strong>During residency or junior training</strong>, pay is modest compared with later.</li>
@@ -160,7 +169,7 @@
 </ul>
 <p>For real figures, check official sources such as the US Bureau of Labor Statistics or NHS pay scales in the UK.</p>
 
-<h2>Surgery may be for you if...</h2>
+<h2 id="s10">Surgery may be for you if...</h2>
 <ul>
   <li>You enjoy working with your hands and seeing quick results</li>
   <li>You stay calm under pressure and the sight of blood doesn't bother you</li>
@@ -175,7 +184,7 @@
   <a class="cta" href="https://ivannahodka.github.io/career-test/en/">Take the free test →</a>
 </div>
 
-<h2>FAQ</h2>
+<h2 id="s11">FAQ</h2>
 <h3>How many years does it take to become a surgeon?</h3>
 <p>Usually 12–15 years or more after high school. In the US that's 4 years of college, 4 years of medical school and at least 5 years of residency. In the UK it's a 5–6-year medical degree, 2 foundation years and around 8 years of surgical training. Some specialties take longer.</p>
 
@@ -188,7 +197,7 @@
 <h3>What if I'm afraid of blood?</h3>
 <p>Many medical students feel uncomfortable at first, and it usually fades with exposure. You can test yourself through a first aid course or hospital volunteering. If the fear is strong and doesn't go away, consider medical specialties that don't involve surgery.</p>
 
-<h2>All articles</h2>
+<h2 id="all-articles">All articles</h2>
 <div class="all-articles-acc">
 <details>
 <summary>🧭 Choosing a career</summary>
@@ -307,6 +316,8 @@
 
 
 </main>
+<aside class="side"><nav class="toc" aria-label="Contents"><div class="toc-t">Contents</div><a href="#s1">What a surgeon does</a><a href="#s2">Types of surgeons</a><a href="#s3">Training paths by country</a><a href="#s4">A day in the life of a surgeon</a><a href="#s5">What you need to be good at</a><a href="#s6">Pros and cons</a><a href="#s7">How to start right now</a><a href="#s8">Free resources</a><a href="#s9">How much surgeons earn</a><a href="#s10">Surgery may be for you if...</a></nav><div class="side-cta"><b>Not sure which career fits you?</b><span>The free test shows your direction in 10 minutes.</span><a href="../en/">Take the test →</a></div></aside>
+</div>
 <footer>
   <p>© Career Test · <a href="https://ivannahodka.github.io/career-test/en/">Career test</a> · <a href="../glossary-static-en.html">Glossary</a> · <a href="surgeon-ru.html">Русский</a></p>
 </footer>
