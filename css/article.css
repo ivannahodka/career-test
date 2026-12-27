@@ -97,3 +97,12 @@ footer{max-width:1160px;margin:64px auto 0;padding:24px 20px 40px;border-top:1px
   .toolbar{position:static}
   body{font-size:12pt}
 }
+
+/* same page background as the home page; boxes become white cards */
+body{background:#F6F8FB}
+footer{color:#5A6678}
+.tldr,.side-cta,.toolbar,.step,.qr-box{background:#fff}
+table{background:#fff}
+th{background:#F1F5F9}
+.lang-toggle{background:#fff}
+@media print{body{background:#fff}}
