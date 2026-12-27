@@ -64,7 +64,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', 'G-1TXFZ9XPRS');
+  gtag('config', 'G-1TXFZ9XPRS', { cookie_domain: 'ivannahodka.github.io' });
 </script>
 <script type="application/ld+json">
 {
@@ -163,23 +163,24 @@
 
 <!-- ── LANGUAGE BAR (always visible) ─────────────────────────────────────── -->
 <div class="lang-bar">
-  <div class="lang-inner" id="lang-btns"></div>
+  <div class="lang-inner" id="lang-btns"><button class="lang-btn active">🇷🇺 RU</button><button class="lang-btn">🇬🇧 EN</button><button class="lang-btn">🇩🇪 DE</button><button class="lang-btn">🇫🇷 FR</button><button class="lang-btn">🇪🇸 ES</button><button class="lang-btn">🇧🇷 PT</button><button class="lang-btn">🇸🇦 AR</button><button class="lang-btn">🇮🇱 HE</button><button class="lang-btn">🇨🇳 中文</button></div>
 </div>
 
 <!-- ══════════════════════════════════════════════════════════════════════════
      HOME SCREEN — domain selection
      ══════════════════════════════════════════════════════════════════════════ -->
+<main id="main-content">
 <div id="home" class="container">
   <div class="header">
-    <div class="tag" id="home-tag"></div>
-    <h1 id="home-title"></h1>
-    <p id="home-sub"></p>
+    <div class="tag" id="home-tag">Тесты профориентации</div>
+    <h1 id="home-title">Выбери категорию</h1>
+    <p id="home-sub">Пройди тест — узнай, какая профессия тебе подойдёт</p>
   </div>
 
   <!-- Quick nav links -->
   <div style="text-align:center;margin:0 0 20px;display:flex;gap:24px;justify-content:center;flex-wrap:wrap;align-items:center">
-    <a href="how-to-use.html" style="color:var(--accent);font-size:14px;text-decoration:none;font-weight:500" id="home-howto-link">❓ Как работает тест</a>
-    <a href="how-to-choose-ru.html" style="color:var(--accent);font-size:14px;text-decoration:none;font-weight:500" id="home-career-link">📖 Как выбрать профессию</a>
+    <a href="how-to-use.html" style="color:var(--accent);font-size:14px;text-decoration:none;font-weight:500;display:inline-block;padding:6px 0" id="home-howto-link">Как работает тест</a>
+    <a href="how-to-choose-ru.html" style="color:var(--accent);font-size:14px;text-decoration:none;font-weight:500;display:inline-block;padding:6px 0" id="home-career-link">Как выбрать профессию</a>
     <div style="position:relative;display:inline-block" id="articles-dropdown-wrap">
       <button onclick="toggleArticlesMenu()" style="background:none;border:none;cursor:pointer;color:var(--accent);font-size:14px;font-weight:500;padding:0;display:flex;align-items:center;gap:4px" id="articles-btn">
         📝 <span id="articles-btn-label">Статьи</span> <span id="articles-arrow" style="font-size:10px;transition:transform .2s">▾</span>
@@ -268,8 +269,8 @@
     <div class="domain-card" onclick="startDomain('it')" role="button" tabindex="0"
          onkeydown="if(event.key==='Enter')startDomain('it')">
       <div class="domain-card-icon">💻</div>
-      <div class="domain-card-name" id="dc-it-name"></div>
-      <div class="domain-card-meta" id="dc-it-sub"></div>
+      <div class="domain-card-name" id="dc-it-name">IT &amp; Технологии</div>
+      <div class="domain-card-meta" id="dc-it-sub">9 профессий</div>
       <div class="domain-card-arrow">→</div>
     </div>
 
@@ -277,8 +278,8 @@
     <div class="domain-card" onclick="startDomain('creative')" role="button" tabindex="0"
          onkeydown="if(event.key==='Enter')startDomain('creative')">
       <div class="domain-card-icon">🎨</div>
-      <div class="domain-card-name" id="dc-creative-name"></div>
-      <div class="domain-card-meta" id="dc-creative-sub"></div>
+      <div class="domain-card-name" id="dc-creative-name">Творческие профессии</div>
+      <div class="domain-card-meta" id="dc-creative-sub">7 профессий</div>
       <div class="domain-card-arrow">→</div>
     </div>
 
@@ -286,31 +287,31 @@
     <div class="domain-card" onclick="startDomain('business')" role="button" tabindex="0"
          onkeydown="if(event.key==='Enter')startDomain('business')">
       <div class="domain-card-icon">💼</div>
-      <div class="domain-card-name" id="dc-business-name"></div>
-      <div class="domain-card-meta" id="dc-business-sub"></div>
+      <div class="domain-card-name" id="dc-business-name">Бизнес &amp; Менеджмент</div>
+      <div class="domain-card-meta" id="dc-business-sub">6 профессий</div>
       <div class="domain-card-arrow">→</div>
     </div>
 
     <div class="domain-card" onclick="startDomain('science')" role="button" tabindex="0"
          onkeydown="if(event.key='Enter')startDomain('science')">
       <div class="domain-card-icon">🔬</div>
-      <div class="domain-card-name" id="dc-science-name"></div>
-      <div class="domain-card-meta" id="dc-science-sub"></div>
+      <div class="domain-card-name" id="dc-science-name">Наука &amp; Медицина</div>
+      <div class="domain-card-meta" id="dc-science-sub">6 профессий</div>
       <div class="domain-card-arrow">→</div>
     </div>
 
     <div class="domain-card" onclick="startDomain('pedagogy')" role="button" tabindex="0"
          onkeydown="if(event.key=\'Enter\')startDomain(\'pedagogy\')">
       <div class="domain-card-icon">🏫</div>
-      <div class="domain-card-name" id="dc-pedagogy-name"></div>
-      <div class="domain-card-meta" id="dc-pedagogy-sub"></div>
+      <div class="domain-card-name" id="dc-pedagogy-name">Педагогика &amp; Общество</div>
+      <div class="domain-card-meta" id="dc-pedagogy-sub">6 профессий</div>
       <div class="domain-card-arrow">→</div>
     </div>
     <div class="domain-card" onclick="startDomain('engineering')" role="button" tabindex="0"
          onkeydown="if(event.key=\'Enter\')startDomain(\'engineering\')">
       <div class="domain-card-icon">🔧</div>
-      <div class="domain-card-name" id="dc-engineering-name"></div>
-      <div class="domain-card-meta" id="dc-engineering-sub"></div>
+      <div class="domain-card-name" id="dc-engineering-name">Инженерия &amp; Производство</div>
+      <div class="domain-card-meta" id="dc-engineering-sub">6 профессий</div>
       <div class="domain-card-arrow">→</div>
     </div>
 
@@ -318,17 +319,17 @@
 
   <!-- Direct-to-L2 select -->
   <div class="home-direct-wrap">
-    <div class="home-direct-label" id="home-direct-label"></div>
+    <div class="home-direct-label" id="home-direct-label">Знаешь профессию? Пропусти общий тест:</div>
     <div class="home-direct-row">
-      <select id="home-direct-select" class="home-select"></select>
-      <button class="btn-next home-go-btn" id="home-go-btn" onclick="goDirectL2()"></button>
+      <select id="home-direct-select" class="home-select" aria-labelledby="home-direct-label"></select>
+      <button class="btn-next home-go-btn" id="home-go-btn" onclick="goDirectL2()">Начать →</button>
     </div>
   </div>
 
-  <div class="footer" id="home-footer"></div>
-  <p class="disclaimer" id="home-disclaimer"></p>
+  <div class="footer" id="home-footer">© IT Career Test · Автор: Иван Тарасенко<br>Бесплатно · Без регистрации</div>
+  <p class="disclaimer" id="home-disclaimer">Результаты носят ознакомительный характер и не являются профессиональным заключением. Тест — инструмент для самоопределения, а не окончательный ответ.</p>
   <div style="text-align:center;padding-bottom:28px">
-    <a href="glossary.html" id="home-glossary-link" style="color:var(--accent);font-size:13px;text-decoration:none;opacity:.75"></a>
+    <a href="glossary.html" id="home-glossary-link" style="color:var(--accent);font-size:13px;text-decoration:none">📖 Глоссарий: IT, Дизайн, Бизнес…</a>
   </div>
 
 </div><!-- /#home -->
@@ -482,7 +483,7 @@
   <div class="footer" id="ui-footer"></div>
   <p class="disclaimer" id="quiz-disclaimer"></p>
   <div style="text-align:center;margin-top:8px;padding-bottom:28px">
-    <a href="glossary.html" id="quiz-glossary-link" style="color:var(--accent);font-size:13px;text-decoration:none;opacity:.75"></a>
+    <a href="glossary.html" id="quiz-glossary-link" style="color:var(--accent);font-size:13px;text-decoration:none"></a>
   </div>
 </div><!-- /#quiz-container -->
 
@@ -520,6 +521,7 @@
   </ul>
 </section>
 <!--ABOUT-END-->
+</main>
 <script src="langs/lang-base.js"></script>
 <script src="langs/lang-ru.js"></script>
 <script src="langs/lang-en.js"></script>

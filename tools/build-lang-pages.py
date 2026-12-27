@@ -4,7 +4,7 @@
 Запуск из корня сайта:  python3 tools/build-lang-pages.py
 После любой правки index.html запусти скрипт ещё раз — языковые страницы пересоберутся.
 """
-import os, re, html
+import json, os, re, html
 
 BASE = "https://ivannahodka.github.io/career-test/"
 LANGS = ["ru", "en", "de", "fr", "es", "pt", "ar", "he", "zh"]
@@ -206,7 +206,22 @@ def prepare_root(s):
                       '<!--ABOUT-START-->\n<!--ABOUT-END-->\n<script src="langs/lang-base.js"></script>', 1)
     return s
 
+PRERENDER_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "home-prerender.json")
+
+def prerender(s, l):
+    """Вставляет в HTML готовые тексты главной (из home-prerender.json), чтобы страница
+    не «прыгала», пока грузятся скрипты. JS потом проверяет текст и не трогает его, если он тот же."""
+    if not os.path.exists(PRERENDER_FILE):
+        return s
+    data = json.load(open(PRERENDER_FILE, encoding="utf-8")).get(l, {})
+    for el_id, inner in data.items():
+        pat = re.compile(r'(<(\w+)\b[^>]*\bid="%s"[^>]*>)(.*?)(</\2>)' % re.escape(el_id), re.S)
+        s, n = pat.subn(lambda m: m.group(1) + inner + m.group(4), s, count=1)
+        assert n == 1, (l, el_id)
+    return s
+
 def fill(s, l):
+    s = prerender(s, l)
     head = HREFLANG + "\n" + ABOUT_CSS + "\n<script>window.PAGE_LANG=%s;%swindow.LANG_URLS=%s;</script>" % (
         '"%s"' % l, "window.PAGE_LANG_STRICT=true;" if l != "ru" else "", LANG_URLS)
     s = re.sub(r"<!--LANG-HEAD-START-->.*?<!--LANG-HEAD-END-->", lambda m: "<!--LANG-HEAD-START-->\n" + head + "\n<!--LANG-HEAD-END-->", s, flags=re.S)

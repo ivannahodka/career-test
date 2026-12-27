@@ -235,43 +235,46 @@ function toggleArticleGroup(btn) {
   }
 }
 
+function _setT(el, v) { if (el && el.textContent !== v) el.textContent = v; }
+function _setH(el, v) { if (el && el.innerHTML !== v) el.innerHTML = v; }
+
 function buildHome() {
   const dir = (I18N[lang] && I18N[lang].dir) || 'ltr';
   document.documentElement.dir = dir;
 
   // Texts
-  document.getElementById('home-tag').textContent     = hu('homeTag');
-  document.getElementById('home-title').textContent   = hu('homeTitle');
-  document.getElementById('home-sub').textContent     = hu('homeSub');
-  document.getElementById('dc-it-name').textContent   = hu('domainIT');
-  document.getElementById('dc-it-sub').textContent    = hu('domainITSub');
-  document.getElementById('dc-creative-name').textContent = hu('domainCreative');
+  _setT(document.getElementById('home-tag'), hu('homeTag'));
+  _setT(document.getElementById('home-title'), hu('homeTitle'));
+  _setT(document.getElementById('home-sub'), hu('homeSub'));
+  _setT(document.getElementById('dc-it-name'), hu('domainIT'));
+  _setT(document.getElementById('dc-it-sub'), hu('domainITSub'));
+  _setT(document.getElementById('dc-creative-name'), hu('domainCreative'));
   const dcSub = document.getElementById('dc-creative-sub');
-  if (dcSub) dcSub.textContent = hu('domainCreativeSub');
-  document.getElementById('dc-business-name').textContent = hu('domainBusiness');
+  if (dcSub) _setT(dcSub, hu('domainCreativeSub'));
+  _setT(document.getElementById('dc-business-name'), hu('domainBusiness'));
   const dcBizSub = document.getElementById('dc-business-sub');
-  if (dcBizSub) dcBizSub.textContent = hu('domainBusinessSub') || '6 профессий';
+  if (dcBizSub) _setT(dcBizSub, hu('domainBusinessSub') || '6 профессий');
   const dcSciEl = document.getElementById('dc-science-name');
-  if (dcSciEl) dcSciEl.textContent = hu('domainScience') || 'Наука & Медицина';
+  if (dcSciEl) _setT(dcSciEl, hu('domainScience') || 'Наука & Медицина');
   const dcSciSub = document.getElementById('dc-science-sub');
-  if (dcSciSub) dcSciSub.textContent = hu('domainScienceSub') || '6 профессий';
+  if (dcSciSub) _setT(dcSciSub, hu('domainScienceSub') || '6 профессий');
   const dcPedEl = document.getElementById('dc-pedagogy-name');
-  if (dcPedEl) dcPedEl.textContent = hu('domainPedagogy') || 'Педагогика & Общество';
+  if (dcPedEl) _setT(dcPedEl, hu('domainPedagogy') || 'Педагогика & Общество');
   const dcPedSub = document.getElementById('dc-pedagogy-sub');
-  if (dcPedSub) dcPedSub.textContent = hu('domainPedagogySub') || '6 профессий';
+  if (dcPedSub) _setT(dcPedSub, hu('domainPedagogySub') || '6 профессий');
   const dcEngEl = document.getElementById('dc-engineering-name');
-  if (dcEngEl) dcEngEl.textContent = hu('domainEngineering') || 'Инженерия & Производство';
+  if (dcEngEl) _setT(dcEngEl, hu('domainEngineering') || 'Инженерия & Производство');
   const dcEngSub = document.getElementById('dc-engineering-sub');
-  if (dcEngSub) dcEngSub.textContent = hu('domainEngineeringSub') || '6 профессий';
-  document.getElementById('home-direct-label').textContent = hu('directLabel');
-  document.getElementById('home-go-btn').textContent  = hu('directGoBtn');
-  document.getElementById('home-footer').innerHTML  = hu('footer');
+  if (dcEngSub) _setT(dcEngSub, hu('domainEngineeringSub') || '6 профессий');
+  _setT(document.getElementById('home-direct-label'), hu('directLabel'));
+  _setT(document.getElementById('home-go-btn'), hu('directGoBtn'));
+  _setH(document.getElementById('home-footer'), hu('footer'));
   const ctaEl = document.getElementById('po-cta-text');
-  if (ctaEl) ctaEl.textContent = hu('poCta');
+  if (ctaEl) _setT(ctaEl, hu('poCta'));
   const discEl = document.getElementById('home-disclaimer');
-  if (discEl) discEl.textContent = hu('disclaimer');
+  if (discEl) _setT(discEl, hu('disclaimer'));
   const glEl = document.getElementById('home-glossary-link');
-  if (glEl) glEl.textContent = hu('glossaryLink');
+  if (glEl) _setT(glEl, hu('glossaryLink'));
 
   // How-to-use link — language-specific page
   const howtoFile = { ru:'how-to-use.html', en:'how-to-use-en.html', de:'how-to-use-de.html',
@@ -1083,14 +1086,15 @@ function goDirectL2() {
 // ─── LANGUAGE SWITCHER ────────────────────────────────────────────────────────
 function buildLangBar() {
   const c = document.getElementById('lang-btns');
-  c.innerHTML = '';
+  const frag = document.createDocumentFragment();
   Object.entries(I18N).forEach(([code, d]) => {
     const b = document.createElement('button');
     b.className = 'lang-btn' + (code === lang ? ' active' : '');
     b.textContent = d.flag + ' ' + d.name;
     b.onclick = () => setLang(code);
-    c.appendChild(b);
+    frag.appendChild(b);
   });
+  c.replaceChildren(frag);
 }
 
 function visibleId() {
@@ -3531,10 +3535,13 @@ showHome();
     pt:'Este teste também está disponível em português', ar:'هذا الاختبار متاح أيضاً باللغة العربية',
     he:'המבחן זמין גם בעברית', zh:'本测试也提供中文版', ru:'Этот тест есть и на русском' };
   if (!T[nav]) return;
+  const w = document.createElement('aside');
+  w.className = 'lang-hint';
   const a = document.createElement('a');
   a.href = window.LANG_URLS[nav];
   a.dir = I18N[nav].dir || 'ltr';
   a.textContent = '🌐 ' + T[nav] + ' →';
-  a.style.cssText = 'display:block;text-align:center;background:#f0efff;color:#4c44d4;padding:10px 16px;font-size:14px;font-weight:600;text-decoration:none';
-  document.body.insertBefore(a, document.body.firstChild);
+  a.style.cssText = 'display:block;text-align:center;background:#f0efff;color:#4c44d4;padding:12px 16px;font-size:14px;font-weight:600;text-decoration:none';
+  w.appendChild(a);
+  document.body.appendChild(w);
 })();
