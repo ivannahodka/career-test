@@ -31,6 +31,10 @@
 - [Профессии будущего и ИИ](https://ivannahodka.github.io/career-test/articles/future-careers-ru.html): Russian version of the jobs of the future guide.
 
 ## IT career guides (English)
+- [Programmer](https://ivannahodka.github.io/career-test/articles/programmer-en.html): Hub guide to becoming a programmer: types of programmers (frontend, backend, mobile, games, AI/ML, DevOps, embedded) with links to detailed guides, which first language to learn, degree vs bootcamp vs self-taught in the US, UK and India, portfolio, how AI is changing programming, pay and FAQ.
+- [Программист](https://ivannahodka.github.io/career-test/articles/programmer-ru.html)
+- [Do We Still Need Programmers in the Age of Vibe Coding?](https://ivannahodka.github.io/career-test/articles/vibe-coding-en.html): A balanced analysis of vibe coding (describing software in natural language and letting AI write the code): what it already enables, where it breaks down (complexity, security, reliability, maintenance, accountability), arguments on both sides, how programming jobs are changing (review, architecture, harder start for juniors), and whether to learn to code now.
+- [Нужны ли программисты в эпоху вайбкодинга](https://ivannahodka.github.io/career-test/articles/vibe-coding-ru.html)
 - [Frontend Developer](https://ivannahodka.github.io/career-test/articles/frontend-developer-en.html): What a frontend developer does, what to learn (HTML, CSS, JavaScript), free resources, timeline, and pay.
 - [Backend Developer](https://ivannahodka.github.io/career-test/articles/backend-developer-en.html): What a backend developer does, which language to start with (Python, Node.js, Java, Go), free resources, timeline, and pay.
 - [QA Engineer](https://ivannahodka.github.io/career-test/articles/qa-engineer-en.html): What a QA engineer does, manual vs automation testing, free resources, timeline, and pay.
