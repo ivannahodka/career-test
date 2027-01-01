@@ -894,6 +894,17 @@ function buildHome() {
       he: { label:'🏛️ איך לבחור אוניברסיטה', href:'checklists/university-checklist-en.html' },
     },
     {
+      ru: { label:"🏫 Как выбрать колледж", href:'checklists/college-checklist-ru.html' },
+      en: { label:"🏫 Choosing a vocational college", href:'checklists/college-checklist-en.html' },
+      de: { label:"🏫 Berufsfachschule wählen", href:'checklists/college-checklist-en.html' },
+      fr: { label:"🏫 Choisir une formation professionnelle", href:'checklists/college-checklist-en.html' },
+      es: { label:"🏫 Cómo elegir formación profesional", href:'checklists/college-checklist-en.html' },
+      pt: { label:"🏫 Como escolher um curso técnico", href:'checklists/college-checklist-en.html' },
+      zh: { label:"🏫 如何选择职业学院", href:'checklists/college-checklist-en.html' },
+      ar: { label:"🏫 كيف تختار كلية مهنية", href:'checklists/college-checklist-en.html' },
+      he: { label:"🏫 איך לבחור מכללה מקצועית", href:'checklists/college-checklist-en.html' },
+    },
+    {
       ru: { label:'🔁 Смена профессии', href:'checklists/career-change-checklist-ru.html' },
       en: { label:'🔁 Changing careers', href:'checklists/career-change-checklist-en.html' },
       de: { label:'🔁 Berufswechsel', href:'checklists/career-change-checklist-en.html' },
