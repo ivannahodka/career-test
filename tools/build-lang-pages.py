@@ -30,6 +30,7 @@ def links(l, guides):
                 ("checklists/teen-checklist-ru.html", "Чек-лист для подростка: как выбрать профессию"),
                 ("checklists/teacher-checklist-ru.html", "Чек-лист для учителя: профориентационное занятие с тестом"),
                 ("checklists/university-checklist-ru.html", "Чек-лист: как выбрать вуз и поступить"),
+                ("checklists/college-checklist-ru.html", "Чек-лист: как выбрать колледж после 9 класса"),
                 ("checklists/career-change-checklist-ru.html", "Чек-лист: как сменить профессию взрослому"),
                 ("checklists/parents-checklist-ru.html", "Чек-лист для родителей: как помочь подростку выбрать профессию")]
     else:
@@ -40,6 +41,7 @@ def links(l, guides):
                 ("checklists/teen-checklist-en.html", "Checklist for teens: how to choose a career (EN)"),
                 ("checklists/teacher-checklist-en.html", "Checklist for teachers: a career lesson with a test (EN)"),
                 ("checklists/university-checklist-en.html", "Checklist: how to choose a university (EN)"),
+                ("checklists/college-checklist-en.html", "Checklist: how to choose a vocational college (EN)"),
                 ("checklists/career-change-checklist-en.html", "Checklist: how to change careers as an adult (EN)"),
                 ("checklists/parents-checklist-en.html", "Checklist for parents: helping your teen choose a career (EN)")]
     if l == "en":
